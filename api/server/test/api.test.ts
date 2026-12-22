@@ -1,9 +1,9 @@
+import { clientAddress, rateLimit } from '@deshkit/shared';
 import { Ajv2020 } from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import * as fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { createApp, type LogLine } from '../src/app.ts';
-import { clientAddress, rateLimit } from '../src/limits.ts';
 import { openApi } from '../src/openapi.ts';
 import { routes } from '../src/routes.ts';
 import { files } from '../src/static.ts';

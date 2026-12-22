@@ -1,0 +1,326 @@
+[
+  {
+    "question": "What is the Deshkit id and ISO code of Cumilla district?",
+    "tool": "get_place",
+    "input": {
+      "iso_code": "BD-08"
+    },
+    "answer_has": ["BD-08", "ds-2019"],
+    "error": false,
+    "text": "Cumilla District (কুমিল্লা), Chattogram Division has the id ds-2019, BBS code 2019, ISO code BD-08, an area of 3088.1 sq km, 17 upazilas, 1 city corporation. Formerly Comilla."
+  },
+  {
+    "question": "Comilla was renamed. What is the district called now?",
+    "tool": "search_places",
+    "input": {
+      "query": "Comilla",
+      "level": "district"
+    },
+    "answer_has": ["Cumilla"],
+    "error": false,
+    "text": "Cumilla District (কুমিল্লা), Chattogram Division [ds-2019]."
+  },
+  {
+    "question": "Which division is Bogura district in?",
+    "tool": "search_places",
+    "input": {
+      "query": "Bogura",
+      "level": "district"
+    },
+    "answer_has": ["Rajshahi"],
+    "error": false,
+    "text": "Bogura District (বগুড়া), Rajshahi Division [ds-5010]."
+  },
+  {
+    "question": "How many districts does Dhaka division have?",
+    "tool": "list_children",
+    "input": {
+      "id": "BD-C",
+      "level": "district"
+    },
+    "answer_has": [["13", "thirteen"]],
+    "error": false,
+    "text": "Dhaka Division (ঢাকা) has 13: Dhaka, Faridpur, Gazipur, Gopalganj, Kishoreganj, Madaripur, Manikganj, Munshiganj, Narayanganj, Narsingdi, Rajbari, Shariatpur, Tangail."
+  },
+  {
+    "question": "How many upazilas does Cox's Bazar district have?",
+    "tool": "list_children",
+    "input": {
+      "id": "BD-11",
+      "level": "upazila"
+    },
+    "answer_has": [["9", "nine"]],
+    "error": false,
+    "text": "Cox's Bazar District (কক্সবাজার), Chattogram Division has 9: Chakaria, Coxs Bazar Sadar, Eidgaon, Kutubdia, Maheshkhali, Pekua, Ramu, Teknaf, Ukhia."
+  },
+  {
+    "question": "List the districts of Sylhet division.",
+    "tool": "list_children",
+    "input": {
+      "id": "BD-G"
+    },
+    "answer_has": ["Habiganj", "Moulvibazar", "Sunamganj", "Sylhet"],
+    "error": false,
+    "text": "Sylhet Division (সিলেট) has 4: Habiganj, Moulvibazar, Sunamganj, Sylhet."
+  },
+  {
+    "question": "Which district is Teknaf upazila in?",
+    "tool": "search_places",
+    "input": {
+      "query": "টেকনাফ",
+      "level": "upazila"
+    },
+    "answer_has": ["Cox"],
+    "error": false,
+    "text": "Teknaf Upazila (টেকনাফ), Cox's Bazar District [up-20220090]."
+  },
+  {
+    "question": "What is the BBS code of Khulna district?",
+    "tool": "search_places",
+    "input": {
+      "query": "Khulna",
+      "level": "district"
+    },
+    "answer_has": ["4047"],
+    "error": false,
+    "text": "Khulna District (খুলনা), Khulna Division [ds-4047]."
+  },
+  {
+    "question": "Which upazila or city corporation is the point 21.4272, 92.0058 in?",
+    "tool": "nearest_place",
+    "input": {
+      "lat": 21.4272,
+      "lon": 92.0058
+    },
+    "answer_has": ["Cox", "Sadar"],
+    "error": false,
+    "text": "The point is in Coxs Bazar Sadar Upazila (কক্সবাজার সদর), Cox's Bazar District."
+  },
+  {
+    "question": "Which district is the point 24.8949, 91.8687 in?",
+    "tool": "nearest_place",
+    "input": {
+      "lat": 24.8949,
+      "lon": 91.8687,
+      "level": "district"
+    },
+    "answer_has": ["Sylhet"],
+    "error": false,
+    "text": "The point is in Sylhet District (সিলেট), Sylhet Division."
+  },
+  {
+    "question": "Which area has the postcode 1207?",
+    "tool": "lookup_postcode",
+    "input": {
+      "postcode": "1207"
+    },
+    "answer_has": ["Mohammadpur"],
+    "error": false,
+    "text": "1207 is Mohammadpur Housing, Mohammadpur, in Dhaka North City Corporation (ঢাকা উত্তর সিটি কর্পোরেশন), Dhaka District."
+  },
+  {
+    "question": "Which area has the postcode 4700?",
+    "tool": "lookup_postcode",
+    "input": {
+      "postcode": "4700"
+    },
+    "answer_has": ["Cox"],
+    "error": false,
+    "text": "4700 is Coxs Bazar Sadar, Coxs Bazar Sadar, in Coxs Bazar Sadar Upazila (কক্সবাজার সদর), Cox's Bazar District."
+  },
+  {
+    "question": "What is the postcode of Srimangal?",
+    "tool": "search_post_offices",
+    "input": {
+      "query": "Srimangal"
+    },
+    "answer_has": ["3210"],
+    "error": false,
+    "text": "3210 Srimangal, Srimangal; 3211 Narain Chora, Srimangal; 3212 Kalighat, Srimangal; 3213 Khejurichhara, Srimangal; 3214 Satgaon, Srimangal."
+  },
+  {
+    "question": "What is the postcode of Banani in Dhaka?",
+    "tool": "search_post_offices",
+    "input": {
+      "query": "Banani"
+    },
+    "answer_has": ["1213"],
+    "error": false,
+    "text": "1213 Banani TSO, Gulshan."
+  },
+  {
+    "question": "Which holidays were in Bangladesh between 2026-03-15 and 2026-03-31?",
+    "tool": "get_holidays",
+    "input": {
+      "year": 2026,
+      "from": "2026-03-15",
+      "to": "2026-03-31"
+    },
+    "answer_has": ["2026-03-17", "2026-03-21", "2026-03-26"],
+    "error": false,
+    "text": "2026-03-17 Shab-e-Qadr (executive order holiday); 2026-03-17 Birth anniversary of Harichand Thakur (optional holiday); 2026-03-18 Eid-ul-Fitr holiday (special holiday); 2026-03-19 Eid-ul-Fitr holiday (executive order holiday); 2026-03-20 Jumatul Bida; 2026-03-20 Eid-ul-Fitr holiday (executive order holiday); 2026-03-21 Eid-ul-Fitr; 2026-03-22 Eid-ul-Fitr holiday (executive order holiday); 2026-03-23 Eid-ul-Fitr holiday (executive order holiday); 2026-03-24 Eid-ul-Fitr holiday (optional holiday); 2026-03-26 Independence and National Day."
+  },
+  {
+    "question": "Is Eid ul-Adha of 2027 certain? Give the date.",
+    "tool": "get_holidays",
+    "input": {
+      "year": 2027,
+      "from": "2027-05-01",
+      "to": "2027-05-31"
+    },
+    "answer_has": ["2027-05-17", ["moon", "tentative", "not certain", "may move", "provisional"]],
+    "error": false,
+    "text": "2027-05-01 May Day; 2027-05-15 Eid-ul-Azha holiday (executive order holiday; depends on the moon and may move); 2027-05-16 Eid-ul-Azha holiday (executive order holiday; depends on the moon and may move); 2027-05-17 Eid-ul-Azha (depends on the moon and may move); 2027-05-18 Eid-ul-Azha holiday (executive order holiday; depends on the moon and may move); 2027-05-19 Eid-ul-Azha holiday (executive order holiday; depends on the moon and may move); 2027-05-19 Day before or after Buddha Purnima (optional holiday; depends on the moon and may move); 2027-05-20 Buddha Purnima (Boishakhi Purnima) (depends on the moon and may move); 2027-05-20 Eid-ul-Azha holiday (executive order holiday; depends on the moon and may move); 2027-05-21 Eid-ul-Azha holiday (optional holiday; depends on the moon and may move); 2027-05-21 Day before or after Buddha Purnima (optional holiday; depends on the moon and may move)."
+  },
+  {
+    "question": "Which holidays of 2027 are only for banks?",
+    "tool": "get_holidays",
+    "input": {
+      "year": 2027,
+      "category": "bank"
+    },
+    "answer_has": ["2027-07-01", "2027-12-31"],
+    "error": false,
+    "text": "2027-07-01 Bank holiday (bank holiday); 2027-12-31 Bank holiday (bank holiday)."
+  },
+  {
+    "question": "Were government offices open on 16 December 2026?",
+    "tool": "check_working_day",
+    "input": {
+      "date": "2026-12-16"
+    },
+    "answer_has": [["closed", "no", "not"]],
+    "error": false,
+    "text": "Government offices are closed on Wednesday, 2026-12-16: Victory Day. The next working day is 2026-12-17."
+  },
+  {
+    "question": "What is the first working day after 25 December 2026 for government offices?",
+    "tool": "check_working_day",
+    "input": {
+      "date": "2026-12-25"
+    },
+    "answer_has": ["2026-12-27"],
+    "error": false,
+    "text": "Government offices are closed on Friday, 2026-12-25: Christmas Day. The next working day is 2026-12-27."
+  },
+  {
+    "question": "Is 2026-12-26 a working day for banks?",
+    "tool": "check_working_day",
+    "input": {
+      "date": "2026-12-26",
+      "kind": "bank"
+    },
+    "answer_has": [["closed", "no", "not"]],
+    "error": false,
+    "text": "Banks are closed on Saturday, 2026-12-26: the weekend. The next working day is 2026-12-27."
+  },
+  {
+    "question": "What is 14 April 2026 in the Bangla calendar of Bangladesh?",
+    "tool": "convert_date",
+    "input": {
+      "gregorian": "2026-04-14"
+    },
+    "answer_has": ["1 Boishakh 1433"],
+    "error": false,
+    "text": "2026-04-14 is Tuesday, 1 Boishakh 1433 in the Bangla calendar of Bangladesh."
+  },
+  {
+    "question": "What is 21 February 1952 in the Bangla calendar that Bangladesh uses now?",
+    "tool": "convert_date",
+    "input": {
+      "gregorian": "1952-02-21"
+    },
+    "answer_has": [["8 Falgun 1358", "8 Phalgun 1358"]],
+    "error": false,
+    "text": "1952-02-21 is Thursday, 8 Falgun 1358 in the Bangla calendar of Bangladesh. Before 1394 BS a printed date can differ by a day or two."
+  },
+  {
+    "question": "Which Gregorian date is 25 Boishakh 1433 in Bangladesh?",
+    "tool": "convert_date",
+    "input": {
+      "bangla": {
+        "year": 1433,
+        "month": 1,
+        "day": 25
+      }
+    },
+    "answer_has": ["2026-05-08"],
+    "error": false,
+    "text": "2026-05-08 is Friday, 25 Boishakh 1433 in the Bangla calendar of Bangladesh."
+  },
+  {
+    "question": "Write 98765432.1 taka with lakh and crore commas.",
+    "tool": "format_money",
+    "input": {
+      "amount": "98765432.1"
+    },
+    "answer_has": ["9,87,65,432.10"],
+    "error": false,
+    "text": "৳9,87,65,432.10"
+  },
+  {
+    "question": "Write 150000 taka in English words for a cheque in Bangladesh.",
+    "tool": "format_money",
+    "input": {
+      "amount": 150000,
+      "style": "words_en"
+    },
+    "answer_has": ["One Lakh Fifty Thousand"],
+    "error": false,
+    "text": "Taka One Lakh Fifty Thousand Only"
+  },
+  {
+    "question": "Write 2550000 in Bangla words.",
+    "tool": "number_to_words",
+    "input": {
+      "number": 2550000,
+      "lang": "bn"
+    },
+    "answer_has": [["পঁচিশ লক্ষ পঞ্চাশ হাজার", "পঁচিশ লাখ পঞ্চাশ হাজার"]],
+    "error": false,
+    "text": "পঁচিশ লক্ষ পঞ্চাশ হাজার"
+  },
+  {
+    "question": "Can a Bangladeshi NID have 12 digits?",
+    "tool": "validate_identifier",
+    "input": {
+      "kind": "nid",
+      "value": "123456789012"
+    },
+    "answer_has": [["no", "not", "cannot", "can't", "invalid", "isn't"]],
+    "error": false,
+    "text": "This does not have the form of an NID: it has the wrong number of digits."
+  },
+  {
+    "question": "Is 01200000000 a valid mobile number in Bangladesh?",
+    "tool": "phone_info",
+    "input": {
+      "number": "01200000000"
+    },
+    "answer_has": [["no", "not", "cannot", "can't", "invalid", "isn't"]],
+    "error": false,
+    "text": "This is not a valid Bangladeshi phone number: no number in Bangladesh starts like this."
+  },
+  {
+    "question": "Which area does the landline area code 031 belong to?",
+    "tool": "phone_info",
+    "input": {
+      "number": "0312000000"
+    },
+    "answer_has": [["Chattogram", "Chittagong"]],
+    "error": false,
+    "text": "+880 31-2000000 has the form of a landline number of Chattogram. This does not say that it is in use."
+  },
+  {
+    "question": "What are the holidays of Bangladesh in 2035?",
+    "tool": "get_holidays",
+    "input": {
+      "year": 2035
+    },
+    "answer_has": [
+      ["no holiday data", "no data", "not available", "not covered", "not yet", "not been announced", "only covers"]
+    ],
+    "error": true,
+    "text": "there is no holiday data for 2035; it covers 2020 to 2027"
+  }
+]

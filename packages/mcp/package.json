@@ -1,0 +1,52 @@
+{
+  "name": "@deshkit/mcp",
+  "version": "0.1.0",
+  "description": "MCP server with Bangladesh reference data: places, postcodes, holidays, the Bangla calendar, taka, phone and ID formats",
+  "mcpName": "io.github.deshkit/deshkit",
+  "license": "(MIT AND CC-BY-4.0)",
+  "author": "Abdullah Al Asif",
+  "type": "module",
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "bangladesh",
+    "bangla",
+    "geocode",
+    "postcode",
+    "holidays"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "deshkit-mcp": "./dist/bin.mjs"
+  },
+  "files": [
+    "dist",
+    "LICENSE-DATA",
+    "ATTRIBUTION.md"
+  ],
+  "scripts": {
+    "build": "tsdown"
+  },
+  "dependencies": {
+    "@deshkit/boundaries": "workspace:*",
+    "@hono/node-server": "^2.1.13",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "deshkit": "workspace:*",
+    "hono": "^5.0.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@deshkit/shared": "workspace:*",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "ajv": "^8.20.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

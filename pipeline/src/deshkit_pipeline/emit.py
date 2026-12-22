@@ -5,6 +5,7 @@ import hashlib
 import json
 import shutil
 import sqlite3
+import zipfile
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -21,6 +22,7 @@ from .dataset import Dataset
 from .paths import DATA, DIST, ROOT, SCHEMA
 
 COARSE = 0.01  # degrees, about 1 km: the small version of the boundaries
+SHARED = "packages/shared/src/data/sources.json"
 LIBRARIES = {
     "js": ROOT / "packages/js/src/data",
     "python": ROOT / "packages/python/src/deshkit/data",
@@ -165,6 +167,15 @@ def write_boundaries(data: Datasets, folder: Path) -> None:
             _write(folder / f"{name}.{size}.topojson", _json(topology, compact=True))
 
 
+def shared_sources(ds: Dataset) -> str:
+    """What the API and the MCP server say about where the data comes from."""
+    sources = [
+        {"name": s.name, "url": s.url, "licence": s.licence, "used_for": s.used_for, "checked_at": str(s.checked_at)}
+        for s in ds.sources.values()
+    ]
+    return _json({"sources": sources, "changes": (DATA / "CHANGES.md").read_text(encoding="utf-8")})
+
+
 def write_map_package(dist: Path = DIST) -> None:
     """Copy the TopoJSON files into the npm package with the boundaries."""
     for path in (dist / "boundaries").glob("*.topojson"):
@@ -242,6 +253,7 @@ def write_libraries(ds: Dataset, data: Datasets) -> None:
             _write(folder / name, body)
     for path, body in _notices(ds).items():
         _write(path, body)
+    _write(ROOT / SHARED, shared_sources(ds))
 
 
 def stale_libraries(ds: Dataset, data: Datasets) -> list[str]:
@@ -283,13 +295,13 @@ def _notices(ds: Dataset) -> dict[Path, str]:
     texts["ATTRIBUTION.md"] = _attribution_page(ds)
     return {
         ROOT / "packages" / package / name: text
-        for package in (*LIBRARIES, "boundaries")
+        for package in (*LIBRARIES, "boundaries", "mcp")
         for name, text in texts.items()
     }
 
 
-def write_dist(ds: Dataset, folder: Path = DIST) -> dict[str, Any]:
-    """Write the release files and return the manifest."""
+def write_dist(ds: Dataset, folder: Path = DIST, changes: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Write the release files and return the manifest. ``changes`` is what ``diff.json`` says."""
     data = records.build(ds)
     version = records.version()
     shutil.rmtree(folder, ignore_errors=True)
@@ -311,6 +323,8 @@ def write_dist(ds: Dataset, folder: Path = DIST) -> dict[str, Any]:
     shutil.copytree(SCHEMA, folder / "schema")
     shutil.copy(ROOT / "LICENSE-DATA", folder / "LICENSE-DATA")
     _write(folder / "ATTRIBUTION.md", _attribution_page(ds))
+    shutil.copy(DATA / "CHANGES.md", folder / "CHANGES.md")
+    _write(folder / "diff.json", _json(changes or {"from": None, "to": version, "datasets": {}}))
     files = {
         str(p.relative_to(folder)): {"bytes": p.stat().st_size, "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
         for p in sorted(folder.rglob("*"))
@@ -319,3 +333,20 @@ def write_dist(ds: Dataset, folder: Path = DIST) -> dict[str, Any]:
     manifest = {"data_version": version, "licence": "CC-BY-4.0", "records": counts, "files": files}
     _write(folder / "manifest.json", _json(manifest))
     return manifest
+
+
+def write_zip(folder: Path, target: Path) -> Path:
+    """Pack the release files into one file with its checksum. The same files always give the same bytes."""
+    version = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))["data_version"]
+    name = f"deshkit-data-{version}"
+    target.mkdir(parents=True, exist_ok=True)
+    path = target / f"{name}.zip"
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
+        for file in sorted(p for p in folder.rglob("*") if p.is_file()):
+            info = zipfile.ZipInfo(f"{name}/{file.relative_to(folder).as_posix()}", (1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            archive.writestr(info, file.read_bytes())
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    _write(path.with_name(f"{path.name}.sha256"), f"{digest}  {path.name}\n")
+    return path

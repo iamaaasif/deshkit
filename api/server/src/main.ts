@@ -1,8 +1,8 @@
+import { clientAddress } from '@deshkit/shared';
 import { serve } from '@hono/node-server';
 import { getConnInfo } from '@hono/node-server/conninfo';
 import manifest from '../package.json' with { type: 'json' };
 import { createApp } from './app.ts';
-import { clientAddress } from './limits.ts';
 
 /** A whole number from the environment. A wrong one stops the start, so that a typo cannot turn a limit off. */
 function setting(name: string, otherwise: number, max: number): number {

@@ -15,7 +15,7 @@ run() {
 }
 run js-lint pnpm -s lint
 run js-types pnpm -s typecheck
-run js-test pnpm -s test
+run js-test pnpm -s test --coverage
 run py-lint sh -c 'cd packages/python && uv run -q ruff check . && uv run -q ruff format --check .'
 run py-types sh -c 'cd packages/python && uv run -q mypy'
 run py-test sh -c 'cd packages/python && uv run -q pytest'

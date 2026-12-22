@@ -57,6 +57,9 @@ export function bothDates(date: string): Out<typeof s.BothDates> {
   };
 }
 
+/** The id for any code of a place. The holiday functions know only ids, because they load no places. */
+export const placeId = (code: string | null | undefined): string | null => (code ? d.getPlace(code).id : null);
+
 type Kind = Out<typeof s.IdentifierKind>;
 const VALIDATORS: Record<Exclude<Kind, 'phone'>, (value: string) => d.ValidationResult> = {
   nid: d.validateNid,
@@ -70,7 +73,13 @@ const VALIDATORS: Record<Exclude<Kind, 'phone'>, (value: string) => d.Validation
 export function identify(kind: Kind, value: string): Out<typeof s.Identified> {
   if (kind === 'phone') {
     const { valid, reason, type, e164 } = d.parsePhone(value);
-    return { kind, valid, normalized: e164, reason, notes: type === 'mobile' ? ['operator_may_differ'] : [] };
+    return {
+      kind,
+      valid,
+      normalized: e164,
+      reason,
+      notes: type === 'mobile' ? ['operator_may_differ'] : [],
+    };
   }
   return { kind, ...VALIDATORS[kind](value) };
 }

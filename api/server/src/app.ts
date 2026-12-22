@@ -1,3 +1,4 @@
+import { type RateLimit, rateLimit } from '@deshkit/shared';
 import { DATA_VERSION, DeshkitError, type ErrorKind } from 'deshkit';
 import { type Context, Hono } from 'hono';
 import { bodyLimit } from 'hono/body-limit';
@@ -5,7 +6,6 @@ import { cors } from 'hono/cors';
 import { secureHeaders } from 'hono/secure-headers';
 import type { ContentfulStatusCode } from 'hono/utils/http-status';
 import * as z from 'zod';
-import { type RateLimit, rateLimit } from './limits.ts';
 import { openApi } from './openapi.ts';
 import { type Route, routes } from './routes.ts';
 

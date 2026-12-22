@@ -7,14 +7,16 @@ dir=$(mktemp -d)
 trap 'rm -rf "$dir"' EXIT
 
 js() {
-  for package in js boundaries; do
+  for package in js boundaries mcp; do
     cd "$root/packages/$package"
     pnpm pack --pack-destination "$dir" >/dev/null
   done
   for file in "$dir"/*.tgz; do
     pnpm exec publint --strict "$file" >"$dir/publint.txt" || { cat "$dir/publint.txt"; exit 1; }
     # Not checked for node10, a way of finding files that knows no "exports". Node.js 12 and later do.
-    pnpm exec attw "$file" --profile node16 --exclude-entrypoints data --format ascii >"$dir/attw.txt" ||
+    local profile=node16
+    case $file in *mcp*) profile=esm-only ;; esac
+    pnpm exec attw "$file" --profile "$profile" --exclude-entrypoints data --format ascii >"$dir/attw.txt" ||
       { cat "$dir/attw.txt"; exit 1; }
   done
   mkdir "$dir/js" && cd "$dir/js"
@@ -25,6 +27,7 @@ js() {
   node -e "if (!require('@deshkit/boundaries').placeAt(23.81, 90.41).startsWith('cc-')) process.exit(1)"
   node -e "if (!require('@deshkit/boundaries/data/districts.small.json').arcs) process.exit(1)"
   [ "$(npx deshkit words 5)" = Five ]
+  node "$root/packages/mcp/test/smoke.mjs" "$dir/js/node_modules/@deshkit/mcp/dist/bin.mjs"
   echo "js: installed and works; packed kB: $(du -k "$dir"/*.tgz | sed "s#$dir/##" | tr '\n' ' ')"
 }
 

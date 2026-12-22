@@ -94,6 +94,15 @@ const Index = z.strictObject({
   data_version: z.string(),
   license: z.string(),
   attribution: z.string(),
+  sources: z.array(
+    z.strictObject({
+      name: z.string(),
+      url: z.string(),
+      licence: z.string(),
+      used_for: z.string(),
+      checked_at: z.string(),
+    }),
+  ),
   holiday_years: z.array(z.int()),
   calendar_years: z.strictObject({ first: z.int(), last: z.int() }).describe('Years with static calendar files'),
   files: z.array(z.strictObject({ path: z.string(), summary: z.string() })),
@@ -111,6 +120,7 @@ export const routes: Route[] = [
       data_version: d.DATA_VERSION,
       license: d.DATA_LICENSE,
       attribution: d.attribution(),
+      sources: s.sources,
       holiday_years: d.holidayYears(),
       calendar_years: CALENDAR_YEARS,
       files: routes.filter((r) => r.every).map((r) => ({ path: `${r.path}.json`, summary: r.summary })),
@@ -197,7 +207,7 @@ export const routes: Route[] = [
       plainAll(
         d.holidays(params.year, {
           category: query.category ?? null,
-          regionId: query.region_id ?? null,
+          regionId: s.placeId(query.region_id),
           includeCancelled: query.include_cancelled ?? false,
         }),
       ),

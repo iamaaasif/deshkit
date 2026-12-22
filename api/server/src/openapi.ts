@@ -1,30 +1,34 @@
 /** The OpenAPI 3.1 document, made from the route table. */
+import { named } from '@deshkit/shared';
 import { DATA_VERSION } from 'deshkit';
 import * as z from 'zod';
 import type { Route } from './routes.ts';
 
 type Json = Record<string, unknown>;
 
-export const Problem: z.ZodType = z
-  .strictObject({
-    title: z.string(),
-    status: z.int(),
-    detail: z.string(),
-    kind: z
-      .enum([
-        'invalid_date',
-        'invalid_number',
-        'out_of_range',
-        'not_found',
-        'year_not_covered',
-        'invalid_argument',
-        'too_large',
-        'too_many_requests',
-        'internal',
-      ])
-      .describe('For programs. The other fields are for people'),
-  })
-  .meta({ id: 'Problem' });
+export const Problem: z.ZodType = z.strictObject({
+  title: z.string(),
+  status: z.int(),
+  detail: z.string(),
+  kind: z
+    .enum([
+      'invalid_date',
+      'invalid_number',
+      'out_of_range',
+      'not_found',
+      'year_not_covered',
+      'invalid_argument',
+      'too_large',
+      'too_many_requests',
+      'internal',
+    ])
+    .describe('For programs. The other fields are for people'),
+});
+
+// A named type appears once, in `components`, with links to it.
+for (const [id, schema] of Object.entries({ ...named, Problem })) {
+  z.globalRegistry.add(schema, { ...z.globalRegistry.get(schema), id });
+}
 
 const PROBLEMS: Record<string, string> = {
   '400': 'Something in the request is not right',

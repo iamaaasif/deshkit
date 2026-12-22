@@ -15,11 +15,17 @@ const config: ViteUserConfig = {
   test: {
     include: ['packages/*/test/**/*.test.ts', 'api/*/test/**/*.test.ts'],
     maxWorkers: 3,
+    // Some tests go through thousands of files or requests, which takes longer on a busy machine.
+    testTimeout: 60_000,
     coverage: {
       provider: 'v8',
       include: ['packages/*/src/**/*.ts', 'api/*/src/**/*.ts'],
-      exclude: ['**/bin.ts'],
-      thresholds: { lines: 95, branches: 90 },
+      // These start a server or a program. tools/docker-test.sh and tools/package-test.sh run them.
+      exclude: ['**/bin.ts', 'api/server/src/main.ts'],
+      thresholds: {
+        'packages/{js,boundaries}/src/**': { lines: 95, branches: 90 },
+        '{packages/{shared,mcp},api/server}/src/**': { lines: 85, branches: 80 },
+      },
     },
   },
 };

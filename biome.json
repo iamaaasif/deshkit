@@ -17,6 +17,7 @@
       "*.ts",
       "!packages/js/src/data",
       "!packages/boundaries/data",
+      "!packages/shared/src/data",
       "!**/*.md"
     ]
   },

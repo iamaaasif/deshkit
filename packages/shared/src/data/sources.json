@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "name": "Bangladesh Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd",
+      "licence": "CC-BY-3.0-IGO",
+      "used_for": "English names, BBS codes, areas, centre points and boundaries of divisions, districts, upazilas, city corporations",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "GeoNames postal codes, Bangladesh",
+      "url": "https://download.geonames.org/export/zip/BD.zip",
+      "licence": "CC-BY-4.0",
+      "used_for": "post offices, postcodes, postal thanas and their coordinates",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "nuhil/bangladesh-geocode",
+      "url": "https://github.com/nuhil/bangladesh-geocode",
+      "licence": "MIT",
+      "used_for": "Bangla names, official websites, the union list, and links from post offices to upazilas",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "Unicode Common Locale Data Repository",
+      "url": "https://github.com/unicode-org/cldr",
+      "licence": "Unicode-3.0",
+      "used_for": "ISO 3166-2 codes, weekday names, currency names and the Bangla words for 0 to 99",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "List of scheduled banks",
+      "url": "https://www.bb.org.bd/en/index.php/links/links/9",
+      "licence": "facts",
+      "used_for": "names, types and websites of scheduled banks",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "Holiday gazettes and bank circulars",
+      "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_month_wise/2026",
+      "licence": "facts",
+      "used_for": "government and bank holidays; each document is listed in data/calendar/documents.yaml with its checksum",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "Newspaper reports",
+      "url": "https://www.banglatribune.com/national/856178/",
+      "licence": "facts",
+      "used_for": "holidays for which no official notice was found (marked verified false), and the merger of five banks",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "Telephone numbers in Bangladesh (revision 1377541531)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377541531",
+      "licence": "facts",
+      "used_for": "mobile prefixes, landline area codes and IP telephony codes, which the regulator's own pages list but could not be read",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "List of banks in Bangladesh, Bangla Wikipedia (revision 9315316)",
+      "url": "https://bn.wikipedia.org/w/index.php?oldid=9315316",
+      "licence": "facts",
+      "used_for": "Bangla names of banks and the type of each bank; the count per type matches Bangladesh Bank's",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "Bangladeshi taka (revision 1392394552)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392394552",
+      "licence": "facts",
+      "used_for": "the short form Tk and the minor unit",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "Bengali calendars (revision 1379254296)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379254296",
+      "licence": "facts",
+      "used_for": "the six seasons and their months",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "name": "Deshkit contributors",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence": "CC-BY-4.0",
+      "used_for": "English holiday names, spelling variants and links added by hand",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "changes": "# Changes in the data\n\n## 2026.12.0\n\nThe first version: 8 divisions, 64 districts, 497 upazilas, 12 city corporations, 4,509 unions, 1,349 post offices,\nholidays from 2020 to 2027, 63 banks, mobile prefixes and area codes.\n"
+}

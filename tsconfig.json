@@ -28,7 +28,8 @@
     "packages/js/test",
     "packages/boundaries/src",
     "packages/boundaries/test",
-    "packages/*/*.config.ts",
+    "packages/js/*.config.ts",
+    "packages/boundaries/*.config.ts",
     "tools/*.ts",
     "*.config.ts"
   ]
