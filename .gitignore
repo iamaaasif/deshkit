@@ -1,6 +1,6 @@
 node_modules/
 dist/
-build/
+/build/
 coverage/
 .coverage*
 __pycache__/
@@ -21,3 +21,5 @@ vendor/
 # owner-only planning notes; kept locally
 /docs/internal/
 /packages/laravel/composer.lock
+# written by deshkit-pipeline update
+/reports/
