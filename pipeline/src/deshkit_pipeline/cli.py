@@ -1,15 +1,17 @@
 """The ``deshkit-pipeline`` command."""
 
 import argparse
+import datetime as dt
+import json
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from . import emit
+from . import diff, emit, update
 from .build import boundaries, geo, records
 from .checks import run
 from .dataset import load
 from .fetch import FetchFailed, SourceFormatChanged, fetch, raw_dir
-from .paths import SOURCES
+from .paths import DATA, DIST, REPORTS, ROOT, SOURCES
 from .sources import load_sources
 from .verify import verify
 
@@ -42,14 +44,75 @@ def _geography() -> int:
         print(f"{name}: {len(rows)}")
     codes = {r["bbs_code"]: r["id"] for t in ("geo/upazilas", "geo/city_corporations") for r in geography.tables[t]}
     boundaries.write(boundaries.build(codes))
+    for note in geography.notes:
+        print(note, file=sys.stderr)
+    return 1 if geography.notes else 0
+
+
+def _write_packages() -> None:
+    ds = load()
+    emit.write_libraries(ds, records.build(ds))
+    emit.write_map_package()
+
+
+def _changes(ref: str) -> tuple[diff.Diff, str]:
+    old = diff.snapshot_at(ref)
+    return diff.compare(old.records, diff.snapshot()), old.version
+
+
+def _update() -> int:
+    """Leaves the new data in the folder and the report in ``reports/``. It commits nothing."""
+    result = update.run(lambda source_id: fetch(source_id)[1], DATA, SOURCES, dt.date.today())
+    if result.ok and result.changed:
+        _write_packages()
+    REPORTS.mkdir(exist_ok=True)
+    (REPORTS / "update.md").write_text(result.report, encoding="utf-8")
+    version = records.version()
+    body = json.dumps(diff.as_json(result.diff, version, version), ensure_ascii=False, indent=1)
+    (REPORTS / "diff.json").write_text(body + "\n", encoding="utf-8")
+    print(result.report)
+    return 0 if result.ok else 1
+
+
+def _diff(ref: str) -> int:
+    print(diff.summary(_changes(ref)[0]))
+    return 0
+
+
+def _bump(ref: str) -> int:
+    version = diff.bump(_changes(ref)[0], DATA, dt.date.today())
+    _write_packages()
+    print(f"data/VERSION is now {version}. Read and edit data/CHANGES.md, then commit.")
+    return 0
+
+
+def _release(ref: str | None) -> int:
+    """The files of a release, in ``build/``. Publishing them is a separate step that a person takes."""
+    if _check():
+        return 1
+    body = None
+    if ref:
+        found, old = _changes(ref)
+        body = diff.as_json(found, old, records.version())
+        gone = [f"{name}: {len(c.removed)}" for name, c in found.datasets.items() if c.removed]
+        if gone:
+            print(f"Records were removed ({', '.join(gone)}). Make sure that this is a correction.", file=sys.stderr)
+    emit.write_dist(load(), changes=body)
+    path = emit.write_zip(DIST, ROOT / "build")
+    print(f"{path.relative_to(ROOT)}: {path.stat().st_size / 1e6:.1f} MB")
+    return 0
+
+
+def _moon(days: int, today: dt.date) -> int:
+    """One line of JSON for each date to check, for the reminder workflow."""
+    for due in diff.moon_dates(load(), today, days):
+        print(json.dumps({"title": due.title, "body": due.body}, ensure_ascii=False))
     return 0
 
 
 def _build() -> int:
-    ds = load()
-    manifest = emit.write_dist(ds)
-    emit.write_libraries(ds, records.build(ds))
-    emit.write_map_package()
+    manifest = emit.write_dist(load())
+    _write_packages()
     for name, count in manifest["records"].items():
         print(f"{name}: {count}")
     print(f"data {manifest['data_version']}: {len(manifest['files'])} files in dist/")
@@ -83,10 +146,32 @@ def main(argv: list[str] | None = None) -> int:
     commands.add_parser("verify-holidays", help="compare the holiday files with the official documents")
     commands.add_parser("build", help="write dist/ and the data inside the libraries")
     commands.add_parser("check", help="run the quality checks on data/")
+    commands.add_parser("update", help="download, rebuild and compare; the report goes to reports/")
+    for name, text in {
+        "diff": "what changed in data/ since a commit or tag",
+        "bump": "give the changed data its next version and add it to data/CHANGES.md",
+    }.items():
+        commands.add_parser(name, help=text).add_argument("--from", dest="ref", default="HEAD", metavar="REF")
+    step = commands.add_parser("release", help="write the release files and their zip to build/")
+    step.add_argument("--from", dest="ref", metavar="REF", help="tag of the release before; leave out for the first")
+    step = commands.add_parser("moon", help="holidays in the next days whose date waits for the moon")
+    step.add_argument("--days", type=int, default=3)
+    step.add_argument("--today", type=dt.date.fromisoformat, default=dt.date.today())
     args = parser.parse_args(argv)
     if args.command == "fetch":
         return _fetch(args.source)
-    steps = {"geography": _geography, "build": _build, "check": _check, "verify-holidays": _verify_holidays}
+    if args.command == "moon":
+        return _moon(args.days, args.today)
+    with_ref = {"diff": _diff, "bump": _bump, "release": _release}
+    if args.command in with_ref:
+        return with_ref[args.command](args.ref)
+    steps = {
+        "geography": _geography,
+        "update": _update,
+        "build": _build,
+        "check": _check,
+        "verify-holidays": _verify_holidays,
+    }
     return steps[args.command]()
 
 

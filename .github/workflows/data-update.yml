@@ -1,0 +1,51 @@
+name: data-update
+# Once a month: download every source, rebuild, and open a pull request if anything changed. It merges nothing.
+on:
+  schedule:
+    - cron: '20 3 1 * *'
+  workflow_dispatch:
+permissions: {}
+concurrency: data-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write # to start the checks on the new branch
+      contents: write
+      issues: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: data-update-${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with: { python-version: '3.13' }
+      - run: uv sync --locked
+        working-directory: pipeline
+      - id: update
+        run: uv run deshkit-pipeline update
+        working-directory: pipeline
+        continue-on-error: true
+      - name: Open a pull request
+        run: |
+          test -f reports/update.md
+          cat reports/update.md >> "$GITHUB_STEP_SUMMARY"
+          if [ -z "$(git status --porcelain)" ]; then echo 'Nothing changed.'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$BRANCH"
+          git add data sources packages
+          git commit -s -m 'data: monthly update'
+          git push origin "$BRANCH"
+          head -c 60000 reports/update.md > reports/body.md
+          gh pr create --head "$BRANCH" --title "Data update, $(date +%B\ %Y)" --body-file reports/body.md
+          # A branch pushed by a workflow starts no other workflow, so the checks are started here.
+          gh workflow run ci.yml --ref "$BRANCH"
+      - name: Say that something failed
+        if: steps.update.outcome == 'failure' || failure()
+        run: |
+          [ -f reports/update.md ] || { mkdir -p reports; echo 'The update stopped before it wrote a report.' > reports/update.md; }
+          { head -c 60000 reports/update.md; echo; echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } > reports/issue.md
+          gh issue create --title "The data update of $(date +%F) needs a look" --body-file reports/issue.md
+          exit 1

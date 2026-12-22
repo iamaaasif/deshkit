@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: '40 4 * * 1' # so that a new system image or runtime version does not surprise us
+  workflow_dispatch: # data-update starts it for its own branch
 permissions:
   contents: read
 concurrency:
@@ -25,7 +28,7 @@ jobs:
         with: { node-version: '${{ matrix.node }}', cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint && pnpm typecheck
-      - run: pnpm test
+      - run: pnpm test --coverage
   python:
     strategy:
       fail-fast: false
@@ -120,7 +123,7 @@ jobs:
       - run: uv sync --locked
       - run: uv run ruff check . && uv run ruff format --check . && uv run mypy
       - run: uv run pytest
-      - run: uv run deshkit-pipeline check
+      - run: uv run deshkit-pipeline release
   php:
     strategy:
       fail-fast: false

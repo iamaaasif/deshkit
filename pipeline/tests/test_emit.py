@@ -130,6 +130,10 @@ def test_changed_library_data_is_noticed(ds: Dataset, tmp_path: Path, monkeypatc
     assert emit.stale_libraries(ds, data) == ["banks.json is out of date; run deshkit-pipeline build"]
 
 
+def test_the_shared_list_of_sources_is_current(ds: Dataset) -> None:
+    assert (ROOT / emit.SHARED).read_text(encoding="utf-8") == emit.shared_sources(ds)
+
+
 def test_the_map_package_has_the_current_boundaries(dist: Path) -> None:
     package = ROOT / "packages/boundaries/data"
     built = {p.stem + ".json": p.read_text(encoding="utf-8") for p in (dist / "boundaries").glob("*.topojson")}
