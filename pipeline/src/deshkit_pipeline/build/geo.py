@@ -281,7 +281,7 @@ class Builder:
 
 
 def keep_vanished(geography: Geography, data: Path) -> Geography:
-    """Put back the records that a source no longer has. A source losing a record does not mean that the place is gone."""
+    """Put back the records that a source no longer has. That a source lost one does not mean that the place is gone."""
     for name, rows in geography.tables.items():
         if not (data / f"{name}.csv").exists():
             continue
