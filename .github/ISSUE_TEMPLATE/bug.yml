@@ -1,0 +1,26 @@
+name: Something does not work
+description: A library, the command, the API or the MCP server gives a wrong answer or an error
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not write real phone numbers, NIDs or other personal numbers here.** Use a made-up one that shows the same problem.
+        For a security problem, use "Report a vulnerability" on the Security page instead.
+  - type: input
+    id: where
+    attributes:
+      label: Package and version
+      placeholder: deshkit 1.0.0 for Python 3.13
+    validations: { required: true }
+  - type: textarea
+    id: code
+    attributes:
+      label: What did you run?
+      render: text
+    validations: { required: true }
+  - type: textarea
+    id: result
+    attributes:
+      label: What came out, and what did you expect?
+    validations: { required: true }

@@ -1,0 +1,40 @@
+name: Data correction · তথ্য সংশোধন
+description: A name, code, postcode or date is wrong or missing
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not write real phone numbers, NIDs or other personal numbers here.** Everyone can read this page.
+        You can write in Bangla or English.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - A place (division, district, upazila, city corporation, union)
+        - A post office or postcode
+        - A holiday or working day
+        - A bank
+        - A phone prefix or area code
+        - Something else
+    validations: { required: true }
+  - type: input
+    id: record
+    attributes:
+      label: Which record?
+      description: Its Deshkit id if you know it, or its name and district
+      placeholder: up-30260072, or Savar in Dhaka
+    validations: { required: true }
+  - type: textarea
+    id: change
+    attributes:
+      label: What does it say now, and what should it say?
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Link to an official source
+      description: A gazette, a notice, or a page on a .gov.bd site. We cannot change data without one.
+      placeholder: https://
+    validations: { required: true }
