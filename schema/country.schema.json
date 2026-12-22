@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:country:1",
+  "title": "Country facts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name_en",
+    "name_bn",
+    "iso_alpha2",
+    "iso_alpha3",
+    "iso_numeric",
+    "calling_code",
+    "time_zone",
+    "utc_offset",
+    "daylight_saving",
+    "weekend",
+    "sources"
+  ],
+  "properties": {
+    "name_en": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+    },
+    "name_bn": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+    },
+    "iso_alpha2": {
+      "const": "BD"
+    },
+    "iso_alpha3": {
+      "const": "BGD"
+    },
+    "iso_numeric": {
+      "const": "050"
+    },
+    "calling_code": {
+      "const": "+880"
+    },
+    "time_zone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "utc_offset": {
+      "type": "string",
+      "pattern": "^\\+\\d{2}:\\d{2}$"
+    },
+    "daylight_saving": {
+      "type": "boolean"
+    },
+    "weekend": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "friday",
+          "saturday"
+        ]
+      }
+    },
+    "sources": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+    }
+  }
+}

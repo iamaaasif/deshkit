@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:bangla_calendar:1",
+  "title": "Names used in the Bangla calendar",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "months",
+    "seasons",
+    "weekdays",
+    "sources"
+  ],
+  "properties": {
+    "months": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "number",
+          "bn",
+          "en",
+          "season"
+        ],
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "bn": {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+          },
+          "en": {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+          },
+          "season": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          }
+        }
+      }
+    },
+    "seasons": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "number",
+          "bn",
+          "en",
+          "meaning"
+        ],
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "bn": {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+          },
+          "en": {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "weekdays": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "number",
+          "bn",
+          "en"
+        ],
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7
+          },
+          "bn": {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+          },
+          "en": {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+          }
+        }
+      }
+    },
+    "sources": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+    }
+  }
+}

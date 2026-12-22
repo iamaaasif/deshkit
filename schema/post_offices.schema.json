@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:post_offices:1",
+  "title": "Post offices and postcodes",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "postcode",
+      "name_en",
+      "thana",
+      "district_id",
+      "upazila_id",
+      "city_corporation_id",
+      "link_method",
+      "lat",
+      "lon",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^po-[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "postcode": {
+        "type": "string",
+        "pattern": "^[1-9]\\d{3}$"
+      },
+      "name_en": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+      },
+      "thana": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+      },
+      "district_id": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/district_id"
+      },
+      "upazila_id": {
+        "anyOf": [
+          {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/upazila_id"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "city_corporation_id": {
+        "anyOf": [
+          {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/city_corporation_id"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "link_method": {
+        "enum": [
+          "thana_name",
+          "metro_thana",
+          "coordinates",
+          "manual",
+          "district"
+        ]
+      },
+      "lat": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/lat"
+      },
+      "lon": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/lon"
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}

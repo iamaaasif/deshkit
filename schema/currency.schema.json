@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:currency:1",
+  "title": "The taka",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "code",
+    "numeric_code",
+    "symbol",
+    "short_en",
+    "name_en",
+    "name_bn",
+    "unit_en",
+    "unit_bn",
+    "minor_unit_en",
+    "minor_unit_bn",
+    "minor_units",
+    "decimals",
+    "sources"
+  ],
+  "properties": {
+    "code": {
+      "const": "BDT"
+    },
+    "numeric_code": {
+      "const": "050"
+    },
+    "symbol": {
+      "const": "৳"
+    },
+    "short_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_en": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+    },
+    "name_bn": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+    },
+    "unit_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unit_bn": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+    },
+    "minor_unit_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "minor_unit_bn": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+    },
+    "minor_units": {
+      "const": 100
+    },
+    "decimals": {
+      "const": 2
+    },
+    "sources": {
+      "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+    }
+  }
+}

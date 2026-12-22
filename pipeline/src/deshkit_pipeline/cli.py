@@ -4,7 +4,8 @@ import argparse
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from .build import boundaries, geo
+from . import emit
+from .build import boundaries, geo, records
 from .checks import run
 from .dataset import load
 from .fetch import FetchFailed, SourceFormatChanged, fetch, raw_dir
@@ -44,8 +45,19 @@ def _geography() -> int:
     return 0
 
 
+def _build() -> int:
+    ds = load()
+    manifest = emit.write_dist(ds)
+    emit.write_libraries(ds, records.build(ds))
+    for name, count in manifest["records"].items():
+        print(f"{name}: {count}")
+    print(f"data {manifest['data_version']}: {len(manifest['files'])} files in dist/")
+    return 0
+
+
 def _check() -> int:
-    results = run(load(), boundaries.load())
+    ds = load()
+    results = run(ds, boundaries.load()) | {"library data": emit.stale_libraries(ds, records.build(ds))}
     for name, problems in results.items():
         print(f"{name}: {len(problems) or 'ok'}")
         for line in problems:
@@ -68,11 +80,12 @@ def main(argv: list[str] | None = None) -> int:
     step.add_argument("source", nargs="*", help="source ids; all when left out")
     commands.add_parser("geography", help="rebuild the geography and post office tables from the local copies")
     commands.add_parser("verify-holidays", help="compare the holiday files with the official documents")
+    commands.add_parser("build", help="write dist/ and the data inside the libraries")
     commands.add_parser("check", help="run the quality checks on data/")
     args = parser.parse_args(argv)
     if args.command == "fetch":
         return _fetch(args.source)
-    steps = {"geography": _geography, "check": _check, "verify-holidays": _verify_holidays}
+    steps = {"geography": _geography, "build": _build, "check": _check, "verify-holidays": _verify_holidays}
     return steps[args.command]()
 
 

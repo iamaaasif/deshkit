@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:mobile_prefixes:1",
+  "title": "Mobile phone prefixes and the operator each was given to",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "prefix",
+      "operator",
+      "brand",
+      "status",
+      "note",
+      "sources"
+    ],
+    "properties": {
+      "prefix": {
+        "type": "string",
+        "pattern": "^01\\d$"
+      },
+      "operator": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "brand": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "status": {
+        "enum": [
+          "active",
+          "spare",
+          "closed"
+        ]
+      },
+      "note": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}

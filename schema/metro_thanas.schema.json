@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:metro_thanas:1",
+  "title": "Postal thanas inside city corporations (postal units, not administrative ones)",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name_en",
+      "city_corporation_id",
+      "district_id",
+      "postcodes",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^mt-[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "name_en": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+      },
+      "city_corporation_id": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/city_corporation_id"
+      },
+      "district_id": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/district_id"
+      },
+      "postcodes": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "pattern": "^[1-9]\\d{3}$"
+        }
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}

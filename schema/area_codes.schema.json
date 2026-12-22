@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:area_codes:1",
+  "title": "Fixed-line area codes, zones, operators and IP telephony codes",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "code",
+      "type",
+      "name",
+      "district_ids",
+      "upazila_id",
+      "status",
+      "sources"
+    ],
+    "properties": {
+      "code": {
+        "type": "string",
+        "pattern": "^0\\d{1,4}$"
+      },
+      "type": {
+        "enum": [
+          "area",
+          "zone",
+          "pstn",
+          "ip_telephony"
+        ]
+      },
+      "name": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+      },
+      "district_ids": {
+        "type": "array",
+        "items": {
+          "$ref": "urn:deshkit:schema:common:1#/$defs/district_id"
+        }
+      },
+      "upazila_id": {
+        "anyOf": [
+          {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/upazila_id"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "status": {
+        "enum": [
+          "active",
+          "old",
+          "unconfirmed"
+        ]
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}

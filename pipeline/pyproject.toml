@@ -8,7 +8,13 @@ version = "0.1.0"
 description = "Builds the Deshkit data from its sources. Not published."
 requires-python = ">=3.12"
 license = "MIT"
-dependencies = ["pyyaml>=6", "shapely>=2.1", "jsonschema>=4.25", "deshkit"]
+dependencies = [
+    "pyyaml>=6",
+    "shapely>=2.1",
+    "jsonschema>=4.25",
+    "deshkit",
+    "topojson>=2.2",
+]
 
 [project.scripts]
 deshkit-pipeline = "deshkit_pipeline.cli:main"

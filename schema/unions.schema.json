@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:unions:1",
+  "title": "Unions",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "bbs_code",
+      "iso_code",
+      "level",
+      "name_en",
+      "name_bn",
+      "aliases",
+      "parent_id",
+      "lat",
+      "lon",
+      "area_sqkm",
+      "website",
+      "valid_from",
+      "valid_to",
+      "replaced_by",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/union_id"
+      },
+      "bbs_code": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^\\d{8}$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "iso_code": {
+        "type": "null"
+      },
+      "level": {
+        "const": "union"
+      },
+      "name_en": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+      },
+      "name_bn": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "$ref": "urn:deshkit:schema:common:1#/$defs/alias"
+        }
+      },
+      "parent_id": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/upazila_id"
+      },
+      "lat": {
+        "anyOf": [
+          {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/lat"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "lon": {
+        "anyOf": [
+          {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/lon"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "area_sqkm": {
+        "anyOf": [
+          {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "website": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "valid_from": {
+        "anyOf": [
+          {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/date"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "valid_to": {
+        "anyOf": [
+          {
+            "$ref": "urn:deshkit:schema:common:1#/$defs/date"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "replaced_by": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}
