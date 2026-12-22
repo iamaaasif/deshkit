@@ -10,7 +10,8 @@
     "packages/mcp/src",
     "packages/mcp/test",
     "packages/mcp/*.config.ts",
-    "api"
+    "api",
+    "tools/docs-reference.ts"
   ],
   "exclude": ["**/dist", "**/node_modules"]
 }

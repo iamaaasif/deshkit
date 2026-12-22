@@ -32,5 +32,6 @@
     "packages/boundaries/*.config.ts",
     "tools/*.ts",
     "*.config.ts"
-  ]
+  ],
+  "exclude": ["tools/docs-reference.ts", "**/dist", "**/node_modules"]
 }
