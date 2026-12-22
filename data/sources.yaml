@@ -42,7 +42,7 @@
   licence: Unicode-3.0
   redistribute: true
   attribution: Contains data from the Unicode CLDR, Unicode License v3.
-  used_for: ISO 3166-2 codes, weekday names, currency names; number formats and spellings as a test oracle
+  used_for: ISO 3166-2 codes, weekday names, currency names and the Bangla words for 0 to 99
   fetcher: cldr
   checked_at: 2026-12-22
 - id: bb-banks

@@ -1,10 +1,37 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
-  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
-  "files": {
-    "includes": ["packages/js/**", "packages/mcp/**", "api/**", "tools/**", "*.json", "!packages/js/src/data"]
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
   },
-  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 120 },
-  "javascript": { "formatter": { "quoteStyle": "single" } },
-  "linter": { "rules": { "preset": "recommended" } }
+  "files": {
+    "includes": [
+      "packages/js/**",
+      "packages/boundaries/**",
+      "packages/mcp/**",
+      "api/**",
+      "tools/**",
+      "*.json",
+      "*.ts",
+      "!packages/js/src/data",
+      "!packages/boundaries/data",
+      "!**/*.md"
+    ]
+  },
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 120
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single"
+    }
+  },
+  "linter": {
+    "rules": {
+      "preset": "recommended"
+    }
+  }
 }

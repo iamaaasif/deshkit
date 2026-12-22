@@ -27,12 +27,12 @@ from .holiday import (
     is_working_day,
     next_working_day,
 )
-from .meta import DATA_LICENSE, DATA_VERSION, attribution
+from .meta import DATA_LICENSE, DATA_VERSION, Country, Currency, attribution, country, currency
 from .names import Season, format_bangla_date, season
 from .numbers import NumberInput, format_money, format_number, parse_number
 from .phone import AreaCode, MobilePrefix, PhoneResult, area_codes, format_phone, mobile_prefixes, parse_phone
 from .plain import to_plain
-from .postal import PostcodeResult, PostOffice, PostOfficeMatch, lookup_postcode, search_post_offices
+from .postal import PostcodeResult, PostOffice, PostOfficeMatch, lookup_postcode, post_offices, search_post_offices
 from .text import is_bangla, normalize_bangla, search_key, to_bangla_digits, to_latin_digits
 from .validate import (
     ValidationResult,
@@ -52,6 +52,8 @@ __all__ = [
     "BanglaDate",
     "Bank",
     "BankType",
+    "Country",
+    "Currency",
     "DateInput",
     "DeshkitError",
     "Era",
@@ -77,6 +79,8 @@ __all__ = [
     "attribution",
     "banks",
     "children",
+    "country",
+    "currency",
     "format_bangla_date",
     "format_money",
     "format_number",
@@ -98,6 +102,7 @@ __all__ = [
     "parents",
     "parse_number",
     "parse_phone",
+    "post_offices",
     "search_key",
     "search_places",
     "search_post_offices",

@@ -24,6 +24,20 @@ final class Deshkit
         return self::meta('attribution');
     }
 
+    /** Codes, time zone and weekend of Bangladesh. */
+    public static function country(): Country
+    {
+        // @phpstan-ignore argument.type (the pipeline checks this file against its schema)
+        return new Country(...Data::camelKeys(Data::load('meta')['country']));
+    }
+
+    /** Codes and names of the taka. */
+    public static function currency(): Currency
+    {
+        // @phpstan-ignore argument.type (the pipeline checks this file against its schema)
+        return new Currency(...Data::camelKeys(Data::load('meta')['currency']));
+    }
+
     // Calendar
 
     public static function toBanglaDate(string|\DateTimeInterface $date): BanglaDate
@@ -226,6 +240,12 @@ final class Deshkit
     public static function lookupPostcode(string $code): PostcodeResult
     {
         return Postal::lookupPostcode($code);
+    }
+
+    /** @return list<PostOffice> every post office, or those of one district */
+    public static function postOffices(?string $districtId = null): array
+    {
+        return Postal::postOffices($districtId);
     }
 
     /**

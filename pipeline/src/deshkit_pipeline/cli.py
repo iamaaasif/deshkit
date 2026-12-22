@@ -49,6 +49,7 @@ def _build() -> int:
     ds = load()
     manifest = emit.write_dist(ds)
     emit.write_libraries(ds, records.build(ds))
+    emit.write_map_package()
     for name, count in manifest["records"].items():
         print(f"{name}: {count}")
     print(f"data {manifest['data_version']}: {len(manifest['files'])} files in dist/")

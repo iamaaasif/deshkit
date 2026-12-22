@@ -39,9 +39,35 @@ jobs:
         with: { persist-credentials: false }
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with: { python-version: '${{ matrix.python }}' }
-      - run: uv sync --locked
-      - run: uv run ruff check . && uv run ruff format --check . && uv run mypy
-      - run: uv run pytest
+      # pandas and shapely may not have builds for the newest Python yet. Their tests are skipped there.
+      - run: uv sync --locked ${{ matrix.python == '3.15' && '--no-group extras' || '' }}
+      - run: uv run --no-sync ruff check . && uv run --no-sync ruff format --check .
+      - run: uv run --no-sync mypy
+        if: matrix.python != '3.15'
+      - run: uv run --no-sync pytest
+  packages:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with: { version: 12 }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 24, cache: pnpm }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with: { python-version: '3.13' }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: tools/package-test.sh js python
+      - run: tools/package-test.sh php
+        if: runner.os == 'Linux'
+      - run: node tools/budgets.mjs
+        if: runner.os == 'Linux'
   data:
     runs-on: ubuntu-latest
     defaults: { run: { working-directory: pipeline } }

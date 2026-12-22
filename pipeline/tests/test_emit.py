@@ -12,6 +12,7 @@ from shapely.geometry import shape
 from deshkit_pipeline import emit
 from deshkit_pipeline.build import boundaries, records
 from deshkit_pipeline.dataset import Dataset, load
+from deshkit_pipeline.paths import ROOT
 
 
 @pytest.fixture(scope="module")
@@ -119,9 +120,25 @@ def test_the_levels_cover_the_same_ground(ds: Dataset) -> None:
 
 def test_changed_library_data_is_noticed(ds: Dataset, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(emit, "LIBRARIES", {"js": tmp_path})
+    for name in ("LICENSE", "LICENSE-DATA"):
+        (tmp_path / name).write_text("text", encoding="utf-8")
     monkeypatch.setattr(emit, "ROOT", tmp_path)
     data = records.build(ds)
     emit.write_libraries(ds, data)
     assert emit.stale_libraries(ds, data) == []
     (tmp_path / "banks.json").write_text("{}", encoding="utf-8")
     assert emit.stale_libraries(ds, data) == ["banks.json is out of date; run deshkit-pipeline build"]
+
+
+def test_the_map_package_has_the_current_boundaries(dist: Path) -> None:
+    package = ROOT / "packages/boundaries/data"
+    built = {p.stem + ".json": p.read_text(encoding="utf-8") for p in (dist / "boundaries").glob("*.topojson")}
+    assert built == {p.name: p.read_text(encoding="utf-8") for p in package.glob("*.json")}
+
+
+@pytest.mark.parametrize("package", ["js", "python", "php", "boundaries"])
+def test_each_package_carries_the_licence_texts(package: str) -> None:
+    text = (ROOT / "packages" / package / "ATTRIBUTION.md").read_text(encoding="utf-8")
+    assert "Copyright (c) 2014 Nuhil Mehdy" in text
+    assert "UNICODE LICENSE V3" in text.upper()
+    assert (ROOT / "packages" / package / "LICENSE-DATA").exists()

@@ -16,7 +16,19 @@
     "declaration": true,
     "noEmit": true,
     "types": ["node"],
-    "allowImportingTsExtensions": true
+    "allowImportingTsExtensions": true,
+    "paths": {
+      "deshkit": ["./packages/js/src/index.ts"],
+      "@deshkit/boundaries": ["./packages/boundaries/src/index.ts"]
+    }
   },
-  "include": ["packages/js/src", "packages/js/test"]
+  "include": [
+    "packages/*/src",
+    "packages/*/test",
+    "packages/*/*.config.ts",
+    "api/*/src",
+    "api/*/test",
+    "tools/*.ts",
+    "*.config.ts"
+  ]
 }

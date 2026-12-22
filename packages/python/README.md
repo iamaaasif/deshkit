@@ -1,1 +1,1 @@
-# Deshkit for Python
+# deshkit

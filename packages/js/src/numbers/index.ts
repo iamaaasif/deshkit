@@ -5,7 +5,14 @@ import { type Decimal, type NumberInput, parseDecimal, type Rounding, round, toD
 
 export { toBanglaDigits, toLatinDigits } from '../text/index.ts';
 export type { NumberInput, Rounding } from './decimal.ts';
-export { type AmountWordsOptions, amountToWords, numberToWords, type WordsOptions } from './words.ts';
+export {
+  type AmountWordsOptions,
+  amountToWords,
+  type Lang,
+  numberToWords,
+  type WordStyle,
+  type WordsOptions,
+} from './words.ts';
 
 export type Digits = 'latin' | 'bangla';
 export type NumberSystem = 'south_asian' | 'international';

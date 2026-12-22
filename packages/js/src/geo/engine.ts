@@ -73,11 +73,21 @@ export function buildIndex(tables: unknown[], aliases: unknown): Index {
     .map(
       (row): Place =>
         Object.freeze({
-          isoCode: null,
-          level: 'union' as const,
-          areaSqkm: null,
-          ...row,
+          id: row.id,
+          bbsCode: row.bbsCode,
+          isoCode: row.isoCode ?? null,
+          level: row.level ?? 'union',
+          nameEn: row.nameEn,
+          nameBn: row.nameBn,
           aliases: Object.freeze(names.get(row.id) ?? []),
+          parentId: row.parentId,
+          lat: row.lat,
+          lon: row.lon,
+          areaSqkm: row.areaSqkm ?? null,
+          website: row.website,
+          validFrom: row.validFrom,
+          validTo: row.validTo,
+          replacedBy: row.replacedBy,
         }),
     );
   const index: Index = { places, byId: new Map(), byCode: new Map(), children: new Map() };

@@ -2,7 +2,7 @@ import { type DateInput, fromDayNumber, parseDate } from '../calendar/dates.ts';
 import data from '../data/holidays.json' with { type: 'json' };
 import { DeshkitError } from '../errors.ts';
 import { oneOf, text, whole } from '../options.ts';
-import { lazy, readTable } from '../table.ts';
+import { lazy, open, readTable } from '../table.ts';
 import { clean } from '../text/index.ts';
 
 export type OfficeKind = 'government' | 'bank';
@@ -55,11 +55,11 @@ interface Stored {
   /** Districts of the places without a BBS code. */
   uncoded: Record<string, string>;
 }
-const stored = data as Stored;
+const stored = /* @__PURE__ */ lazy(() => open(data) as Stored);
 const byYear = /* @__PURE__ */ lazy(() => {
-  const out = new Map<number, Holiday[]>(stored.years.map((y) => [y, []]));
+  const out = new Map<number, Holiday[]>(stored().years.map((y) => [y, []]));
   for (const row of readTable<Omit<Holiday, 'nameEn' | 'nameBn'>>(data)) {
-    const [nameEn, nameBn] = stored.names[row.key] as [string, string];
+    const [nameEn, nameBn] = stored().names[row.key] as [string, string];
     const { date, key, ...rest } = row;
     out.get(Number(date.slice(0, 4)))?.push(Object.freeze({ date, key, nameEn, nameBn, ...rest }));
   }
@@ -68,13 +68,13 @@ const byYear = /* @__PURE__ */ lazy(() => {
 
 /** The years with holiday data. */
 export function holidayYears(): number[] {
-  return [...stored.years];
+  return [...stored().years];
 }
 
 function ofYear(year: number): Holiday[] {
   const found = byYear().get(year);
   if (!found) {
-    const [first, last] = [stored.years[0], stored.years.at(-1)];
+    const [first, last] = [stored().years[0], stored().years.at(-1)];
     throw new DeshkitError('year_not_covered', `there is no holiday data for ${year}; it covers ${first} to ${last}`);
   }
   return found;
@@ -85,8 +85,8 @@ function districtOf(regionId: string | null): string | null {
   if (regionId === null) return null;
   const id = clean(text('region_id', regionId)).toLowerCase();
   const code = /^(?:ds|up|cc|un)-([0-9]{4})/.exec(id)?.[1];
-  const district = code ? `ds-${code}` : Object.hasOwn(stored.uncoded, id) ? stored.uncoded[id] : undefined;
-  if (district && stored.districts.includes(district)) return district;
+  const district = code ? `ds-${code}` : Object.hasOwn(stored().uncoded, id) ? stored().uncoded[id] : undefined;
+  if (district && stored().districts.includes(district)) return district;
   if (id.startsWith('dv-')) {
     throw new DeshkitError('invalid_argument', 'region_id must be a district or a place inside one');
   }
@@ -135,7 +135,7 @@ export function isHoliday(date: DateInput, options: WorkingDayOptions = {}): boo
 function works(dayNumber: number, kind: OfficeKind, district: string | null): boolean {
   const date = fromDayNumber(dayNumber);
   const closed = closedOn(date, Number(date.slice(0, 4)), kind, district);
-  if (stored.working_days.some(([d, opens]) => d === date && opens.includes(kind))) return true;
+  if (stored().working_days.some(([d, opens]) => d === date && opens.includes(kind))) return true;
   const weekday = (((dayNumber + 3) % 7) + 7) % 7; // 0 is Monday
   return weekday !== 4 && weekday !== 5 && !closed;
 }

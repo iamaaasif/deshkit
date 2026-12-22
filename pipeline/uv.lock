@@ -205,6 +205,11 @@ version = "0.1.0"
 source = { editable = "../packages/python" }
 
 [package.metadata]
+requires-dist = [
+    { name = "pandas", marker = "extra == 'pandas'", specifier = ">=2.2" },
+    { name = "shapely", marker = "extra == 'geo'", specifier = ">=2.0" },
+]
+provides-extras = ["pandas", "geo"]
 
 [package.metadata.requires-dev]
 dev = [
@@ -213,6 +218,12 @@ dev = [
     { name = "pytest", specifier = ">=9" },
     { name = "pytest-cov", specifier = ">=7" },
     { name = "ruff", specifier = ">=0.15" },
+]
+extras = [
+    { name = "pandas", specifier = ">=2.2" },
+    { name = "pandas-stubs", specifier = ">=2.2" },
+    { name = "shapely", specifier = ">=2.0" },
+    { name = "types-shapely", specifier = ">=2.0" },
 ]
 
 [[package]]

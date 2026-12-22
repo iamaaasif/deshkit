@@ -59,6 +59,21 @@ def _entries() -> list[Entry[PostOffice]]:
     return out
 
 
+def _read_district(id: str | None) -> str | None:
+    if id is None:
+        return None
+    place = get_place(id)
+    if place.level != "district":
+        raise DeshkitError("invalid_argument", "district_id must be a district")
+    return place.id
+
+
+def post_offices(*, district_id: str | None = None) -> list[PostOffice]:
+    """Every post office, or those of one district."""
+    district = _read_district(district_id)
+    return [o for o in _offices() if district is None or o.district_id == district]
+
+
 def postcode_exists(code: str) -> bool:
     return any(o.postcode == code for o in _offices())
 
@@ -79,11 +94,9 @@ def search_post_offices(query: str, *, district_id: str | None = None, limit: in
     whole("limit", limit, 1, 100)
     keys = query_keys(query)
     entries = _entries()
-    if district_id is not None:
-        district = get_place(district_id)
-        if district.level != "district":
-            raise DeshkitError("invalid_argument", "district_id must be a district")
-        entries = [e for e in entries if e.item.district_id == district.id]
+    district = _read_district(district_id)
+    if district is not None:
+        entries = [e for e in entries if e.item.district_id == district]
     digits = keys[0]
     if re.fullmatch("[0-9]+", digits):
         found = [e.item for e in entries if e.item.postcode.startswith(digits)][:limit]

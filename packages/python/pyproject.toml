@@ -6,13 +6,27 @@ build-backend = "hatchling.build"
 name = "deshkit"
 version = "0.1.0"
 description = "Bangladesh reference data and helpers: places, postcodes, holidays, Bangla calendar, taka, phone and ID formats"
+readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-DATA", "ATTRIBUTION.md"]
 authors = [{ name = "Abdullah Al Asif" }]
 dependencies = []
 
+[project.optional-dependencies]
+pandas = ["pandas>=2.2"]
+geo = ["shapely>=2.0"]
+
+[project.scripts]
+deshkit = "deshkit._cli:run"
+
 [dependency-groups]
 dev = ["pytest>=9", "pytest-cov>=7", "hypothesis>=6.150", "mypy>=1.19", "ruff>=0.15"]
+# For the optional parts. A group of its own, because a new Python has no pandas or shapely at first.
+extras = ["pandas>=2.2", "pandas-stubs>=2.2", "shapely>=2.0", "types-shapely>=2.0"]
+
+[tool.uv]
+default-groups = ["dev", "extras"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/deshkit"]

@@ -1,17 +1,19 @@
 """Read the bundled data files. Each is read once, on first use."""
 
 import json
+import os
 from collections.abc import Iterator
 from functools import cache
-from pathlib import Path
 from typing import Any
 
-_DIR = Path(__file__).parent / "data"
+# Not pathlib: importing it takes a tenth of the time of `import deshkit`.
+_DIR = os.path.join(os.path.dirname(__file__), "data")
 
 
 @cache
 def load(name: str) -> Any:
-    return json.loads((_DIR / f"{name}.json").read_text(encoding="utf-8"))
+    with open(os.path.join(_DIR, f"{name}.json"), encoding="utf-8") as file:
+        return json.load(file)
 
 
 def rows(table: Any) -> Iterator[dict[str, Any]]:

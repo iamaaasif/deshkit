@@ -1,7 +1,8 @@
 import language from '../data/language.json' with { type: 'json' };
 import { text as checkText } from '../options.ts';
+import { open } from '../table.ts';
 
-const { accents, latin, bangla } = language as {
+const { accents, latin, bangla } = /* @__PURE__ */ open(language) as {
   accents: Record<string, string>;
   latin: [string, string][];
   bangla: [string, string][];

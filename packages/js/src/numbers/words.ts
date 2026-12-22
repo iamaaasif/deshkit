@@ -1,10 +1,11 @@
 import language from '../data/language.json' with { type: 'json' };
 import { DeshkitError } from '../errors.ts';
 import { oneOf } from '../options.ts';
+import { open } from '../table.ts';
 import { type NumberInput, round, toDecimal } from './decimal.ts';
 import type { NumberSystem } from './index.ts';
 
-const BANGLA = (language as { number_words: string[] }).number_words;
+const BANGLA = /* @__PURE__ */ (open(language) as { number_words: string[] }).number_words;
 const ONES = (
   'Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen ' +
   'Seventeen Eighteen Nineteen'

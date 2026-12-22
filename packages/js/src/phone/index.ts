@@ -1,7 +1,7 @@
 import telecom from '../data/telecom.json' with { type: 'json' };
 import { DeshkitError } from '../errors.ts';
 import { oneOf } from '../options.ts';
-import { lazy, readTable } from '../table.ts';
+import { lazy, open, readTable } from '../table.ts';
 import { clean } from '../text/index.ts';
 
 export interface MobilePrefix {
@@ -41,9 +41,9 @@ export interface PhoneResult {
 
 export type PhoneStyle = 'national' | 'international' | 'e164';
 
-const { mobile_prefixes, area_codes } = telecom as { mobile_prefixes: unknown; area_codes: unknown };
-const prefixes = /* @__PURE__ */ lazy(() => readTable<MobilePrefix>(mobile_prefixes));
-const codes = /* @__PURE__ */ lazy(() => readTable<AreaCode>(area_codes));
+const stored = /* @__PURE__ */ lazy(() => open(telecom) as { mobile_prefixes: unknown; area_codes: unknown });
+const prefixes = /* @__PURE__ */ lazy(() => readTable<MobilePrefix>(stored().mobile_prefixes));
+const codes = /* @__PURE__ */ lazy(() => readTable<AreaCode>(stored().area_codes));
 const longestFirst = /* @__PURE__ */ lazy(() => [...codes()].sort((a, b) => b.code.length - a.code.length));
 
 /** The prefixes 010 to 019 and the operator each was given to. */

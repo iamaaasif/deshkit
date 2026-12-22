@@ -1,0 +1,47 @@
+{
+  "name": "@deshkit/boundaries",
+  "version": "0.1.0",
+  "description": "Map boundaries of Bangladesh's divisions, districts and upazilas, and the upazila a point is in",
+  "license": "(MIT AND CC-BY-4.0)",
+  "author": "Abdullah Al Asif",
+  "type": "module",
+  "sideEffects": false,
+  "keywords": [
+    "bangladesh",
+    "boundaries",
+    "map",
+    "topojson",
+    "geojson",
+    "districts",
+    "upazila"
+  ],
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "files": [
+    "dist",
+    "data",
+    "LICENSE-DATA",
+    "ATTRIBUTION.md"
+  ],
+  "scripts": {
+    "build": "tsdown"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

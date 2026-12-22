@@ -1,5 +1,6 @@
 import names from '../data/bangla_calendar.json' with { type: 'json' };
 import { oneOf, whole } from '../options.ts';
+import { open } from '../table.ts';
 import { toBanglaDigits } from '../text/index.ts';
 import { toBanglaDate } from './bangla.ts';
 import { type DateInput, parseDate } from './dates.ts';
@@ -13,7 +14,7 @@ export interface Season extends Name {
   /** The nearest English word, such as `monsoon`. */
   meaning: string;
 }
-const { months, seasons, weekdays } = names as {
+const { months, seasons, weekdays } = /* @__PURE__ */ open(names) as {
   months: (Name & { season: number })[];
   seasons: Season[];
   weekdays: Name[];

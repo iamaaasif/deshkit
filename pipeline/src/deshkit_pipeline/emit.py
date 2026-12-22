@@ -18,7 +18,7 @@ from topojson.core.topology import Topology
 from .build import boundaries, records
 from .build.records import Datasets, Record
 from .dataset import Dataset
-from .paths import DIST, ROOT, SCHEMA
+from .paths import DATA, DIST, ROOT, SCHEMA
 
 COARSE = 0.01  # degrees, about 1 km: the small version of the boundaries
 LIBRARIES = {
@@ -165,6 +165,12 @@ def write_boundaries(data: Datasets, folder: Path) -> None:
             _write(folder / f"{name}.{size}.topojson", _json(topology, compact=True))
 
 
+def write_map_package(dist: Path = DIST) -> None:
+    """Copy the TopoJSON files into the npm package with the boundaries."""
+    for path in (dist / "boundaries").glob("*.topojson"):
+        _write(ROOT / "packages/boundaries/data" / f"{path.stem}.json", path.read_text(encoding="utf-8"))
+
+
 # Library data
 
 
@@ -234,6 +240,8 @@ def write_libraries(ds: Dataset, data: Datasets) -> None:
     for folder in LIBRARIES.values():
         for name, body in library_files(ds, data).items():
             _write(folder / name, body)
+    for path, body in _notices(ds).items():
+        _write(path, body)
 
 
 def stale_libraries(ds: Dataset, data: Datasets) -> list[str]:
@@ -244,6 +252,9 @@ def stale_libraries(ds: Dataset, data: Datasets) -> list[str]:
             path = folder / name
             if not path.exists() or path.read_text(encoding="utf-8") != body:
                 out.append(f"{path.relative_to(ROOT)} is out of date; run deshkit-pipeline build")
+    for path, body in _notices(ds).items():
+        if not path.exists() or path.read_text(encoding="utf-8") != body:
+            out.append(f"{path.relative_to(ROOT)} is out of date; run deshkit-pipeline build")
     return out
 
 
@@ -253,7 +264,28 @@ def stale_libraries(ds: Dataset, data: Datasets) -> list[str]:
 def _attribution_page(ds: Dataset) -> str:
     lines = ["# Attribution", "", records.attribution(ds), "", "| Source | Licence | Used for |", "| --- | --- | --- |"]
     lines += [f"| [{s.name}]({s.url}) | {s.licence} | {s.used_for} |" for s in ds.sources.values()]
+    lines += ["", "## Licence texts that must travel with the data"]
+    for path in sorted((DATA / "licences").glob("*.txt")):
+        lines += [
+            "",
+            f"### {ds.sources[path.stem].name}",
+            "",
+            "```text",
+            path.read_text(encoding="utf-8").strip(),
+            "```",
+        ]
     return "\n".join(lines) + "\n"
+
+
+def _notices(ds: Dataset) -> dict[Path, str]:
+    """Licence files that each package carries, because a package has to be complete by itself."""
+    texts = {name: (ROOT / name).read_text(encoding="utf-8") for name in ("LICENSE", "LICENSE-DATA")}
+    texts["ATTRIBUTION.md"] = _attribution_page(ds)
+    return {
+        ROOT / "packages" / package / name: text
+        for package in (*LIBRARIES, "boundaries")
+        for name, text in texts.items()
+    }
 
 
 def write_dist(ds: Dataset, folder: Path = DIST) -> dict[str, Any]:

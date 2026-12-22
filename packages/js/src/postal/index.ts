@@ -43,6 +43,19 @@ const keyed = /* @__PURE__ */ lazy((): NameKeys<PostOffice & { id: string }>[] =
   }),
 );
 
+/** Every post office, or those of one district. */
+export function postOffices(options: { districtId?: string | null } = {}): PostOffice[] {
+  const district = readDistrict(options.districtId);
+  return all().filter((o) => district === null || o.districtId === district);
+}
+
+function readDistrict(id: string | null | undefined): string | null {
+  if (id === null || id === undefined) return null;
+  const place = getPlace(id);
+  if (place.level === 'district') return place.id;
+  throw new DeshkitError('invalid_argument', 'district_id must be a district');
+}
+
 export function cleanPostcode(code: string): string {
   return clean(String(code));
 }
@@ -68,11 +81,8 @@ export function searchPostOffices(
   const { districtId = null, limit = 10 } = options;
   whole('limit', limit, 1, 100);
   const keys = queryKeys(query);
-  const district = districtId === null ? null : getPlace(districtId);
-  if (district && district.level !== 'district') {
-    throw new DeshkitError('invalid_argument', 'district_id must be a district');
-  }
-  const wanted = keyed().filter(({ item }) => !district || item.districtId === district.id);
+  const district = readDistrict(districtId);
+  const wanted = keyed().filter(({ item }) => district === null || item.districtId === district);
   const result = ({ id: _, ...postOffice }: PostOffice & { id: string }): PostOffice => postOffice;
   if (/^[0-9]+$/.test(keys.exact)) {
     return wanted

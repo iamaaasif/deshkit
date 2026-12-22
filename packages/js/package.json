@@ -6,6 +6,138 @@
   "author": "Abdullah Al Asif",
   "type": "module",
   "sideEffects": false,
+  "keywords": [
+    "bangladesh",
+    "bangla",
+    "bengali",
+    "geocode",
+    "districts",
+    "upazila",
+    "postcode",
+    "holidays",
+    "bangla-calendar",
+    "taka",
+    "bdt",
+    "nid",
+    "phone"
+  ],
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./calendar": {
+      "import": {
+        "types": "./dist/calendar.d.mts",
+        "default": "./dist/calendar.mjs"
+      },
+      "require": {
+        "types": "./dist/calendar.d.cts",
+        "default": "./dist/calendar.cjs"
+      }
+    },
+    "./geo": {
+      "import": {
+        "types": "./dist/geo.d.mts",
+        "default": "./dist/geo.mjs"
+      },
+      "require": {
+        "types": "./dist/geo.d.cts",
+        "default": "./dist/geo.cjs"
+      }
+    },
+    "./geo/full": {
+      "import": {
+        "types": "./dist/geo-full.d.mts",
+        "default": "./dist/geo-full.mjs"
+      },
+      "require": {
+        "types": "./dist/geo-full.d.cts",
+        "default": "./dist/geo-full.cjs"
+      }
+    },
+    "./holidays": {
+      "import": {
+        "types": "./dist/holidays.d.mts",
+        "default": "./dist/holidays.mjs"
+      },
+      "require": {
+        "types": "./dist/holidays.d.cts",
+        "default": "./dist/holidays.cjs"
+      }
+    },
+    "./numbers": {
+      "import": {
+        "types": "./dist/numbers.d.mts",
+        "default": "./dist/numbers.mjs"
+      },
+      "require": {
+        "types": "./dist/numbers.d.cts",
+        "default": "./dist/numbers.cjs"
+      }
+    },
+    "./phone": {
+      "import": {
+        "types": "./dist/phone.d.mts",
+        "default": "./dist/phone.mjs"
+      },
+      "require": {
+        "types": "./dist/phone.d.cts",
+        "default": "./dist/phone.cjs"
+      }
+    },
+    "./postal": {
+      "import": {
+        "types": "./dist/postal.d.mts",
+        "default": "./dist/postal.mjs"
+      },
+      "require": {
+        "types": "./dist/postal.d.cts",
+        "default": "./dist/postal.cjs"
+      }
+    },
+    "./text": {
+      "import": {
+        "types": "./dist/text.d.mts",
+        "default": "./dist/text.mjs"
+      },
+      "require": {
+        "types": "./dist/text.d.cts",
+        "default": "./dist/text.cjs"
+      }
+    },
+    "./validate": {
+      "import": {
+        "types": "./dist/validate.d.mts",
+        "default": "./dist/validate.mjs"
+      },
+      "require": {
+        "types": "./dist/validate.d.cts",
+        "default": "./dist/validate.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "bin": {
+    "deshkit": "./dist/bin.mjs"
+  },
+  "files": [
+    "dist",
+    "LICENSE-DATA",
+    "ATTRIBUTION.md"
+  ],
+  "scripts": {
+    "build": "tsdown"
+  },
   "engines": {
     "node": ">=22"
   }

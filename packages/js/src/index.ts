@@ -11,6 +11,7 @@ export {
   type PostcodeResult,
   type PostOffice,
   type PostOfficeMatch,
+  postOffices,
   searchPostOffices,
 } from './postal/index.ts';
 export type { MatchKind } from './search.ts';

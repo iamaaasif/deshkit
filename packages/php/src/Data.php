@@ -43,6 +43,17 @@ final class Data
         }
     }
 
+    /**
+     * One object as camelCase keys and values.
+     *
+     * @return array<string, mixed>
+     */
+    public static function camelKeys(mixed $object): array
+    {
+        /** @var array<string, mixed> $object */
+        return array_combine(array_map(self::camel(...), array_keys($object)), $object);
+    }
+
     private static function camel(string $name): string
     {
         return lcfirst(str_replace('_', '', ucwords($name, '_')));
