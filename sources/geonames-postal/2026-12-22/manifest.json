@@ -1,0 +1,19 @@
+{
+  "source_id": "geonames-postal",
+  "retrieved_at": "2026-12-22",
+  "version": null,
+  "files": [
+    {
+      "path": "BD.txt",
+      "url": "https://download.geonames.org/export/zip/BD.zip",
+      "sha256": "fbe4134676dd736ddebdb658543b138e4dbac3ff05e52366b54d7055e9fdca27",
+      "bytes": 112294
+    },
+    {
+      "path": "readme.txt",
+      "url": "https://download.geonames.org/export/zip/BD.zip",
+      "sha256": "513303e72114414236750877249e89b78c3b3e6e12b0e620436c5e40828b12b8",
+      "bytes": 2893
+    }
+  ]
+}

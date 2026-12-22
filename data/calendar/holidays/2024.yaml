@@ -1,0 +1,91 @@
+# Holidays of 2024. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2024
+gazette: gazette-2024
+bank_circular: bank-2024
+moon_dates_final: true  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 14, executive_order: 8, muslim: 5, hindu: 9, christian: 8, buddhist: 5, ethnic_minorities: 2, bank: 24}
+
+# The gazette prints 9 Poush 1431 for both 24 and 26 December. 26 December is 11 Poush.
+misprints:
+- "2024-12-26: no matching Bangla date (11/9/1431)"
+
+general:
+- {date: 2024-02-21, key: language_martyrs_day}
+- {date: 2024-03-17, key: mujib_birthday}
+- {date: 2024-03-26, key: independence_day}
+- {date: 2024-04-05, key: jumatul_bida}
+- {date: 2024-04-11, key: eid_ul_fitr}
+- {date: 2024-05-01, key: may_day}
+- {date: 2024-05-22, key: buddha_purnima}
+- {date: 2024-06-17, key: eid_ul_azha}
+- {date: 2024-08-15, key: mourning_day, status: cancelled, documents: [gazette-2024-08-13]}
+- {date: 2024-08-26, key: janmashtami}
+- {date: 2024-09-16, key: eid_e_miladunnabi}
+- {date: 2024-10-13, key: durga_puja_dashami}
+- {date: 2024-12-16, key: victory_day}
+- {date: 2024-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2024-02-26, key: shab_e_barat}
+- {date: 2024-04-07, key: shab_e_qadr}
+- {date: 2024-04-10, key: eid_ul_fitr_holiday}
+- {date: 2024-04-12, key: eid_ul_fitr_holiday}
+- {date: 2024-04-14, key: bangla_new_year}
+- {date: 2024-06-16, key: eid_ul_azha_holiday}
+- {date: 2024-06-18, key: eid_ul_azha_holiday}
+- {date: 2024-07-17, key: ashura}
+
+muslim:
+- {date: 2024-02-09, key: shab_e_miraj}
+- {date: 2024-04-13, key: eid_ul_fitr_holiday}
+- {date: 2024-06-19, key: eid_ul_azha_holiday}
+- {date: 2024-09-04, key: akheri_chahar_somba}
+- {date: 2024-10-15, key: fateha_e_yazdaham}
+
+hindu:
+- {date: 2024-02-14, key: saraswati_puja}
+- {date: 2024-03-08, key: shivaratri}
+- {date: 2024-03-25, key: dol_jatra}
+- {date: 2024-04-06, key: harichand_thakur_day}
+- {date: 2024-10-02, key: mahalaya}
+- {date: 2024-10-11, key: durga_puja_ashtami}
+- {date: 2024-10-12, key: durga_puja_nabami}
+- {date: 2024-10-16, key: lakshmi_puja}
+- {date: 2024-10-31, key: shyama_puja}
+
+christian:
+- {date: 2024-01-01, key: new_year}
+- {date: 2024-02-14, key: ash_wednesday}
+- {date: 2024-03-28, key: maundy_thursday}
+- {date: 2024-03-29, key: good_friday}
+- {date: 2024-03-30, key: holy_saturday}
+- {date: 2024-03-31, key: easter_sunday}
+- {date: 2024-12-24, key: christmas_holiday}
+- {date: 2024-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2024-02-23, key: maghi_purnima}
+- {date: 2024-04-13, key: chaitra_sankranti}
+- {date: 2024-07-20, key: ashari_purnima}
+- {date: 2024-09-16, key: modhu_purnima}
+- {date: 2024-10-16, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2024-04-12, key: boisabi}
+- {date: 2024-04-15, key: boisabi}
+
+bank:
+- {date: 2024-07-01, key: bank_holiday}
+- {date: 2024-12-31, key: bank_holiday}
+
+# Declared after the yearly list was published.
+special:
+- {date: 2024-01-07, key: national_election, closes: [government, bank], documents: [gazette-2023-12-28]}
+- {date: 2024-07-21, key: general_holiday_order, closes: [government], verified: false, documents: [news-2024-07-30]}
+- {date: 2024-07-22, key: general_holiday_order, closes: [government], verified: false, documents: [news-2024-07-30]}
+- {date: 2024-07-23, key: general_holiday_order, closes: [government], verified: false, documents: [news-2024-07-30]}
+- {date: 2024-08-05, key: general_holiday_order, closes: [government, bank], documents: [bank-2024-08-04]}
+- {date: 2024-08-06, key: general_holiday_order, closes: [government, bank], status: cancelled, verified: false, documents: [bank-2024-08-04, news-2024-08-05]}
+- {date: 2024-08-07, key: general_holiday_order, closes: [government, bank], status: cancelled, verified: false, documents: [bank-2024-08-04, news-2024-08-05]}
+- {date: 2024-10-10, key: durga_puja_holiday, closes: [government, bank], documents: [gazette-2024-10-08]}

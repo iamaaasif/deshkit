@@ -1,0 +1,13 @@
+{
+  "source_id": "bb-banks",
+  "retrieved_at": "2026-12-22",
+  "version": null,
+  "files": [
+    {
+      "path": "scheduled-banks.html",
+      "url": "https://www.bb.org.bd/en/index.php/links/links/9",
+      "sha256": "8ee496074272fa5c0592f8bfa09146440d83a36ca4fda7d16a60d0905fe0a254",
+      "bytes": 55459
+    }
+  ]
+}

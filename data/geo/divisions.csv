@@ -1,0 +1,9 @@
+id,bbs_code,iso_code,name_en,name_bn,lat,lon,area_sqkm,website,valid_from,valid_to,replaced_by,sources
+dv-10,10,BD-A,Barishal,বরিশাল,22.58481,90.35605,10669.3,barisaldiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode
+dv-20,20,BD-B,Chattogram,চট্টগ্রাম,22.66276,92.07700,31135.5,chittagongdiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode
+dv-30,30,BD-C,Dhaka,ঢাকা,23.53223,90.09378,20426.5,dhakadiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode
+dv-40,40,BD-D,Khulna,খুলনা,22.87844,89.35939,20606.9,khulnadiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode
+dv-45,45,BD-H,Mymensingh,ময়মনসিংহ,24.83518,90.58540,10511.4,mymensinghdiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode
+dv-50,50,BD-E,Rajshahi,রাজশাহী,24.60102,89.15440,18254.9,rajshahidiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode
+dv-55,55,BD-F,Rangpur,রংপুর,25.59504,89.39345,16242.6,rangpurdiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode
+dv-60,60,BD-G,Sylhet,সিলেট,24.69431,91.67294,12375.6,sylhetdiv.gov.bd,,,,hdx-cod-ab;nuhil-geocode

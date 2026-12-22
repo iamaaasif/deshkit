@@ -1,0 +1,105 @@
+# Holidays of 2026. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2026
+gazette: gazette-2026
+bank_circular: bank-2026
+moon_dates_final: true  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 14, executive_order: 14, muslim: 5, hindu: 9, christian: 8, buddhist: 7, ethnic_minorities: 2, bank: 28}
+
+# The gazette prints the Bangla year 1432 for 24 and 26 December. It is 1433.
+misprints:
+- "printed Bangla date 09/9/1432 is 2025-12-24"
+- "printed Bangla date 11/9/1432 is 2025-12-26"
+- "2026-12-24: no matching Bangla date (9/9/1433)"
+- "2026-12-26: no matching Bangla date (11/9/1433)"
+
+general:
+- {date: 2026-02-21, key: language_martyrs_day}
+- {date: 2026-03-20, key: jumatul_bida}
+- {date: 2026-03-21, key: eid_ul_fitr}
+- {date: 2026-03-26, key: independence_day}
+- {date: 2026-04-13, key: chaitra_sankranti, regions: [ds-2003, ds-2046, ds-2084]}
+- {date: 2026-05-01, key: may_day}
+- {date: 2026-05-01, key: buddha_purnima}
+- {date: 2026-05-28, key: eid_ul_azha}
+- {date: 2026-08-05, key: july_uprising_day}
+- {date: 2026-08-26, key: eid_e_miladunnabi}
+- {date: 2026-09-04, key: janmashtami}
+- {date: 2026-10-21, key: durga_puja_dashami}
+- {date: 2026-12-16, key: victory_day}
+- {date: 2026-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2026-02-04, key: shab_e_barat}
+- {date: 2026-03-17, key: shab_e_qadr}
+- {date: 2026-03-19, key: eid_ul_fitr_holiday}
+- {date: 2026-03-20, key: eid_ul_fitr_holiday}
+- {date: 2026-03-22, key: eid_ul_fitr_holiday}
+- {date: 2026-03-23, key: eid_ul_fitr_holiday}
+- {date: 2026-04-14, key: bangla_new_year}
+- {date: 2026-05-26, key: eid_ul_azha_holiday}
+- {date: 2026-05-27, key: eid_ul_azha_holiday}
+- {date: 2026-05-29, key: eid_ul_azha_holiday}
+- {date: 2026-05-30, key: eid_ul_azha_holiday}
+- {date: 2026-05-31, key: eid_ul_azha_holiday}
+- {date: 2026-06-26, key: ashura}
+- {date: 2026-10-20, key: durga_puja_nabami}
+
+muslim:
+- {date: 2026-01-17, key: shab_e_miraj}
+- {date: 2026-03-24, key: eid_ul_fitr_holiday}
+- {date: 2026-06-01, key: eid_ul_azha_holiday}
+- {date: 2026-08-12, key: akheri_chahar_somba}
+- {date: 2026-09-24, key: fateha_e_yazdaham}
+
+hindu:
+- {date: 2026-01-23, key: saraswati_puja}
+- {date: 2026-02-15, key: shivaratri}
+- {date: 2026-03-03, key: dol_jatra}
+- {date: 2026-03-17, key: harichand_thakur_day}
+- {date: 2026-10-10, key: mahalaya}
+- {date: 2026-10-18, key: durga_puja_saptami}
+- {date: 2026-10-19, key: durga_puja_ashtami}
+- {date: 2026-10-25, key: lakshmi_puja}
+- {date: 2026-11-08, key: shyama_puja}
+
+christian:
+- {date: 2026-01-01, key: new_year}
+- {date: 2026-02-18, key: ash_wednesday}
+- {date: 2026-04-02, key: maundy_thursday}
+- {date: 2026-04-03, key: good_friday}
+- {date: 2026-04-04, key: holy_saturday}
+- {date: 2026-04-05, key: easter_sunday}
+- {date: 2026-12-24, key: christmas_holiday}
+- {date: 2026-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2026-02-01, key: maghi_purnima}
+- {date: 2026-04-13, key: chaitra_sankranti}
+- {date: 2026-04-30, key: buddha_purnima_holiday}
+- {date: 2026-05-02, key: buddha_purnima_holiday}
+- {date: 2026-07-29, key: ashari_purnima}
+- {date: 2026-09-26, key: modhu_purnima}
+- {date: 2026-10-25, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2026-04-12, key: boisabi}
+- {date: 2026-04-15, key: boisabi}
+
+bank:
+- {date: 2026-07-01, key: bank_holiday}
+- {date: 2026-12-31, key: bank_holiday}
+
+# Declared after the yearly list was published.
+special:
+- {date: 2026-02-11, key: national_election, closes: [government, bank], documents: [bank-2026-02-01]}
+- {date: 2026-02-12, key: national_election, closes: [government, bank], documents: [bank-2026-02-01]}
+- {date: 2026-03-18, key: eid_ul_fitr_holiday, closes: [government, bank], documents: [bank-2026-03-10]}
+- {date: 2026-05-25, key: eid_ul_azha_holiday, closes: [government, bank], documents: [bank-2026-05-18]}
+- {date: 2026-10-22, key: durga_puja_holiday, closes: [government, bank], documents: [bank-2026-10-11]}
+- {date: 2026-11-07, key: revolution_solidarity_day, closes: [government, bank], documents: [bank-2026-10-26]}
+
+# Weekly holidays on which offices and banks were told to work.
+working_days:
+- {date: 2026-05-23, opens: [government, bank], documents: [bank-2026-05-18]}
+- {date: 2026-10-17, opens: [government, bank], documents: [bank-2026-10-11]}

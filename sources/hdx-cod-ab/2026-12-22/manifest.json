@@ -1,0 +1,37 @@
+{
+  "source_id": "hdx-cod-ab",
+  "retrieved_at": "2026-12-22",
+  "version": "2026-12-18",
+  "files": [
+    {
+      "path": "bgd_admin0.geojson",
+      "url": "https://data.humdata.org/dataset/401d3fae-4262-48c9-891f-461fd776d49b/resource/c7c505f3-2090-4bb8-9820-ba512bf63981/download/bgd_admin_boundaries.geojson.zip",
+      "sha256": "7f2c658f2509e7fc403fb7dcd22be5a20639bb1eaa54739bde7663689fd2b2aa",
+      "bytes": 1536236
+    },
+    {
+      "path": "bgd_admin1.geojson",
+      "url": "https://data.humdata.org/dataset/401d3fae-4262-48c9-891f-461fd776d49b/resource/c7c505f3-2090-4bb8-9820-ba512bf63981/download/bgd_admin_boundaries.geojson.zip",
+      "sha256": "772e57bfb716f2af8372ec02b0ee7e207642de940cfb4a914a8a6098cf68ac43",
+      "bytes": 3564525
+    },
+    {
+      "path": "bgd_admin2.geojson",
+      "url": "https://data.humdata.org/dataset/401d3fae-4262-48c9-891f-461fd776d49b/resource/c7c505f3-2090-4bb8-9820-ba512bf63981/download/bgd_admin_boundaries.geojson.zip",
+      "sha256": "4fac89c7f12d2b3f3769850e900c19cfca92b3b94454c96da196b9dee055aeb8",
+      "bytes": 13139345
+    },
+    {
+      "path": "bgd_admin3.geojson",
+      "url": "https://data.humdata.org/dataset/401d3fae-4262-48c9-891f-461fd776d49b/resource/c7c505f3-2090-4bb8-9820-ba512bf63981/download/bgd_admin_boundaries.geojson.zip",
+      "sha256": "b9178cbbcecf0bd75fb5ac2da3469924b3a14d611e7b865a00a11f33532fdcd0",
+      "bytes": 37685242
+    },
+    {
+      "path": "bgd_adminpoints.geojson",
+      "url": "https://data.humdata.org/dataset/401d3fae-4262-48c9-891f-461fd776d49b/resource/c7c505f3-2090-4bb8-9820-ba512bf63981/download/bgd_admin_boundaries.geojson.zip",
+      "sha256": "40dd0948a4fe4135036ba2810e355692c256a9f6bd2125d396f4de629121e414",
+      "bytes": 138621
+    }
+  ]
+}

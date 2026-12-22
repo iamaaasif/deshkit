@@ -1,0 +1,113 @@
+code,type,name,district_ids,upazila_id,status,sources
+02,area,Dhaka and nearby districts,ds-3026;ds-3035;ds-3067;ds-3068,,old,wikipedia-telephone
+031,area,Chattogram,ds-2015,,old,wikipedia-telephone
+0321,area,Noakhali,ds-2075,,old,wikipedia-telephone
+0331,area,Feni,ds-2030,,old,wikipedia-telephone
+0341,area,Cox's Bazar,ds-2022,,old,wikipedia-telephone
+0351,area,Rangamati,ds-2084,,old,wikipedia-telephone
+0361,area,Bandarban,ds-2003,,old,wikipedia-telephone
+0371,area,Khagrachhari,ds-2046,,old,wikipedia-telephone
+0381,area,Lakshmipur,ds-2051,,old,wikipedia-telephone
+041,area,Khulna,ds-4047,,old,wikipedia-telephone
+0421,area,Jashore,ds-4041,,old,wikipedia-telephone
+0431,area,Barishal,ds-1006,,old,wikipedia-telephone
+0441,area,Patuakhali,ds-1078,,old,wikipedia-telephone
+0451,area,Jhenaidah,ds-4044,,old,wikipedia-telephone
+0461,area,Pirojpur,ds-1079,,old,wikipedia-telephone
+0468,area,Bagerhat,ds-4001,,old,wikipedia-telephone
+0471,area,Satkhira,ds-4087,,old,wikipedia-telephone
+0481,area,Narail,ds-4065,,old,wikipedia-telephone
+0491,area,Bhola,ds-1009,,old,wikipedia-telephone
+0498,area,Jhalokati,ds-1042,,old,wikipedia-telephone
+051,area,Bogura,ds-5010,,old,wikipedia-telephone
+0521,area,Rangpur,ds-5585,,old,wikipedia-telephone
+0531,area,Dinajpur,ds-5527,,old,wikipedia-telephone
+0541,area,Gaibandha,ds-5532,,old,wikipedia-telephone
+0551,area,Nilphamari,ds-5573,,old,wikipedia-telephone
+0561,area,Thakurgaon,ds-5594,,old,wikipedia-telephone
+0568,area,Panchagarh,ds-5577,,old,wikipedia-telephone
+0571,area,Joypurhat,ds-5038,,old,wikipedia-telephone
+0581,area,Kurigram,ds-5549,,old,wikipedia-telephone
+0591,area,Lalmonirhat,ds-5552,,old,wikipedia-telephone
+0611,area,Magura,ds-4055,,old,wikipedia-telephone
+0621,area,Narsingdi,ds-3068,,old,wikipedia-telephone
+0631,area,Faridpur,ds-3029,,old,wikipedia-telephone
+0641,area,Rajbari,ds-3082,,old,wikipedia-telephone
+0651,area,Manikganj,ds-3056,,old,wikipedia-telephone
+0661,area,Madaripur,ds-3054,,old,wikipedia-telephone
+0662,area,Shariatpur,ds-3086,,old,wikipedia-telephone
+0671,area,Narayanganj,ds-3067,,old,wikipedia-telephone
+0681,area,Gazipur,ds-3033,,old,wikipedia-telephone
+0682,area,Kaliakair,ds-3033,up-30330032,old,wikipedia-telephone
+0691,area,Munshiganj,ds-3059,,old,wikipedia-telephone
+071,area,Kushtia,ds-4050,,old,wikipedia-telephone
+0721,area,Rajshahi,ds-5081,,old,wikipedia-telephone
+0731,area,Pabna,ds-5076,,old,wikipedia-telephone
+0741,area,Naogaon,ds-5064,,old,wikipedia-telephone
+0751,area,Sirajganj,ds-5088,,old,wikipedia-telephone
+0761,area,Chuadanga,ds-4018,,old,wikipedia-telephone
+0771,area,Natore,ds-5069,,old,wikipedia-telephone
+0781,area,Chapainababganj,ds-5070,,old,wikipedia-telephone
+0791,area,Meherpur,ds-4057,,old,wikipedia-telephone
+081,area,Cumilla,ds-2019,,old,wikipedia-telephone
+0821,area,Sylhet,ds-6091,,old,wikipedia-telephone
+0831,area,Habiganj,ds-6036,,old,wikipedia-telephone
+0841,area,Chandpur,ds-2013,,old,wikipedia-telephone
+0851,area,Brahmanbaria,ds-2012,,old,wikipedia-telephone
+0861,area,Moulvibazar,ds-6058,,old,wikipedia-telephone
+0871,area,Sunamganj,ds-6090,,old,wikipedia-telephone
+091,area,Mymensingh,ds-4561,,old,wikipedia-telephone
+0921,area,Tangail,ds-3093,,old,wikipedia-telephone
+0922,area,Mirzapur,ds-3093,up-30930066,old,wikipedia-telephone
+0931,area,Sherpur,ds-4589,,old,wikipedia-telephone
+0941,area,Kishoreganj,ds-3048,,old,wikipedia-telephone
+0951,area,Netrakona,ds-4572,,old,wikipedia-telephone
+0981,area,Jamalpur,ds-4539,,old,wikipedia-telephone
+09601,ip_telephony,UberNet,,,unconfirmed,wikipedia-telephone
+09602,ip_telephony,BTEL,,,unconfirmed,wikipedia-telephone
+09603,ip_telephony,Royal Green Online,,,unconfirmed,wikipedia-telephone
+09604,ip_telephony,Fusion Net,,,unconfirmed,wikipedia-telephone
+09606,ip_telephony,Agni Systems,,,unconfirmed,wikipedia-telephone
+09609,ip_telephony,BEXIMCO Online,,,unconfirmed,wikipedia-telephone
+09610,ip_telephony,ADN Telecom,,,unconfirmed,wikipedia-telephone
+09611,ip_telephony,AmberIT (Dhakacom Ltd.),,,unconfirmed,wikipedia-telephone
+09612,ip_telephony,MetroNet,,,unconfirmed,wikipedia-telephone
+09613,ip_telephony,Getco Online,,,unconfirmed,wikipedia-telephone
+09614,ip_telephony,NextFone,,,unconfirmed,wikipedia-telephone
+09617,ip_telephony,Ranks IIT,,,unconfirmed,wikipedia-telephone
+09619,ip_telephony,Chittagong Online,,,unconfirmed,wikipedia-telephone
+09633,ip_telephony,IDEA Networks & Communications,,,unconfirmed,wikipedia-telephone
+09636,ip_telephony,Nreach-Net,,,unconfirmed,wikipedia-telephone
+09638,ip_telephony,Brilliant Connect (Intercloud Ltd.),,,unconfirmed,wikipedia-telephone
+09639,ip_telephony,ICC Communication,,,unconfirmed,wikipedia-telephone
+09640,ip_telephony,Red Data,,,unconfirmed,wikipedia-telephone
+09642,ip_telephony,SSD Tech,,,unconfirmed,wikipedia-telephone
+09643,ip_telephony,Race Online,,,unconfirmed,wikipedia-telephone
+09644,ip_telephony,Icon Infotec,,,unconfirmed,wikipedia-telephone
+09645,ip_telephony,Digicon Telecommunication,,,unconfirmed,wikipedia-telephone
+09646,ip_telephony,Cosmopolitan Communications (CCL),,,unconfirmed,wikipedia-telephone
+09647,ip_telephony,Weblink Communications,,,unconfirmed,wikipedia-telephone
+09648,ip_telephony,Premium Connectivity,,,unconfirmed,wikipedia-telephone
+09649,ip_telephony,Sarkar Communication,,,unconfirmed,wikipedia-telephone
+09654,ip_telephony,Tele Bangla,,,unconfirmed,wikipedia-telephone
+09666,ip_telephony,Kotha (BDCOM online),,,unconfirmed,wikipedia-telephone
+09669,ip_telephony,ConnectBD,,,unconfirmed,wikipedia-telephone
+09677,ip_telephony,BRACNet,,,unconfirmed,wikipedia-telephone
+09678,ip_telephony,Dial (Link3),,,unconfirmed,wikipedia-telephone
+09696,ip_telephony,Alaap (BTCL),,,unconfirmed,wikipedia-telephone
+09697,ip_telephony,Alaap (BTCL),,,unconfirmed,wikipedia-telephone
+09699,ip_telephony,Alo Talk (Alo Communications Limited),,,unconfirmed,wikipedia-telephone
+035,pstn,Bangla Phone,,,unconfirmed,wikipedia-telephone
+036,pstn,Telebarta,,,unconfirmed,wikipedia-telephone
+037,pstn,National Phone,,,unconfirmed,wikipedia-telephone
+038,pstn,PeoplesTel,,,unconfirmed,wikipedia-telephone
+042,pstn,Sheba Phone,,,unconfirmed,wikipedia-telephone
+044,pstn,RanksTel,,,unconfirmed,wikipedia-telephone
+060,pstn,Bijoy Phone,,,unconfirmed,wikipedia-telephone
+064,pstn,Onetel,,,unconfirmed,wikipedia-telephone
+066,pstn,Dhaka Phone,,,unconfirmed,wikipedia-telephone
+022,zone,Central zone,ds-3026;ds-3067;ds-3033;ds-3068,,active,wikipedia-telephone
+023,zone,South-East zone,ds-2015;ds-2013;ds-2030;ds-2019,,active,wikipedia-telephone
+024,zone,South-West zone,ds-4047;ds-1006,,active,wikipedia-telephone
+025,zone,North-West zone,ds-5081;ds-5585,,active,wikipedia-telephone
+029,zone,North-East zone,ds-6091;ds-4561;ds-3056;ds-4589;ds-4539,,active,wikipedia-telephone

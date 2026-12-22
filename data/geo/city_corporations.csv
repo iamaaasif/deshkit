@@ -1,0 +1,13 @@
+id,bbs_code,name_en,name_bn,lat,lon,area_sqkm,website,district_id,valid_from,valid_to,replaced_by,sources
+cc-10065000,10065000,Barishal City Corporation,বরিশাল সিটি কর্পোরেশন,22.70192,90.34879,58.5,barishalcity.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+cc-20151600,20151600,Chattogram City Corporation,চট্টগ্রাম সিটি কর্পোরেশন,22.36248,91.82552,181.0,ccc.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+cc-20195000,20195000,Cumilla City Corporation,কুমিল্লা সিটি কর্পোরেশন,23.43553,91.18549,52.3,,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+cc-30262000,30262000,Dhaka South City Corporation,ঢাকা দক্ষিণ সিটি কর্পোরেশন,23.72343,90.44993,98.9,dscc.gov.bd,ds-3026,,,,hdx-cod-ab;nuhil-geocode
+cc-30262500,30262500,Dhaka North City Corporation,ঢাকা উত্তর সিটি কর্পোরেশন,23.81924,90.40450,205.3,dncc.gov.bd,ds-3026,,,,hdx-cod-ab;nuhil-geocode
+cc-30333300,30333300,Gazipur City Corporation,গাজীপুর সিটি কর্পোরেশন,24.00101,90.38188,319.7,gcc.gov.bd,ds-3033,,,,hdx-cod-ab;nuhil-geocode
+cc-30674400,30674400,Narayanganj City Corporation,নারায়ণগঞ্জ সিটি কর্পোরেশন,23.66932,90.51136,48.7,ncc.gov.bd,ds-3067,,,,hdx-cod-ab;nuhil-geocode
+cc-40473300,40473300,Khulna City Corporation,খুলনা সিটি কর্পোরেশন,22.84905,89.53413,46.6,,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+cc-45614000,45614000,Mymensingh City Corporation,ময়মনসিংহ সিটি কর্পোরেশন,24.74252,90.41982,99.3,mcc.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+cc-50816600,50816600,Rajshahi City Corporation,রাজশাহী সিটি কর্পোরেশন,24.37196,88.63986,46.5,,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+cc-55857500,55857500,Rangpur City Corporation,রংপুর সিটি কর্পোরেশন,25.75881,89.23951,207.3,rpcc.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+cc-60915000,60915000,Sylhet City Corporation,সিলেট সিটি কর্পোরেশন,24.89482,91.87055,27.1,scc.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode

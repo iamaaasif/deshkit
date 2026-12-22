@@ -1,0 +1,83 @@
+# Holidays of 2021. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2021
+gazette: gazette-2021
+bank_circular: bank-2021
+moon_dates_final: true  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 14, executive_order: 8, muslim: 5, hindu: 8, christian: 8, buddhist: 5, ethnic_minorities: 2, bank: 24}
+
+general:
+- {date: 2021-02-21, key: language_martyrs_day}
+- {date: 2021-03-17, key: mujib_birthday}
+- {date: 2021-03-26, key: independence_day}
+- {date: 2021-05-01, key: may_day}
+- {date: 2021-05-07, key: jumatul_bida}
+- {date: 2021-05-14, key: eid_ul_fitr}
+- {date: 2021-05-26, key: buddha_purnima}
+- {date: 2021-07-21, key: eid_ul_azha}
+- {date: 2021-08-15, key: mourning_day}
+- {date: 2021-08-30, key: janmashtami}
+- {date: 2021-10-15, key: durga_puja_dashami}
+- {date: 2021-10-20, key: eid_e_miladunnabi, status: changed, scheduled_date: 2021-10-19, documents: [bank-2021-10-14]}
+- {date: 2021-12-16, key: victory_day}
+- {date: 2021-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2021-03-30, key: shab_e_barat, status: changed, scheduled_date: 2021-03-29, documents: [bank-2021-03-22]}
+- {date: 2021-04-14, key: bangla_new_year}
+- {date: 2021-05-10, key: shab_e_qadr}
+- {date: 2021-05-13, key: eid_ul_fitr_holiday}
+- {date: 2021-05-15, key: eid_ul_fitr_holiday}
+- {date: 2021-07-20, key: eid_ul_azha_holiday}
+- {date: 2021-07-22, key: eid_ul_azha_holiday}
+- {date: 2021-08-20, key: ashura, status: changed, scheduled_date: 2021-08-19, documents: [bank-2021-08-12]}
+
+muslim:
+- {date: 2021-03-12, key: shab_e_miraj}
+- {date: 2021-05-16, key: eid_ul_fitr_holiday}
+- {date: 2021-07-23, key: eid_ul_azha_holiday}
+- {date: 2021-10-06, key: akheri_chahar_somba}
+- {date: 2021-11-17, key: fateha_e_yazdaham}
+
+hindu:
+- {date: 2021-02-16, key: saraswati_puja}
+- {date: 2021-03-11, key: shivaratri}
+- {date: 2021-03-28, key: dol_jatra}
+- {date: 2021-04-09, key: harichand_thakur_day}
+- {date: 2021-10-06, key: mahalaya}
+- {date: 2021-10-14, key: durga_puja_nabami}
+- {date: 2021-10-20, key: lakshmi_puja}
+- {date: 2021-11-04, key: shyama_puja}
+
+christian:
+- {date: 2021-01-01, key: new_year}
+- {date: 2021-02-17, key: ash_wednesday}
+- {date: 2021-04-01, key: maundy_thursday}
+- {date: 2021-04-02, key: good_friday}
+- {date: 2021-04-03, key: holy_saturday}
+- {date: 2021-04-04, key: easter_sunday}
+- {date: 2021-12-24, key: christmas_holiday}
+- {date: 2021-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2021-01-28, key: maghi_purnima}
+- {date: 2021-04-13, key: chaitra_sankranti}
+- {date: 2021-07-23, key: ashari_purnima}
+- {date: 2021-09-20, key: modhu_purnima}
+- {date: 2021-10-20, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2021-04-12, key: boisabi}
+- {date: 2021-04-15, key: boisabi}
+
+bank:
+- {date: 2021-07-01, key: bank_holiday}
+- {date: 2021-12-31, key: bank_holiday}
+
+# Declared after the yearly list was published.
+special:
+- {date: 2021-07-04, key: covid_bank_closure, closes: [bank], documents: [bank-2021-06-30]}
+- {date: 2021-07-11, key: covid_bank_closure, closes: [bank], documents: [bank-2021-07-06]}
+- {date: 2021-08-01, key: covid_bank_closure, closes: [bank], documents: [bank-2021-07-28]}
+- {date: 2021-08-04, key: covid_bank_closure, closes: [bank], documents: [bank-2021-07-28]}
+- {date: 2021-08-08, key: covid_bank_closure, closes: [bank], documents: [bank-2021-08-05]}

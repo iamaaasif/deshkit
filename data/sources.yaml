@@ -1,0 +1,113 @@
+# Every place Deshkit takes data from. A record names its sources by id.
+# licence "facts": the publisher states no licence. Only facts are taken (dates, names, numbers), never text or layout.
+- id: hdx-cod-ab
+  name: Bangladesh Subnational Administrative Boundaries (COD-AB)
+  publisher: Bangladesh Bureau of Statistics, via OCHA on the Humanitarian Data Exchange
+  url: https://data.humdata.org/dataset/cod-ab-bgd
+  licence: CC-BY-3.0-IGO
+  redistribute: true
+  attribution: >-
+    Contains administrative boundary data from the Bangladesh Bureau of Statistics, via OCHA (Humanitarian Data
+    Exchange), licensed CC BY-IGO 3.0.
+  used_for: English names, BBS codes, areas, centre points and boundaries of divisions, districts, upazilas, city corporations
+  fetcher: hdx
+  checked_at: 2026-12-22
+- id: geonames-postal
+  name: GeoNames postal codes, Bangladesh
+  publisher: GeoNames
+  url: https://download.geonames.org/export/zip/BD.zip
+  licence: CC-BY-4.0
+  redistribute: true
+  attribution: Contains postal code data from GeoNames (geonames.org), licensed CC BY 4.0.
+  used_for: post offices, postcodes, postal thanas and their coordinates
+  fetcher: geonames
+  checked_at: 2026-12-22
+- id: nuhil-geocode
+  name: nuhil/bangladesh-geocode
+  publisher: Nuhil Mehdy and contributors
+  url: https://github.com/nuhil/bangladesh-geocode
+  pin: 708b2db722bef3d79776f43551e01ac03d999fd3
+  licence: MIT
+  redistribute: true
+  attribution: Contains data from nuhil/bangladesh-geocode by Nuhil Mehdy, MIT licence.
+  used_for: Bangla names, official websites, the union list, and links from post offices to upazilas
+  never_use: district latitude and longitude, which come from Google Maps
+  fetcher: nuhil
+  checked_at: 2026-12-22
+- id: cldr
+  name: Unicode Common Locale Data Repository
+  publisher: Unicode Consortium
+  url: https://github.com/unicode-org/cldr
+  pin: release-49
+  licence: Unicode-3.0
+  redistribute: true
+  attribution: Contains data from the Unicode CLDR, Unicode License v3.
+  used_for: ISO 3166-2 codes, weekday names, currency names; number formats and spellings as a test oracle
+  fetcher: cldr
+  checked_at: 2026-12-22
+- id: bb-banks
+  name: List of scheduled banks
+  publisher: Bangladesh Bank
+  url: https://www.bb.org.bd/en/index.php/links/links/9
+  licence: facts
+  redistribute: true
+  used_for: names, types and websites of scheduled banks
+  fetcher: bb_banks
+  checked_at: 2026-12-22
+- id: gov-notices
+  name: Holiday gazettes and bank circulars
+  publisher: Ministry of Public Administration, Cabinet Division, Bangladesh Bank
+  url: https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_month_wise/2026
+  licence: facts
+  redistribute: true
+  used_for: government and bank holidays; each document is listed in data/calendar/documents.yaml with its checksum
+  fetcher: documents
+  checked_at: 2026-12-22
+- id: news
+  name: Newspaper reports
+  publisher: named in data/calendar/documents.yaml
+  url: https://www.banglatribune.com/national/856178/
+  licence: facts
+  redistribute: true
+  used_for: holidays for which no official notice was found (marked verified false), and the merger of five banks
+  checked_at: 2026-12-22
+- id: wikipedia-telephone
+  name: Telephone numbers in Bangladesh (revision 1377541531)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/w/index.php?oldid=1377541531
+  licence: facts
+  redistribute: true
+  used_for: mobile prefixes, landline area codes and IP telephony codes, which the regulator's own pages list but could not be read
+  checked_at: 2026-12-22
+- id: wikipedia-banks
+  name: List of banks in Bangladesh, Bangla Wikipedia (revision 9315316)
+  publisher: Wikipedia
+  url: https://bn.wikipedia.org/w/index.php?oldid=9315316
+  licence: facts
+  redistribute: true
+  used_for: Bangla names of banks and the type of each bank; the count per type matches Bangladesh Bank's
+  checked_at: 2026-12-22
+- id: wikipedia-currency
+  name: Bangladeshi taka (revision 1392394552)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/w/index.php?oldid=1392394552
+  licence: facts
+  redistribute: true
+  used_for: the short form Tk and the minor unit
+  checked_at: 2026-12-22
+- id: wikipedia-bangla-calendar
+  name: Bengali calendars (revision 1379254296)
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/w/index.php?oldid=1379254296
+  licence: facts
+  redistribute: true
+  used_for: the six seasons and their months
+  checked_at: 2026-12-22
+- id: deshkit
+  name: Deshkit contributors
+  publisher: Deshkit
+  url: https://creativecommons.org/licenses/by/4.0/
+  licence: CC-BY-4.0
+  redistribute: true
+  used_for: English holiday names, spelling variants and links added by hand
+  checked_at: 2026-12-22

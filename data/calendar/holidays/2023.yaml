@@ -1,0 +1,81 @@
+# Holidays of 2023. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2023
+gazette: gazette-2023
+bank_circular: bank-2023
+moon_dates_final: true  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 14, executive_order: 8, muslim: 5, hindu: 9, christian: 8, buddhist: 5, ethnic_minorities: 2, bank: 24}
+
+general:
+- {date: 2023-02-21, key: language_martyrs_day}
+- {date: 2023-03-17, key: mujib_birthday}
+- {date: 2023-03-26, key: independence_day}
+- {date: 2023-04-21, key: jumatul_bida}
+- {date: 2023-04-22, key: eid_ul_fitr}
+- {date: 2023-05-01, key: may_day}
+- {date: 2023-05-04, key: buddha_purnima}
+- {date: 2023-06-29, key: eid_ul_azha}
+- {date: 2023-08-15, key: mourning_day}
+- {date: 2023-09-06, key: janmashtami}
+- {date: 2023-09-28, key: eid_e_miladunnabi}
+- {date: 2023-10-24, key: durga_puja_dashami}
+- {date: 2023-12-16, key: victory_day}
+- {date: 2023-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2023-03-08, key: shab_e_barat}
+- {date: 2023-04-14, key: bangla_new_year}
+- {date: 2023-04-19, key: shab_e_qadr}
+- {date: 2023-04-21, key: eid_ul_fitr_holiday}
+- {date: 2023-04-23, key: eid_ul_fitr_holiday}
+- {date: 2023-06-28, key: eid_ul_azha_holiday}
+- {date: 2023-06-30, key: eid_ul_azha_holiday}
+- {date: 2023-07-29, key: ashura}
+
+muslim:
+- {date: 2023-02-19, key: shab_e_miraj}
+- {date: 2023-04-24, key: eid_ul_fitr_holiday}
+- {date: 2023-07-01, key: eid_ul_azha_holiday}
+- {date: 2023-09-13, key: akheri_chahar_somba}
+- {date: 2023-10-27, key: fateha_e_yazdaham}
+
+hindu:
+- {date: 2023-01-26, key: saraswati_puja}
+- {date: 2023-02-18, key: shivaratri}
+- {date: 2023-03-07, key: dol_jatra}
+- {date: 2023-03-19, key: harichand_thakur_day}
+- {date: 2023-10-14, key: mahalaya}
+- {date: 2023-10-22, key: durga_puja_ashtami}
+- {date: 2023-10-23, key: durga_puja_nabami}
+- {date: 2023-10-28, key: lakshmi_puja}
+- {date: 2023-11-12, key: shyama_puja}
+
+christian:
+- {date: 2023-01-01, key: new_year}
+- {date: 2023-02-22, key: ash_wednesday}
+- {date: 2023-04-06, key: maundy_thursday}
+- {date: 2023-04-07, key: good_friday}
+- {date: 2023-04-08, key: holy_saturday}
+- {date: 2023-04-09, key: easter_sunday}
+- {date: 2023-12-24, key: christmas_holiday}
+- {date: 2023-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2023-02-05, key: maghi_purnima}
+- {date: 2023-04-13, key: chaitra_sankranti}
+- {date: 2023-08-01, key: ashari_purnima}
+- {date: 2023-09-28, key: modhu_purnima}
+- {date: 2023-10-28, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2023-04-12, key: boisabi}
+- {date: 2023-04-15, key: boisabi}
+
+bank:
+- {date: 2023-07-01, key: bank_holiday}
+- {date: 2023-12-31, key: bank_holiday}
+
+# Declared after the yearly list was published.
+special:
+- {date: 2023-04-20, key: eid_ul_fitr_holiday, closes: [government, bank], documents: [bank-2023-04-13]}
+- {date: 2023-06-27, key: eid_ul_azha_holiday, closes: [government, bank], documents: [gazette-2023-06-20]}

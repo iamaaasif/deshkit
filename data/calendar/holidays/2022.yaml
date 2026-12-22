@@ -1,0 +1,75 @@
+# Holidays of 2022. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2022
+gazette: gazette-2022
+bank_circular: bank-2022
+moon_dates_final: true  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 14, executive_order: 8, muslim: 5, hindu: 8, christian: 8, buddhist: 5, ethnic_minorities: 2, bank: 24}
+
+general:
+- {date: 2022-02-21, key: language_martyrs_day}
+- {date: 2022-03-17, key: mujib_birthday}
+- {date: 2022-03-26, key: independence_day}
+- {date: 2022-04-29, key: jumatul_bida}
+- {date: 2022-05-01, key: may_day}
+- {date: 2022-05-03, key: eid_ul_fitr}
+- {date: 2022-05-15, key: buddha_purnima}
+- {date: 2022-07-10, key: eid_ul_azha}
+- {date: 2022-08-15, key: mourning_day}
+- {date: 2022-08-18, key: janmashtami}
+- {date: 2022-10-05, key: durga_puja_dashami}
+- {date: 2022-10-09, key: eid_e_miladunnabi}
+- {date: 2022-12-16, key: victory_day}
+- {date: 2022-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2022-03-19, key: shab_e_barat}
+- {date: 2022-04-14, key: bangla_new_year}
+- {date: 2022-04-29, key: shab_e_qadr}
+- {date: 2022-05-02, key: eid_ul_fitr_holiday}
+- {date: 2022-05-04, key: eid_ul_fitr_holiday}
+- {date: 2022-07-09, key: eid_ul_azha_holiday}
+- {date: 2022-07-11, key: eid_ul_azha_holiday}
+- {date: 2022-08-09, key: ashura}
+
+muslim:
+- {date: 2022-03-01, key: shab_e_miraj}
+- {date: 2022-05-05, key: eid_ul_fitr_holiday}
+- {date: 2022-07-12, key: eid_ul_azha_holiday}
+- {date: 2022-09-21, key: akheri_chahar_somba}
+- {date: 2022-11-07, key: fateha_e_yazdaham}
+
+hindu:
+- {date: 2022-02-05, key: saraswati_puja}
+- {date: 2022-03-01, key: shivaratri}
+- {date: 2022-03-18, key: dol_jatra}
+- {date: 2022-03-30, key: harichand_thakur_day}
+- {date: 2022-09-25, key: mahalaya}
+- {date: 2022-10-04, key: durga_puja_nabami}
+- {date: 2022-10-09, key: lakshmi_puja}
+- {date: 2022-10-24, key: shyama_puja}
+
+christian:
+- {date: 2022-01-01, key: new_year}
+- {date: 2022-03-02, key: ash_wednesday}
+- {date: 2022-04-14, key: maundy_thursday}
+- {date: 2022-04-15, key: good_friday}
+- {date: 2022-04-16, key: holy_saturday}
+- {date: 2022-04-17, key: easter_sunday}
+- {date: 2022-12-24, key: christmas_holiday}
+- {date: 2022-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2022-02-16, key: maghi_purnima}
+- {date: 2022-04-13, key: chaitra_sankranti}
+- {date: 2022-07-12, key: ashari_purnima}
+- {date: 2022-09-09, key: modhu_purnima}
+- {date: 2022-10-09, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2022-04-12, key: boisabi}
+- {date: 2022-04-15, key: boisabi}
+
+bank:
+- {date: 2022-07-01, key: bank_holiday}
+- {date: 2022-12-31, key: bank_holiday}

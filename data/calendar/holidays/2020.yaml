@@ -1,0 +1,79 @@
+# Holidays of 2020. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2020
+gazette: gazette-2020
+bank_circular: bank-2020
+moon_dates_final: true  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 14, executive_order: 8, muslim: 5, hindu: 8, christian: 8, buddhist: 5, ethnic_minorities: 2, bank: 24}
+
+general:
+- {date: 2020-02-21, key: language_martyrs_day}
+- {date: 2020-03-17, key: mujib_birthday}
+- {date: 2020-03-26, key: independence_day}
+- {date: 2020-05-01, key: may_day}
+- {date: 2020-05-06, key: buddha_purnima}
+- {date: 2020-05-22, key: jumatul_bida}
+- {date: 2020-05-25, key: eid_ul_fitr}
+- {date: 2020-08-01, key: eid_ul_azha}
+- {date: 2020-08-11, key: janmashtami}
+- {date: 2020-08-15, key: mourning_day}
+- {date: 2020-10-26, key: durga_puja_dashami}
+- {date: 2020-10-30, key: eid_e_miladunnabi}
+- {date: 2020-12-16, key: victory_day}
+- {date: 2020-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2020-04-09, key: shab_e_barat}
+- {date: 2020-04-14, key: bangla_new_year}
+- {date: 2020-05-21, key: shab_e_qadr}
+- {date: 2020-05-24, key: eid_ul_fitr_holiday}
+- {date: 2020-05-26, key: eid_ul_fitr_holiday}
+- {date: 2020-07-31, key: eid_ul_azha_holiday}
+- {date: 2020-08-02, key: eid_ul_azha_holiday}
+- {date: 2020-08-30, key: ashura}
+
+muslim:
+- {date: 2020-03-23, key: shab_e_miraj}
+- {date: 2020-05-27, key: eid_ul_fitr_holiday}
+- {date: 2020-08-03, key: eid_ul_azha_holiday}
+- {date: 2020-10-14, key: akheri_chahar_somba}
+- {date: 2020-11-27, key: fateha_e_yazdaham}
+
+hindu:
+- {date: 2020-01-29, key: saraswati_puja}
+- {date: 2020-02-21, key: shivaratri}
+- {date: 2020-03-09, key: dol_jatra}
+- {date: 2020-03-22, key: harichand_thakur_day}
+- {date: 2020-09-17, key: mahalaya}
+- {date: 2020-10-25, key: durga_puja_nabami}
+- {date: 2020-10-30, key: lakshmi_puja}
+- {date: 2020-11-14, key: shyama_puja}
+
+christian:
+- {date: 2020-01-01, key: new_year}
+- {date: 2020-02-26, key: ash_wednesday}
+- {date: 2020-04-09, key: maundy_thursday}
+- {date: 2020-04-10, key: good_friday}
+- {date: 2020-04-11, key: holy_saturday}
+- {date: 2020-04-12, key: easter_sunday}
+- {date: 2020-12-24, key: christmas_holiday}
+- {date: 2020-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2020-02-08, key: maghi_purnima}
+- {date: 2020-04-13, key: chaitra_sankranti}
+- {date: 2020-07-04, key: ashari_purnima}
+- {date: 2020-09-02, key: modhu_purnima}
+- {date: 2020-10-01, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2020-04-12, key: boisabi}
+- {date: 2020-04-15, key: boisabi}
+
+bank:
+- {date: 2020-07-01, key: bank_holiday}
+- {date: 2020-12-31, key: bank_holiday}
+
+# Declared after the yearly list was published.
+special:
+- {date: 2020-03-29, until: 2020-05-30, key: covid_general_holiday, closes: [government], documents: [bank-2020-03-24, bank-2020-04-02, bank-2020-05-05, bank-2020-05-28]}

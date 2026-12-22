@@ -1,0 +1,13 @@
+# Facts about the country that the libraries use.
+name_en: Bangladesh
+name_bn: বাংলাদেশ
+iso_alpha2: BD
+iso_alpha3: BGD
+iso_numeric: "050"
+calling_code: "+880"
+time_zone: Asia/Dhaka
+utc_offset: "+06:00"
+daylight_saving: false
+# Government offices and banks. Some private offices work on Saturday.
+weekend: [friday, saturday]
+sources: [cldr, wikipedia-telephone, gov-notices, deshkit]

@@ -1,0 +1,271 @@
+{
+  "source_id": "gov-notices",
+  "retrieved_at": "2026-12-22",
+  "version": null,
+  "files": [
+    {
+      "path": "bank-2020-03-24.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/mar242020dosl06.pdf",
+      "sha256": "e98ead5d09635008b3c32a60ba67a96340fd866002bdd6fdc42406112b82eb4d",
+      "bytes": 88544
+    },
+    {
+      "path": "bank-2020-04-02.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/apr022020dosl08.pdf",
+      "sha256": "35f0d299e0db08459b6c162f43f49794070ff82f3129c2c82575fe23a8b19558",
+      "bytes": 452056
+    },
+    {
+      "path": "bank-2020-05-05.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/may052020dosl16.pdf",
+      "sha256": "d7d7ef019ab0e930b2105a90bcfec8fe482a29d6543031bc7b65880994ef9c63",
+      "bytes": 984364
+    },
+    {
+      "path": "bank-2020-05-28.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/may282020dosl18.pdf",
+      "sha256": "012788c138dc24f33e7309584d947a51b01302b595806feff7a393b1722265c5",
+      "bytes": 2871612
+    },
+    {
+      "path": "bank-2020.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/nov142019dosl30e.pdf",
+      "sha256": "8623b681a02a034d0b58655bf044f3c83bc329ed961e06986e4dd5643c1c7cc4",
+      "bytes": 53138
+    },
+    {
+      "path": "bank-2021-03-22.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/mar222021dosl08.pdf",
+      "sha256": "23c4ea4cb6d5436f29c58b22071cdaf2c7284b70a1e47307678b4529cf2a4742",
+      "bytes": 263784
+    },
+    {
+      "path": "bank-2021-06-30.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/jun302021dosl27.pdf",
+      "sha256": "8a23d8c117f6b837452382b792ee6ac937af1250ad65bbd9143caa13eb64f234",
+      "bytes": 127880
+    },
+    {
+      "path": "bank-2021-07-06.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/jul062021dosl28.pdf",
+      "sha256": "bc9203c3dff5b160feb5f56ddbdd3227903e851b60c878addd12fb252eb7d8be",
+      "bytes": 111687
+    },
+    {
+      "path": "bank-2021-07-28.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/jul282021dosl30.pdf",
+      "sha256": "9dbd7c1464012890e887dbc3ce9a9419ad140ec0cb21c9c72f8f24675bbd29c4",
+      "bytes": 282346
+    },
+    {
+      "path": "bank-2021-08-05.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/aug052021dosl31.pdf",
+      "sha256": "961ee0c986ebddf28b60456610e2b4e7d734fd196f665af9b1b7d8dc1ed380ea",
+      "bytes": 298026
+    },
+    {
+      "path": "bank-2021-08-12.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/aug122021dosl33.pdf",
+      "sha256": "9679ebe6235c0482a3412981b2c935acea924d17586062a4aa082b8ab5a807be",
+      "bytes": 425225
+    },
+    {
+      "path": "bank-2021-10-14.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/oct142021dosl43.pdf",
+      "sha256": "32302a2db7a084864310a957f713cbc3d60e590096ef8cd43455ba27adfa0a3b",
+      "bytes": 266266
+    },
+    {
+      "path": "bank-2021.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/nov122020dosl36e.pdf",
+      "sha256": "cf61f4658027af825ec6fbf9e4143ace438d7818e050ebdfe365385f1682e7e3",
+      "bytes": 106155
+    },
+    {
+      "path": "bank-2022.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/nov082021dosl48e.pdf",
+      "sha256": "930ab3b9738bf3bdafa1b43c3f8791707f526312d5c63843fc99a0516985ab85",
+      "bytes": 50085
+    },
+    {
+      "path": "bank-2023-04-13.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/apr132023dosl11e.pdf",
+      "sha256": "d71243abd185e0dc9fb4a3082de275971d35b2b20c40fd885c520558eceb8453",
+      "bytes": 599276
+    },
+    {
+      "path": "bank-2023.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/nov132022dosl36e.pdf",
+      "sha256": "970c8c3a957650181ea78d0e5cd41b49f7de617c256f26d8f3eec0f08771d34a",
+      "bytes": 45902
+    },
+    {
+      "path": "bank-2024-08-04.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/aug042024dosl22.pdf",
+      "sha256": "2d9c049b8285c52ffe574257058dcb197013c6909b64f11b624d6f53dbe959f0",
+      "bytes": 466065
+    },
+    {
+      "path": "bank-2024.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/nov122023dosl25e.pdf",
+      "sha256": "c5a59a4a0c6f4bfff65e8316191e35d2d889bd377a5ac7be8a1cdcee47f382df",
+      "bytes": 47896
+    },
+    {
+      "path": "bank-2025-03-24.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/mar242025dosl02.pdf",
+      "sha256": "8cca2afafbc49c47717e300bba4e2117e00c42154f0d322361e91d5ec262e72a",
+      "bytes": 594609
+    },
+    {
+      "path": "bank-2025-04-07.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/apr072025dosl03.pdf",
+      "sha256": "f46f26b67c779530f9cd8488e9f4b8b7cedf3dc087c29afc02c41085d1429b11",
+      "bytes": 406135
+    },
+    {
+      "path": "bank-2025-05-08.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/may082025dosl07.pdf",
+      "sha256": "26937f8ef37a27a6a251233373db5e8d11bfc1cd22d65779433ebff90bf4a70d",
+      "bytes": 587197
+    },
+    {
+      "path": "bank-2025-09-01.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/sep012025dosl16.pdf",
+      "sha256": "0f9408c60876e74f609f46df3800837bbf1b425a938eae782881cf4d488ac9c9",
+      "bytes": 405044
+    },
+    {
+      "path": "bank-2025.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/nov172024dosl26e.pdf",
+      "sha256": "955320e665a8128238730bc23734be122e8793966a3942c1340db2ebf255bf71",
+      "bytes": 45659
+    },
+    {
+      "path": "bank-2026-02-01.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/sdad/jan222026sdadl02.pdf",
+      "sha256": "be58e41eeeb946a8ea64de847d8524bb6c79b001209684b3a9197969dfac3b95",
+      "bytes": 517602
+    },
+    {
+      "path": "bank-2026-03-10.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/sdad/mar102026sdadl04.pdf",
+      "sha256": "5452bb4536801fefdca5b2d8996c281fe4c73bdf45fca48e05eab68639d5ea3c",
+      "bytes": 535867
+    },
+    {
+      "path": "bank-2026-05-18.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/sdad/may182026sdadl07.pdf",
+      "sha256": "86e536d2b9a7607a3934d2b3f699662e0cf8e157dc4c3e89980a232d2c494dd0",
+      "bytes": 457081
+    },
+    {
+      "path": "bank-2026-10-11.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/sdad/oct112026sdadl15.pdf",
+      "sha256": "27e99c34233dc6b708044de7056ee37463aa5adccb5e7645850222811fc81bee",
+      "bytes": 209628
+    },
+    {
+      "path": "bank-2026-10-26.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/sdad/oct262026sdadl18.pdf",
+      "sha256": "2008c062903672adc80459297fbd1dc5c10852d89b256f89101f84a305d0201b",
+      "bytes": 214926
+    },
+    {
+      "path": "bank-2026.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/dos/nov162025dosl20e.pdf",
+      "sha256": "ee590adbfda64f4b3906bcce643150762eea48b7a9134b461b28448ce06668c1",
+      "bytes": 46320
+    },
+    {
+      "path": "bank-2027.pdf",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/sdad/nov292026sdadl25e.pdf",
+      "sha256": "972e8328adea0813859562661d3a31e02e5f3a159d30cb078d8a8a0444913168",
+      "bytes": 67128
+    },
+    {
+      "path": "gazette-2020.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/34307_10251.pdf",
+      "sha256": "cbfc21f71ac4687a08600ecda57008baf8b8de69b89118f533667a837c62df0f",
+      "bytes": 103975
+    },
+    {
+      "path": "gazette-2021.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/37813_40537.pdf",
+      "sha256": "f602d6e74da465ed1cfb04f110fda66418d7517eca2ac26687c06b010a6390cb",
+      "bytes": 133813
+    },
+    {
+      "path": "gazette-2022.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/41815_35612.pdf",
+      "sha256": "cdc41bd92d01fdf04f462154259b67f64911821431afaa5a3dfde98ae91156f4",
+      "bytes": 124277
+    },
+    {
+      "path": "gazette-2023-06-20.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/49229_67910.pdf",
+      "sha256": "f2d8d7e999bc858f7de2e5b2bf71598c81752a8bc82d70a5bfb8cea45ca841d1",
+      "bytes": 83454
+    },
+    {
+      "path": "gazette-2023-12-28.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/51946_74214.pdf",
+      "sha256": "7ecb113900c60aeb61958025f1d3002f49fd6589e8e8386f9181e2b615a8b77d",
+      "bytes": 757533
+    },
+    {
+      "path": "gazette-2023.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/46615_32573.pdf",
+      "sha256": "7952361cc628a97fff3ea2dcd328739bc02c1856f331ac6eb6a36596f03cdba7",
+      "bytes": 112762
+    },
+    {
+      "path": "gazette-2024-08-13.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/55442_35097.pdf",
+      "sha256": "3e990ddb6a70b7ad0e159266d9ec8d755dd694802734e68f4c31eef1e0b3d4f7",
+      "bytes": 86446
+    },
+    {
+      "path": "gazette-2024-10-08.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/55924_89773.pdf",
+      "sha256": "b64aa3df8a4f0371b8595cee47f60c4fba5b151cd3a66949d3b6258d273a7d3c",
+      "bytes": 121263
+    },
+    {
+      "path": "gazette-2024.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/51902_14026.pdf",
+      "sha256": "08c094eb89eaeba9f0f9f6d7d54978629e1e44a1087e27461059355b6a66a43b",
+      "bytes": 119182
+    },
+    {
+      "path": "gazette-2025-07-02.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/57995_36128.pdf",
+      "sha256": "8c747629d0ce4ab846a855095cf4dca7633a64591eb6e8af3254e19e0d4fb6e3",
+      "bytes": 586412
+    },
+    {
+      "path": "gazette-2025-12-30.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/59646_80085.pdf",
+      "sha256": "8f433197cd67ca8a0d0cf4d01fe4a0126239b4a4fcdb338806eaa93325418fcb",
+      "bytes": 90187
+    },
+    {
+      "path": "gazette-2025.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/56081_74888.pdf",
+      "sha256": "4d708f5849485c752a1ac5820a2e9e409f7a88537fc30daed70db9c87b278b45",
+      "bytes": 118489
+    },
+    {
+      "path": "gazette-2026.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/59216_19984.pdf",
+      "sha256": "aee94ba661441b5f12ece9f9787fdb245473a5846bf007d5de61b7e1a0fdc191",
+      "bytes": 174038
+    },
+    {
+      "path": "gazette-2027.pdf",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/63490_17920.pdf",
+      "sha256": "08c2de4e6370d5c170af2b50dc4421e4e355b1fe62b4cdfc96775bd98813a6eb",
+      "bytes": 116904
+    }
+  ]
+}

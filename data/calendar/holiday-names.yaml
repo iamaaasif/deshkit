@@ -1,0 +1,227 @@
+# Names of the holidays, once each. The year files use these keys. Bangla names follow the gazettes' wording.
+# lunar: the date depends on the sighting of the moon and can move by a day after the yearly list is out.
+
+language_martyrs_day:
+  name_en: Shahid Day and International Mother Language Day
+  name_bn: শহিদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস
+  lunar: false
+mujib_birthday:
+  name_en: Birthday of the Father of the Nation Bangabandhu Sheikh Mujibur Rahman
+  name_bn: জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্ম দিবস
+  lunar: false
+independence_day:
+  name_en: Independence and National Day
+  name_bn: স্বাধীনতা ও জাতীয় দিবস
+  lunar: false
+may_day:
+  name_en: May Day
+  name_bn: মে দিবস
+  lunar: false
+buddha_purnima:
+  name_en: Buddha Purnima (Boishakhi Purnima)
+  name_bn: বুদ্ধ পূর্ণিমা (বৈশাখী পূর্ণিমা)
+  lunar: true
+buddha_purnima_holiday:
+  name_en: Day before or after Buddha Purnima
+  name_bn: বুদ্ধ পূর্ণিমার পূর্বের বা পরের দিন
+  lunar: true
+jumatul_bida:
+  name_en: Jumatul Bida
+  name_bn: জুমাতুল বিদা
+  lunar: true
+eid_ul_fitr:
+  name_en: Eid-ul-Fitr
+  name_bn: ঈদ-উল-ফিতর
+  lunar: true
+eid_ul_fitr_holiday:
+  name_en: Eid-ul-Fitr holiday
+  name_bn: ঈদ-উল-ফিতরের ছুটি
+  lunar: true
+eid_ul_azha:
+  name_en: Eid-ul-Azha
+  name_bn: ঈদ-উল-আজহা
+  lunar: true
+eid_ul_azha_holiday:
+  name_en: Eid-ul-Azha holiday
+  name_bn: ঈদ-উল-আজহার ছুটি
+  lunar: true
+mourning_day:
+  name_en: National Mourning Day
+  name_bn: জাতীয় শোক দিবস
+  lunar: false
+janmashtami:
+  name_en: Janmashtami
+  name_bn: জন্মাষ্টমী
+  lunar: false
+durga_puja_saptami:
+  name_en: Durga Puja (Saptami)
+  name_bn: দুর্গাপূজা (সপ্তমী)
+  lunar: false
+durga_puja_ashtami:
+  name_en: Durga Puja (Ashtami)
+  name_bn: দুর্গাপূজা (অষ্টমী)
+  lunar: false
+durga_puja_nabami:
+  name_en: Durga Puja (Nabami)
+  name_bn: দুর্গাপূজা (নবমী)
+  lunar: false
+durga_puja_dashami:
+  name_en: Durga Puja (Bijoya Dashami)
+  name_bn: দুর্গাপূজা (বিজয়া দশমী)
+  lunar: false
+durga_puja_holiday:
+  name_en: Durga Puja holiday
+  name_bn: দুর্গাপূজার ছুটি
+  lunar: false
+eid_e_miladunnabi:
+  name_en: Eid-e-Miladunnabi
+  name_bn: ঈদ-ই-মিলাদুন্নবী (সা.)
+  lunar: true
+victory_day:
+  name_en: Victory Day
+  name_bn: বিজয় দিবস
+  lunar: false
+christmas_day:
+  name_en: Christmas Day
+  name_bn: যিশু খ্রিষ্টের জন্মদিন (বড়দিন)
+  lunar: false
+christmas_holiday:
+  name_en: Day before or after Christmas
+  name_bn: বড়দিনের পূর্বের বা পরের দিন
+  lunar: false
+july_uprising_day:
+  name_en: July Mass Uprising Day
+  name_bn: জুলাই গণঅভ্যুত্থান দিবস
+  lunar: false
+revolution_solidarity_day:
+  name_en: National Revolution and Solidarity Day
+  name_bn: জাতীয় বিপ্লব ও সংহতি দিবস
+  lunar: false
+chaitra_sankranti:
+  name_en: Chaitra Sankranti
+  name_bn: চৈত্র সংক্রান্তি
+  lunar: false
+shab_e_barat:
+  name_en: Shab-e-Barat
+  name_bn: শব-ই-বরাত
+  lunar: true
+bangla_new_year:
+  name_en: Bangla New Year (Pohela Boishakh)
+  name_bn: বাংলা নববর্ষ
+  lunar: false
+shab_e_qadr:
+  name_en: Shab-e-Qadr
+  name_bn: শব-ই-ক্বদর
+  lunar: true
+ashura:
+  name_en: Ashura
+  name_bn: আশুরা
+  lunar: true
+shab_e_miraj:
+  name_en: Shab-e-Miraj
+  name_bn: শব-ই-মিরাজ
+  lunar: true
+akheri_chahar_somba:
+  name_en: Akheri Chahar Somba
+  name_bn: আখেরি চাহার সোম্বা
+  lunar: true
+fateha_e_yazdaham:
+  name_en: Fateha-e-Yazdaham
+  name_bn: ফাতেহা-ই-ইয়াজদাহম
+  lunar: true
+saraswati_puja:
+  name_en: Saraswati Puja
+  name_bn: সরস্বতী পূজা
+  lunar: false
+shivaratri:
+  name_en: Shivaratri
+  name_bn: শিবরাত্রি ব্রত
+  lunar: false
+dol_jatra:
+  name_en: Dol Jatra
+  name_bn: দোলযাত্রা
+  lunar: false
+harichand_thakur_day:
+  name_en: Birth anniversary of Harichand Thakur
+  name_bn: হরিচাঁদ ঠাকুরের আবির্ভাব
+  lunar: false
+mahalaya:
+  name_en: Mahalaya
+  name_bn: মহালয়া
+  lunar: false
+lakshmi_puja:
+  name_en: Lakshmi Puja
+  name_bn: লক্ষ্মী পূজা
+  lunar: false
+shyama_puja:
+  name_en: Shyama Puja
+  name_bn: শ্যামা পূজা
+  lunar: false
+new_year:
+  name_en: English New Year's Day
+  name_bn: ইংরেজি নববর্ষ
+  lunar: false
+ash_wednesday:
+  name_en: Ash Wednesday
+  name_bn: ভস্ম বুধবার
+  lunar: false
+maundy_thursday:
+  name_en: Maundy Thursday
+  name_bn: পুণ্য বৃহস্পতিবার
+  lunar: false
+good_friday:
+  name_en: Good Friday
+  name_bn: পুণ্য শুক্রবার
+  lunar: false
+holy_saturday:
+  name_en: Holy Saturday
+  name_bn: পুণ্য শনিবার
+  lunar: false
+easter_sunday:
+  name_en: Easter Sunday
+  name_bn: ইস্টার সানডে
+  lunar: false
+maghi_purnima:
+  name_en: Maghi Purnima
+  name_bn: মাঘী পূর্ণিমা
+  lunar: true
+ashari_purnima:
+  name_en: Ashari Purnima
+  name_bn: আষাঢ়ী পূর্ণিমা
+  lunar: true
+modhu_purnima:
+  name_en: Modhu Purnima (Bhadra Purnima)
+  name_bn: মধু পূর্ণিমা (ভাদ্র পূর্ণিমা)
+  lunar: true
+probarona_purnima:
+  name_en: Probarona Purnima (Ashwini Purnima)
+  name_bn: প্রবারণা পূর্ণিমা (আশ্বিনী পূর্ণিমা)
+  lunar: true
+boisabi:
+  name_en: Boisabi and similar festivals of the Chittagong Hill Tracts
+  name_bn: বৈসাবি ও পার্বত্য চট্টগ্রামের অনুরূপ সামাজিক উৎসব
+  lunar: false
+bank_holiday:
+  name_en: Bank holiday
+  name_bn: ব্যাংক হলিডে
+  lunar: false
+covid_general_holiday:
+  name_en: General holiday during the coronavirus pandemic
+  name_bn: করোনাভাইরাস সংক্রমণ রোধে সাধারণ ছুটি
+  lunar: false
+covid_bank_closure:
+  name_en: Banks closed during coronavirus restrictions
+  name_bn: করোনাভাইরাসজনিত বিধিনিষেধে ব্যাংক বন্ধ
+  lunar: false
+national_election:
+  name_en: National parliamentary election
+  name_bn: জাতীয় সংসদ নির্বাচন
+  lunar: false
+general_holiday_order:
+  name_en: General holiday by executive order
+  name_bn: নির্বাহী আদেশে সাধারণ ছুটি
+  lunar: false
+khaleda_zia_mourning:
+  name_en: Holiday on the death of former prime minister Khaleda Zia
+  name_bn: সাবেক প্রধানমন্ত্রী খালেদা জিয়ার মৃত্যুতে ছুটি
+  lunar: false

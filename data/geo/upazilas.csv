@@ -1,0 +1,498 @@
+id,bbs_code,name_en,name_bn,lat,lon,area_sqkm,website,district_id,valid_from,valid_to,replaced_by,sources
+up-10040009,10040009,Amtali,আমতলী,22.13717,90.27671,309.9,amtali.barguna.gov.bd,ds-1004,,,,hdx-cod-ab;nuhil-geocode
+up-10040019,10040019,Bamna,বামনা,22.27491,90.05434,99.6,bamna.barguna.gov.bd,ds-1004,,,,hdx-cod-ab;nuhil-geocode
+up-10040028,10040028,Barguna Sadar,বরগুনা সদর,22.18168,90.15601,375.0,sadar.barguna.gov.bd,ds-1004,,,,hdx-cod-ab;nuhil-geocode
+up-10040047,10040047,Betagi,বেতাগী,22.36522,90.14965,168.6,betagi.barguna.gov.bd,ds-1004,,,,hdx-cod-ab;nuhil-geocode
+up-10040085,10040085,Patharghata,পাথরঘাটা,22.10173,89.96700,256.3,pathorghata.barguna.gov.bd,ds-1004,,,,hdx-cod-ab;nuhil-geocode
+up-10040090,10040090,Taltali,তালতলি,22.02034,90.12645,214.8,taltali.barguna.gov.bd,ds-1004,,,,hdx-cod-ab;nuhil-geocode
+up-10060002,10060002,Agailjhara,আগৈলঝাড়া,22.96575,90.14608,158.2,agailjhara.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060003,10060003,Babuganj,বাবুগঞ্জ,22.81296,90.30834,161.5,babuganj.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060007,10060007,Bakerganj,বাকেরগঞ্জ,22.59000,90.45083,404.0,bakerganj.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060010,10060010,Banaripara,বানারীপাড়া,22.80776,90.14371,134.1,banaripara.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060032,10060032,Gaurnadi,গৌরনদী,22.93327,90.26911,147.9,gournadi.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060036,10060036,Hijla,হিজলা,22.97101,90.54762,363.3,hizla.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060051,10060051,Barishal Sadar (Kotwali),বরিশাল সদর,22.73915,90.42792,242.9,barisalsadar.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060062,10060062,Mehendiganj,মেহেন্দিগঞ্জ,22.82021,90.52039,406.7,mehendiganj.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060069,10060069,Muladi,মুলাদী,22.98173,90.37056,229.8,muladi.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10060094,10060094,Ujirpur,উজিরপুর,22.85694,90.23927,246.6,wazirpur.barisal.gov.bd,ds-1006,,,,hdx-cod-ab;nuhil-geocode
+up-10090018,10090018,Bhola Sadar,ভোলা সদর,22.75345,90.63497,435.5,sadar.bhola.gov.bd,ds-1009,,,,hdx-cod-ab;nuhil-geocode
+up-10090021,10090021,Borhanuddin,বোরহান উদ্দিন,22.48856,90.72322,286.8,borhanuddin.bhola.gov.bd,ds-1009,,,,hdx-cod-ab;nuhil-geocode
+up-10090025,10090025,Charfasson,চরফ্যাশন,22.17695,90.73834,530.7,charfesson.bhola.gov.bd,ds-1009,,,,hdx-cod-ab;nuhil-geocode
+up-10090029,10090029,Daulatkhan,দৌলতখান,22.62014,90.74067,306.6,doulatkhan.bhola.gov.bd,ds-1009,,,,hdx-cod-ab;nuhil-geocode
+up-10090054,10090054,Lalmohan,লালমোহন,22.32343,90.72656,294.9,lalmohan.bhola.gov.bd,ds-1009,,,,hdx-cod-ab;nuhil-geocode
+up-10090065,10090065,Monpura,মনপুরা,22.16139,90.94321,98.2,monpura.bhola.gov.bd,ds-1009,,,,hdx-cod-ab;nuhil-geocode
+up-10090091,10090091,Tazumuddin,তজুমদ্দিন,22.49292,90.88420,236.6,tazumuddin.bhola.gov.bd,ds-1009,,,,hdx-cod-ab;nuhil-geocode
+up-10420040,10420040,Jhalokathi Sadar,ঝালকাঠি সদর,22.70641,90.21923,204.0,sadar.jhalakathi.gov.bd,ds-1042,,,,hdx-cod-ab;nuhil-geocode
+up-10420043,10420043,Kanthalia,কাঠালিয়া,22.39530,90.08372,158.6,kathalia.jhalakathi.gov.bd,ds-1042,,,,hdx-cod-ab;nuhil-geocode
+up-10420073,10420073,Nalchhity,নলছিটি,22.61498,90.27151,209.5,nalchity.jhalakathi.gov.bd,ds-1042,,,,hdx-cod-ab;nuhil-geocode
+up-10420084,10420084,Rajapur,রাজাপুর,22.55802,90.13366,163.6,rajapur.jhalakathi.gov.bd,ds-1042,,,,hdx-cod-ab;nuhil-geocode
+up-10780038,10780038,Bauphal,বাউফল,22.44908,90.53883,487.7,bauphal.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10780052,10780052,Dashmina,দশমিনা,22.29740,90.55831,224.3,dashmina.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10780055,10780055,Dumki,দুমকি,22.46696,90.37199,94.4,dumki.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10780057,10780057,Galachipa,গলাচিপা,22.17909,90.42996,432.6,galachipa.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10780066,10780066,Kalapara,কলাপাড়া,21.87944,90.18346,442.2,kalapara.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10780076,10780076,Mirzaganj,মির্জাগঞ্জ,22.38215,90.22757,176.4,mirzaganj.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10780095,10780095,Patuakhali Sadar,পটুয়াখালী সদর,22.32750,90.32277,366.0,sadar.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10780097,10780097,Rangabali,রাঙ্গাবালী,21.93709,90.43405,279.6,rangabali.patuakhali.gov.bd,ds-1078,,,,hdx-cod-ab;nuhil-geocode
+up-10790014,10790014,Bhandaria,ভান্ডারিয়া,22.43043,89.99767,165.8,bhandaria.pirojpur.gov.bd,ds-1079,,,,hdx-cod-ab;nuhil-geocode
+up-10790047,10790047,Kawkhali,কাউখালী,22.62745,90.06034,80.6,kawkhali.pirojpur.gov.bd,ds-1079,,,,hdx-cod-ab;nuhil-geocode
+up-10790058,10790058,Mathbaria,মঠবাড়ীয়া,22.29039,89.94578,342.5,mathbaria.pirojpur.gov.bd,ds-1079,,,,hdx-cod-ab;nuhil-geocode
+up-10790076,10790076,Nazirpur,নাজিরপুর,22.78075,89.99040,227.9,nazirpur.pirojpur.gov.bd,ds-1079,,,,hdx-cod-ab;nuhil-geocode
+up-10790080,10790080,Pirojpur Sadar,পিরোজপুর সদর,22.62896,89.98312,163.6,sadar.pirojpur.gov.bd,ds-1079,,,,hdx-cod-ab;nuhil-geocode
+up-10790087,10790087,Nesarabad (Swarupkathi),নেছারাবাদ,22.71747,90.09397,182.6,nesarabad.pirojpur.gov.bd,ds-1079,,,,hdx-cod-ab;nuhil-geocode
+up-10790090,10790090,Indurkani,ইন্দুরকানী,22.40910,89.89888,100.5,zianagar.pirojpur.gov.bd,ds-1079,,,,hdx-cod-ab;nuhil-geocode
+up-20030004,20030004,Alikadam,আলীকদম,21.68336,92.35031,787.6,alikadam.bandarban.gov.bd,ds-2003,,,,hdx-cod-ab;nuhil-geocode
+up-20030014,20030014,Bandarban Sadar,বান্দরবান সদর,22.24414,92.21277,523.5,sadar.bandarban.gov.bd,ds-2003,,,,hdx-cod-ab;nuhil-geocode
+up-20030051,20030051,Lama,লামা,21.86619,92.26535,703.6,lama.bandarban.gov.bd,ds-2003,,,,hdx-cod-ab;nuhil-geocode
+up-20030073,20030073,Naikkhongchhari,নাইক্ষ্যংছড়ি,21.53177,92.28216,531.0,naikhongchhari.bandarban.gov.bd,ds-2003,,,,hdx-cod-ab;nuhil-geocode
+up-20030089,20030089,Rowangchhari,রোয়াংছড়ি,22.21158,92.39485,440.7,rowangchhari.bandarban.gov.bd,ds-2003,,,,hdx-cod-ab;nuhil-geocode
+up-20030091,20030091,Ruma,রুমা,22.02432,92.43075,634.4,ruma.bandarban.gov.bd,ds-2003,,,,hdx-cod-ab;nuhil-geocode
+up-20030095,20030095,Thanchi,থানচি,21.76975,92.51658,995.5,thanchi.bandarban.gov.bd,ds-2003,,,,hdx-cod-ab;nuhil-geocode
+up-20120002,20120002,Akhaura,আখাউড়া,23.83644,91.21612,92.2,akhaura.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120004,20120004,Banchharampur,বাঞ্ছারামপুর,23.78111,90.83476,206.1,bancharampur.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120007,20120007,Bijoynagar,বিজয়নগর,23.97046,91.21935,226.2,bijoynagar.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120013,20120013,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,23.90878,91.12720,216.6,sadar.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120033,20120033,Ashuganj,আশুগঞ্জ,24.01144,91.01108,77.6,ashuganj.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120063,20120063,Kasba,কসবা,23.76924,91.11735,203.8,kasba.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120085,20120085,Nabinagar,নবীনগর,23.86918,90.99671,361.4,nabinagar.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120090,20120090,Nasirnagar,নাসিরনগর,24.17420,91.19554,315.9,nasirnagar.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20120094,20120094,Sarail,সরাইল,24.09919,91.09789,223.6,sarail.brahmanbaria.gov.bd,ds-2012,,,,hdx-cod-ab;nuhil-geocode
+up-20130022,20130022,Chandpur Sadar,চাঁদপুর সদর,23.23979,90.65813,319.6,sadar.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20130045,20130045,Faridganj,ফরিদগঞ্জ,23.16073,90.76347,235.4,faridgonj.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20130047,20130047,Haimchar,হাইমচর,23.07752,90.61838,167.8,haimchar.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20130049,20130049,Hajiganj,হাজীগঞ্জ,23.26734,90.82768,191.5,hajiganj.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20130058,20130058,Kachua,কচুয়া,23.37482,90.85375,237.8,kachua.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20130076,20130076,Matlab Dakkhin,মতলব দক্ষিণ,23.36075,90.77536,130.2,matlabsouth.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20130079,20130079,Matlab Uttar,মতলব উত্তর,23.41852,90.64107,283.2,matlabnorth.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20130095,20130095,Shahrasti,শাহরাস্তি,23.21311,90.97304,154.3,shahrasti.chandpur.gov.bd,ds-2013,,,,hdx-cod-ab;nuhil-geocode
+up-20150004,20150004,Anwara,আনোয়ারা,22.19540,91.85832,154.3,anwara.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150008,20150008,Banshkhali,বাঁশখালী,21.98791,91.94554,352.2,banshkhali.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150012,20150012,Boalkhali,বোয়ালখালী,22.38375,91.93546,139.4,boalkhali.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150018,20150018,Chandanaish,চন্দনাইশ,22.20325,92.08871,199.9,chandanaish.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150033,20150033,Fatikchhari,ফটিকছড়ি,22.70572,91.74111,763.4,fatikchhari.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150037,20150037,Hathazari,হাটহাজারী,22.54102,91.79457,228.1,hathazari.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150039,20150039,Karnaphuli,কর্ণফুলী,22.29500,91.84729,50.7,karnafuli.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150047,20150047,Lohagara,লোহাগাড়া,21.99292,92.13190,260.1,lohagara.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150053,20150053,Mirsarai,মীরসরাই,22.80139,91.54499,434.9,mirsharai.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150061,20150061,Patiya,পটিয়া,22.29594,91.97832,253.6,patiya.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150070,20150070,Rangunia,রাঙ্গুনিয়া,22.46963,92.06843,354.2,rangunia.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150074,20150074,Raozan,রাউজান,22.53587,91.91813,243.8,raozan.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150078,20150078,Sandwip,সন্দ্বীপ,22.47580,91.48625,263.9,sandwip.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150082,20150082,Satkania,সাতকানিয়া,22.08968,92.04797,276.3,satkania.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20150086,20150086,Sitakunda,সীতাকুন্ড,22.63726,91.64071,236.5,sitakunda.chittagong.gov.bd,ds-2015,,,,hdx-cod-ab;nuhil-geocode
+up-20190009,20190009,Barura,বরুড়া,23.36008,91.03809,246.5,barura.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190015,20190015,Brahmanpara,ব্রাহ্মণপাড়া,23.63977,91.09917,129.8,brahmanpara.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190018,20190018,Burichang,বুড়িচং,23.53439,91.11822,173.9,burichang.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190027,20190027,Chandina,চান্দিনা,23.45082,90.93430,200.0,chandina.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190031,20190031,Chauddagram,চৌদ্দগ্রাম,23.29810,91.25415,259.1,chauddagram.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190033,20190033,Sadar Dakkhin,সদর দক্ষিণ,23.38261,91.14626,113.0,sadarsouth.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190036,20190036,Daudkandi,দাউদকান্দি,23.49543,90.75463,219.0,daudkandi.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190040,20190040,Debidwar,দেবিদ্বার,23.57981,91.00144,239.3,debidwar.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190054,20190054,Homna,হোমনা,23.67254,90.82110,124.1,homna.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190067,20190067,Adarsha Sadar,কুমিল্লা আদর্শ সদর,23.45917,91.23212,109.3,comillasadar.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190072,20190072,Laksam,লাকসাম,23.21478,91.12631,140.6,laksam.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190073,20190073,Lalmai,লালমাই,23.30776,91.15354,120.1,lalmai.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190074,20190074,Manoharganj,মনোহরগঞ্জ,23.12612,91.07743,163.3,monohargonj.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190075,20190075,Meghna,মেঘনা,23.62622,90.69414,110.0,meghna.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190081,20190081,Muradnagar,মুরাদনগর,23.71056,90.94135,341.7,muradnagar.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190087,20190087,Nangalkot,নাঙ্গলকোট,23.13341,91.19870,235.3,nangalkot.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20190094,20190094,Titas,তিতাস,23.58661,90.78470,110.8,titas.comilla.gov.bd,ds-2019,,,,hdx-cod-ab;nuhil-geocode
+up-20220016,20220016,Chakaria,চকরিয়া,21.66578,92.06177,485.3,chakaria.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220024,20220024,Coxs Bazar Sadar,কক্সবাজার সদর,21.45564,92.01249,115.6,sadar.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220032,20220032,Eidgaon,ঈদগাঁও,21.56434,92.04842,87.5,null,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220045,20220045,Kutubdia,কুতুবদিয়া,21.86412,91.86775,65.4,kutubdia.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220049,20220049,Maheshkhali,মহেশখালী,21.61477,91.94235,233.1,moheshkhali.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220056,20220056,Pekua,পেকুয়া,21.82856,91.95143,123.9,pekua.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220066,20220066,Ramu,রামু,21.36967,92.07558,382.6,ramu.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220090,20220090,Teknaf,টেকনাফ,21.05175,92.21078,277.4,teknaf.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20220094,20220094,Ukhia,উখিয়া,21.24077,92.10992,254.4,ukhiya.coxsbazar.gov.bd,ds-2022,,,,hdx-cod-ab;nuhil-geocode
+up-20300014,20300014,Chhagalnaiya,ছাগলনাইয়া,23.04526,91.49042,131.8,chhagalnaiya.feni.gov.bd,ds-2030,,,,hdx-cod-ab;nuhil-geocode
+up-20300025,20300025,Daganbhuiyan,দাগনভূঞা,22.96796,91.30415,141.1,daganbhuiyan.feni.gov.bd,ds-2030,,,,hdx-cod-ab;nuhil-geocode
+up-20300029,20300029,Feni Sadar,ফেনী সদর,22.97511,91.42111,214.3,sadar.feni.gov.bd,ds-2030,,,,hdx-cod-ab;nuhil-geocode
+up-20300041,20300041,Fulgazi,ফুলগাজী,23.10809,91.43627,103.2,fulgazi.feni.gov.bd,ds-2030,,,,hdx-cod-ab;nuhil-geocode
+up-20300051,20300051,Parashuram,পরশুরাম,23.21655,91.41623,101.3,parshuram.feni.gov.bd,ds-2030,,,,hdx-cod-ab;nuhil-geocode
+up-20300094,20300094,Sonagazi,সোনাগাজী,22.87115,91.39584,208.1,sonagazi.feni.gov.bd,ds-2030,,,,hdx-cod-ab;nuhil-geocode
+up-20460043,20460043,Dighinala,দিঘীনালা,23.49338,92.05209,878.0,dighinala.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460047,20460047,Guimara,গুইমারা,22.96166,91.92997,224.9,guimara.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460049,20460049,Khagrachhari Sadar,খাগড়াছড়ি সদর,23.12088,92.01692,271.3,sadar.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460061,20460061,Lakkhichhari,লক্ষীছড়ি,22.79935,91.92447,210.8,laxmichhari.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460065,20460065,Mahalchhari,মহালছড়ি,22.99910,92.05737,234.1,mohalchari.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460067,20460067,Manikchhari,মানিকছড়ি,22.84980,91.82302,181.7,manikchari.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460070,20460070,Matiranga,মাটিরাঙ্গা,23.11306,91.88851,469.1,matiranga.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460077,20460077,Panchhari,পানছড়ি,23.36084,91.91881,344.2,panchari.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20460080,20460080,Ramgarh,রামগড়,22.95592,91.77688,148.9,ramgarh.khagrachhari.gov.bd,ds-2046,,,,hdx-cod-ab;nuhil-geocode
+up-20510033,20510033,Kamalnagar,কমলনগর,22.76258,90.85004,237.2,kamalnagar.lakshmipur.gov.bd,ds-2051,,,,hdx-cod-ab;nuhil-geocode
+up-20510043,20510043,Lakshmipur Sadar,লক্ষ্মীপুর সদর,22.92673,90.87217,553.0,sadar.lakshmipur.gov.bd,ds-2051,,,,hdx-cod-ab;nuhil-geocode
+up-20510058,20510058,Raipur,রায়পুর,23.00133,90.71166,183.6,raipur.lakshmipur.gov.bd,ds-2051,,,,hdx-cod-ab;nuhil-geocode
+up-20510065,20510065,Ramganj,রামগঞ্জ,23.09064,90.85619,169.4,ramganj.lakshmipur.gov.bd,ds-2051,,,,hdx-cod-ab;nuhil-geocode
+up-20510073,20510073,Ramgati,রামগতি,22.63900,90.91038,359.9,ramgati.lakshmipur.gov.bd,ds-2051,,,,hdx-cod-ab;nuhil-geocode
+up-20750007,20750007,Begumganj,বেগমগঞ্জ,22.92637,91.04526,237.2,begumganj.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750010,20750010,Chatkhil,চাটখিল,23.04852,90.95753,137.6,chatkhil.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750021,20750021,Companiganj,কোম্পানীগঞ্জ,22.80904,91.27620,275.2,companiganj.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750036,20750036,Hatiya,হাতিয়া,22.28333,91.12263,510.3,hatia.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750047,20750047,Kabirhat,কবিরহাট,22.80185,91.19266,136.6,kabirhat.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750080,20750080,Senbag,সেনবাগ,23.02079,91.22134,165.8,senbug.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750083,20750083,Sonaimuri,সোনাইমুড়ী,23.03512,91.04716,168.8,sonaimori.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750085,20750085,Subarnachar,সুবর্ণচর,22.65150,91.09522,457.9,subarnachar.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20750087,20750087,Noakhali Sadar,নোয়াখালী সদর,22.80128,91.06216,349.0,sadar.noakhali.gov.bd,ds-2075,,,,hdx-cod-ab;nuhil-geocode
+up-20840007,20840007,Baghaichhari,বাঘাইছড়ি,23.30161,92.25616,1455.7,baghaichari.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840021,20840021,Barkal,বরকল,22.79157,92.38130,648.1,barkal.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840025,20840025,Kawkhali,কাউখালী,22.65692,91.99854,237.9,kawkhali.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840029,20840029,Belaichhari,বিলাইছড়ি,22.28868,92.51334,736.0,belaichari.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840036,20840036,Kaptai,কাপ্তাই,22.44285,92.20828,252.6,kaptai.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840047,20840047,Jurachhari,জুরাছড়ি,22.59673,92.44582,635.0,juraichari.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840058,20840058,Langadu,লংগদু,22.92852,92.22803,494.2,langadu.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840075,20840075,Naniarchar,নানিয়ারচর,22.82679,92.07683,336.5,naniarchar.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840078,20840078,Rajasthali,রাজস্থলী,22.38170,92.29085,148.2,rajasthali.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-20840087,20840087,Rangamati Sadar,রাঙ্গামাটি সদর,22.59587,92.22668,621.8,sadar.rangamati.gov.bd,ds-2084,,,,hdx-cod-ab;nuhil-geocode
+up-30260014,30260014,Dhamrai,ধামরাই,23.95167,90.13507,305.4,dhamrai.dhaka.gov.bd,ds-3026,,,,hdx-cod-ab;nuhil-geocode
+up-30260018,30260018,Dohar,দোহার,23.60867,90.08566,142.8,dohar.dhaka.gov.bd,ds-3026,,,,hdx-cod-ab;nuhil-geocode
+up-30260038,30260038,Keraniganj,কেরাণীগঞ্জ,23.70035,90.32192,183.8,keraniganj.dhaka.gov.bd,ds-3026,,,,hdx-cod-ab;nuhil-geocode
+up-30260062,30260062,Nawabganj,নবাবগঞ্জ,23.66342,90.19950,248.1,nawabganj.dhaka.gov.bd,ds-3026,,,,hdx-cod-ab;nuhil-geocode
+up-30260072,30260072,Savar,সাভার,23.88705,90.28961,285.5,savar.dhaka.gov.bd,ds-3026,,,,hdx-cod-ab;nuhil-geocode
+up-30290003,30290003,Alfadanga,আলফাডাঙ্গা,23.32138,89.64984,130.1,alfadanga.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290010,30290010,Bhanga,ভাঙ্গা,23.39502,90.00278,218.4,bhanga.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290018,30290018,Boalmari,বোয়ালমারী,23.42100,89.66595,262.8,boalmari.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290021,30290021,Char Bhadrasan,চরভদ্রাসন,23.59315,89.95199,136.9,charbhadrasan.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290047,30290047,Faridpur Sadar,ফরিদপুর সদর,23.61967,89.82373,394.4,sadar.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290056,30290056,Madhukhali,মধুখালী,23.54152,89.60206,236.9,madhukhali.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290062,30290062,Nagarkanda,নগরকান্দা,23.44972,89.89269,194.0,nagarkanda.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290084,30290084,Sadarpur,সদরপুর,23.50077,90.07693,274.0,sadarpur.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30290090,30290090,Saltha,সালথা,23.43086,89.79121,190.1,saltha.faridpur.gov.bd,ds-3029,,,,hdx-cod-ab;nuhil-geocode
+up-30330030,30330030,Gazipur Sadar,গাজীপুর সদর,24.12891,90.42342,138.0,sadar.gazipur.gov.bd,ds-3033,,,,hdx-cod-ab;nuhil-geocode
+up-30330032,30330032,Kaliakair,কালিয়াকৈর,24.13889,90.28692,311.4,kaliakair.gazipur.gov.bd,ds-3033,,,,hdx-cod-ab;nuhil-geocode
+up-30330034,30330034,Kaliganj,কালীগঞ্জ,23.97472,90.56610,221.9,kaliganj.gazipur.gov.bd,ds-3033,,,,hdx-cod-ab;nuhil-geocode
+up-30330036,30330036,Kapasia,কাপাসিয়া,24.16762,90.61917,361.8,kapasia.gazipur.gov.bd,ds-3033,,,,hdx-cod-ab;nuhil-geocode
+up-30330086,30330086,Sreepur,শ্রীপুর,24.24139,90.45744,462.0,sreepur.gazipur.gov.bd,ds-3033,,,,hdx-cod-ab;nuhil-geocode
+up-30350032,30350032,Gopalganj Sadar,গোপালগঞ্জ সদর,23.06560,89.89957,383.2,sadar.gopalganj.gov.bd,ds-3035,,,,hdx-cod-ab;nuhil-geocode
+up-30350043,30350043,Kashiani,কাশিয়ানী,23.22916,89.77786,291.5,kashiani.gopalganj.gov.bd,ds-3035,,,,hdx-cod-ab;nuhil-geocode
+up-30350051,30350051,Kotalipara,কোটালীপাড়া,23.03639,90.03096,368.8,kotalipara.gopalganj.gov.bd,ds-3035,,,,hdx-cod-ab;nuhil-geocode
+up-30350058,30350058,Muksudpur,মুকসুদপুর,23.24875,89.92198,311.0,muksudpur.gopalganj.gov.bd,ds-3035,,,,hdx-cod-ab;nuhil-geocode
+up-30350091,30350091,Tungipara,টুংগীপাড়া,22.92112,89.89150,131.4,tungipara.gopalganj.gov.bd,ds-3035,,,,hdx-cod-ab;nuhil-geocode
+up-30480002,30480002,Austagram,অষ্টগ্রাম,24.30155,91.09791,303.0,austagram.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480006,30480006,Bajitpur,বাজিতপুর,24.21467,90.98804,188.7,bajitpur.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480011,30480011,Bhairab,ভৈরব,24.09619,90.99359,118.9,bhairab.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480027,30480027,Hossainpur,হোসেনপুর,24.43089,90.68476,120.8,hossainpur.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480033,30480033,Itna,ইটনা,24.55233,91.13941,390.2,itna.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480042,30480042,Karimganj,করিমগঞ্জ,24.44172,90.90474,199.7,karimgonj.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480045,30480045,Katiadi,কটিয়াদী,24.29991,90.81447,215.7,katiadi.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480049,30480049,Kishoreganj Sadar,কিশোরগঞ্জ সদর,24.41738,90.77716,177.1,kishoreganjsadar.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480054,30480054,Kuliarchar,কুলিয়ারচর,24.15345,90.90103,105.0,kuliarchar.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480059,30480059,Mithamain,মিঠামইন,24.43294,91.10382,221.9,mithamoin.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480076,30480076,Nikli,নিকলী,24.30934,90.95529,201.3,nikli.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480079,30480079,Pakundia,পাকুন্দিয়া,24.32252,90.69615,176.1,pakundia.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30480092,30480092,Tarail,তাড়াইল,24.55435,90.91000,144.9,tarail.kishoreganj.gov.bd,ds-3048,,,,hdx-cod-ab;nuhil-geocode
+up-30540018,30540018,Dasar,ডাসার,23.09727,90.17113,78.7,null,ds-3054,,,,hdx-cod-ab;nuhil-geocode
+up-30540040,30540040,Kalkini,কালকিনি,23.07956,90.27282,208.9,kalkini.madaripur.gov.bd,ds-3054,,,,hdx-cod-ab;nuhil-geocode
+up-30540054,30540054,Madaripur Sadar,মাদারীপুর সদর,23.19778,90.19646,263.3,sadar.madaripur.gov.bd,ds-3054,,,,hdx-cod-ab;nuhil-geocode
+up-30540080,30540080,Rajoir,রাজৈর,23.18274,90.04094,236.6,rajoir.madaripur.gov.bd,ds-3054,,,,hdx-cod-ab;nuhil-geocode
+up-30540087,30540087,Shibchar,শিবচর,23.36098,90.16908,366.4,shibchar.madaripur.gov.bd,ds-3054,,,,hdx-cod-ab;nuhil-geocode
+up-30560010,30560010,Daulatpur,দৌলতপুর,23.94750,89.73759,210.6,doulatpur.manikganj.gov.bd,ds-3056,,,,hdx-cod-ab;nuhil-geocode
+up-30560022,30560022,Ghior,ঘিওর,23.89709,89.91149,145.6,gior.manikganj.gov.bd,ds-3056,,,,hdx-cod-ab;nuhil-geocode
+up-30560028,30560028,Harirampur,হরিরামপুর,23.71649,89.95552,263.5,harirampur.manikganj.gov.bd,ds-3056,,,,hdx-cod-ab;nuhil-geocode
+up-30560046,30560046,Manikganj Sadar,মানিকগঞ্জ সদর,23.84673,90.02345,217.8,sadar.manikganj.gov.bd,ds-3056,,,,hdx-cod-ab;nuhil-geocode
+up-30560070,30560070,Saturia,সাটুরিয়া,23.96249,89.98434,138.7,saturia.manikganj.gov.bd,ds-3056,,,,hdx-cod-ab;nuhil-geocode
+up-30560078,30560078,Shibalay,শিবালয়,23.81197,89.82623,198.9,shibaloy.manikganj.gov.bd,ds-3056,,,,hdx-cod-ab;nuhil-geocode
+up-30560082,30560082,Singair,সিংগাইর,23.79092,90.11841,218.4,singiar.manikganj.gov.bd,ds-3056,,,,hdx-cod-ab;nuhil-geocode
+up-30590024,30590024,Gazaria,গজারিয়া,23.54138,90.62083,137.3,gajaria.munshiganj.gov.bd,ds-3059,,,,hdx-cod-ab;nuhil-geocode
+up-30590044,30590044,Louhajang,লৌহজং,23.46538,90.35975,139.8,louhajanj.munshiganj.gov.bd,ds-3059,,,,hdx-cod-ab;nuhil-geocode
+up-30590056,30590056,Munshiganj Sadar,মুন্সিগঞ্জ সদর,23.52789,90.52253,162.3,sadar.munshiganj.gov.bd,ds-3059,,,,hdx-cod-ab;nuhil-geocode
+up-30590074,30590074,Sirajdikhan,সিরাজদিখান,23.58900,90.39032,179.4,sirajdikhan.munshiganj.gov.bd,ds-3059,,,,hdx-cod-ab;nuhil-geocode
+up-30590084,30590084,Sreenagar,শ্রীনগর,23.55127,90.26259,201.1,sreenagar.munshiganj.gov.bd,ds-3059,,,,hdx-cod-ab;nuhil-geocode
+up-30590094,30590094,Tongibari,টংগীবাড়ি,23.46750,90.46499,113.6,tongibari.munshiganj.gov.bd,ds-3059,,,,hdx-cod-ab;nuhil-geocode
+up-30670002,30670002,Araihazar,আড়াইহাজার,23.75665,90.68516,179.1,araihazar.narayanganj.gov.bd,ds-3067,,,,hdx-cod-ab;nuhil-geocode
+up-30670004,30670004,Sonargaon,সোনারগাঁ,23.70244,90.61494,180.2,sonargaon.narayanganj.gov.bd,ds-3067,,,,hdx-cod-ab;nuhil-geocode
+up-30670006,30670006,Bandar,বন্দর,23.64683,90.54729,44.8,bandar.narayanganj.gov.bd,ds-3067,,,,hdx-cod-ab;nuhil-geocode
+up-30670058,30670058,Narayanganj Sadar,নারায়নগঞ্জ সদর,23.60532,90.46678,68.6,narayanganjsadar.narayanganj.gov.bd,ds-3067,,,,hdx-cod-ab;nuhil-geocode
+up-30670068,30670068,Rupganj,রূপগঞ্জ,23.80012,90.53846,184.9,rupganj.narayanganj.gov.bd,ds-3067,,,,hdx-cod-ab;nuhil-geocode
+up-30680007,30680007,Belabo,বেলাবো,24.12650,90.81828,120.2,belabo.narsingdi.gov.bd,ds-3068,,,,hdx-cod-ab;nuhil-geocode
+up-30680052,30680052,Manohardi,মনোহরদী,24.19502,90.73270,194.1,monohardi.narsingdi.gov.bd,ds-3068,,,,hdx-cod-ab;nuhil-geocode
+up-30680060,30680060,Narsingdi Sadar,নরসিংদী সদর,23.87624,90.70120,222.6,narsingdisadar.narsingdi.gov.bd,ds-3068,,,,hdx-cod-ab;nuhil-geocode
+up-30680063,30680063,Palash,পলাশ,23.95941,90.65735,95.0,palash.narsingdi.gov.bd,ds-3068,,,,hdx-cod-ab;nuhil-geocode
+up-30680064,30680064,Raipura,রায়পুরা,23.96488,90.88725,322.0,raipura.narsingdi.gov.bd,ds-3068,,,,hdx-cod-ab;nuhil-geocode
+up-30680076,30680076,Shibpur,শিবপুর,24.03121,90.76566,209.3,shibpur.narsingdi.gov.bd,ds-3068,,,,hdx-cod-ab;nuhil-geocode
+up-30820007,30820007,Baliakandi,বালিয়াকান্দি,23.66173,89.54998,231.9,baliakandi.rajbari.gov.bd,ds-3082,,,,hdx-cod-ab;nuhil-geocode
+up-30820029,30820029,Goalanda,গোয়ালন্দ,23.75088,89.76792,145.4,goalanda.rajbari.gov.bd,ds-3082,,,,hdx-cod-ab;nuhil-geocode
+up-30820047,30820047,Kalukhali,কালুখালী,23.76104,89.48563,169.7,kalukhali.rajbari.gov.bd,ds-3082,,,,hdx-cod-ab;nuhil-geocode
+up-30820073,30820073,Pangsha,পাংশা,23.78654,89.37903,256.8,pangsa.rajbari.gov.bd,ds-3082,,,,hdx-cod-ab;nuhil-geocode
+up-30820076,30820076,Rajbari Sadar,রাজবাড়ী সদর,23.74794,89.65454,325.8,sadar.rajbari.gov.bd,ds-3082,,,,hdx-cod-ab;nuhil-geocode
+up-30860014,30860014,Bhedarganj,ভেদরগঞ্জ,23.22331,90.53647,278.4,bhedarganj.shariatpur.gov.bd,ds-3086,,,,hdx-cod-ab;nuhil-geocode
+up-30860025,30860025,Damudya,ডামুড্যা,23.13939,90.44780,98.3,damudya.shariatpur.gov.bd,ds-3086,,,,hdx-cod-ab;nuhil-geocode
+up-30860036,30860036,Gosairhat,গোসাইরহাট,23.06053,90.46123,180.6,gosairhat.shariatpur.gov.bd,ds-3086,,,,hdx-cod-ab;nuhil-geocode
+up-30860065,30860065,Naria,নড়িয়া,23.27206,90.41927,230.5,naria.shariatpur.gov.bd,ds-3086,,,,hdx-cod-ab;nuhil-geocode
+up-30860069,30860069,Shariatpur Sadar,শরিয়তপুর সদর,23.19787,90.33330,174.0,sadar.shariatpur.gov.bd,ds-3086,,,,hdx-cod-ab;nuhil-geocode
+up-30860094,30860094,Zajira,জাজিরা,23.37575,90.32752,240.8,zajira.shariatpur.gov.bd,ds-3086,,,,hdx-cod-ab;nuhil-geocode
+up-30930009,30930009,Basail,বাসাইল,24.23933,90.03381,156.6,basail.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930019,30930019,Bhuanpur,ভুয়াপুর,24.46356,89.81646,228.6,bhuapur.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930023,30930023,Delduar,দেলদুয়ার,24.15110,89.94150,171.8,delduar.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930025,30930025,Dhanbari,ধনবাড়ী,24.69112,89.93970,135.9,dhanbari.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930028,30930028,Ghatail,ঘাটাইল,24.47480,90.01094,453.1,ghatail.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930038,30930038,Gopalpur,গোপালপুর,24.58647,89.89825,192.6,gopalpur.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930047,30930047,Kalihati,কালিহাতী,24.34189,89.98157,299.7,kalihati.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930057,30930057,Madhupur,মধুপুর,24.62330,90.06367,374.5,madhupur.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930066,30930066,Mirzapur,মির্জাপুর,24.10217,90.10586,370.2,mirzapur.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930076,30930076,Nagarpur,নাগরপুর,24.04963,89.87167,256.4,nagarpur.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930085,30930085,Sakhipur,সখিপুর,24.30799,90.16081,435.1,sakhipur.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-30930095,30930095,Tangail Sadar,টাঙ্গাইল সদর,24.26837,89.85960,298.2,tangailsadar.tangail.gov.bd,ds-3093,,,,hdx-cod-ab;nuhil-geocode
+up-40010008,40010008,Bagerhat Sadar,বাগেরহাট সদর,22.68234,89.77681,315.4,sadar.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010014,40010014,Chitalmari,চিতলমারী,22.79432,89.86682,194.3,chitalmari.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010034,40010034,Fakirhat,ফকিরহাট,22.76484,89.69957,159.2,fakirhat.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010038,40010038,Kachua,কচুয়া,22.61332,89.85911,125.0,kachua.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010056,40010056,Mollahat,মোল্লাহাট,22.86759,89.76252,180.8,mollahat.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010058,40010058,Mongla,মোংলা,22.25314,89.66251,1211.7,mongla.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010060,40010060,Morelganj,মোড়েলগঞ্জ,22.47046,89.80939,442.7,morrelganj.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010073,40010073,Rampal,রামপাল,22.59233,89.64145,277.7,rampal.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40010077,40010077,Sharankhola,শরণখোলা,22.32164,89.82353,645.8,sarankhola.bagerhat.gov.bd,ds-4001,,,,hdx-cod-ab;nuhil-geocode
+up-40180007,40180007,Alamdanga,আলমডাঙ্গা,23.74653,88.86909,366.0,alamdanga.chuadanga.gov.bd,ds-4018,,,,hdx-cod-ab;nuhil-geocode
+up-40180023,40180023,Chuadanga Sadar,চুয়াডাঙ্গা সদর,23.57441,88.88462,296.4,chuadangasadar.chuadanga.gov.bd,ds-4018,,,,hdx-cod-ab;nuhil-geocode
+up-40180031,40180031,Damurhuda,দামুড়হুদা,23.59486,88.72531,303.8,damurhuda.chuadanga.gov.bd,ds-4018,,,,hdx-cod-ab;nuhil-geocode
+up-40180055,40180055,Jibannagar,জীবননগর,23.44168,88.84390,199.3,jibannagar.chuadanga.gov.bd,ds-4018,,,,hdx-cod-ab;nuhil-geocode
+up-40410004,40410004,Abhaynagar,অভয়নগর,23.03497,89.39892,245.7,abhaynagar.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40410009,40410009,Bagharpara,বাঘারপাড়া,23.23004,89.36121,272.9,bagherpara.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40410011,40410011,Chaugachha,চৌগাছা,23.24465,89.05482,271.2,chougachha.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40410023,40410023,Jhikargachha,ঝিকরগাছা,23.11097,89.06232,307.2,jhikargacha.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40410038,40410038,Keshabpur,কেশবপুর,22.87667,89.19691,256.8,keshabpur.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40410047,40410047,Jashore Sadar,যশোর সদর,23.19005,89.19723,436.7,sadar.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40410061,40410061,Manirampur,মণিরামপুর,23.01534,89.25690,444.8,manirampur.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40410090,40410090,Sharsha,শার্শা,23.06617,88.93866,341.0,sharsha.jessore.gov.bd,ds-4041,,,,hdx-cod-ab;nuhil-geocode
+up-40440014,40440014,Harinakundu,হরিণাকুন্ডু,23.64373,89.06227,228.7,harinakundu.jhenaidah.gov.bd,ds-4044,,,,hdx-cod-ab;nuhil-geocode
+up-40440019,40440019,Jhenaidah Sadar,ঝিনাইদহ সদর,23.50748,89.19484,466.9,sadar.jhenaidah.gov.bd,ds-4044,,,,hdx-cod-ab;nuhil-geocode
+up-40440033,40440033,Kaliganj,কালীগঞ্জ,23.36601,89.14502,309.7,kaliganj.jhenaidah.gov.bd,ds-4044,,,,hdx-cod-ab;nuhil-geocode
+up-40440042,40440042,Kotchandpur,কোটচাঁদপুর,23.45066,88.99035,164.4,kotchandpur.jhenaidah.gov.bd,ds-4044,,,,hdx-cod-ab;nuhil-geocode
+up-40440071,40440071,Maheshpur,মহেশপুর,23.31328,88.84355,419.1,moheshpur.jhenaidah.gov.bd,ds-4044,,,,hdx-cod-ab;nuhil-geocode
+up-40440080,40440080,Shailkupa,শৈলকুপা,23.67044,89.23249,376.1,shailkupa.jhenaidah.gov.bd,ds-4044,,,,hdx-cod-ab;nuhil-geocode
+up-40470012,40470012,Batiaghata,বটিয়াঘাটা,22.72760,89.52451,237.4,botiaghata.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470017,40470017,Dacope,দাকোপ,22.56445,89.48507,825.1,dakop.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470030,40470030,Dumuria,ডুমুরিয়া,22.77158,89.39336,456.1,dumuria.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470040,40470040,Dighalia,দিঘলিয়া,22.94832,89.57849,86.3,digholia.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470053,40470053,Koyra,কয়রা,22.42327,89.29638,1217.9,koyra.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470064,40470064,Paikgachha,পাইকগাছা,22.58418,89.33865,378.3,paikgasa.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470069,40470069,Phultala,ফুলতলা,22.95270,89.45435,76.8,fultola.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470075,40470075,Rupsa,রূপসা,22.80204,89.63119,119.6,rupsha.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40470094,40470094,Terokhada,তেরখাদা,22.92303,89.65739,189.4,terokhada.khulna.gov.bd,ds-4047,,,,hdx-cod-ab;nuhil-geocode
+up-40500015,40500015,Bheramara,ভেড়ামারা,24.06372,88.97511,151.2,bheramara.kushtia.gov.bd,ds-4050,,,,hdx-cod-ab;nuhil-geocode
+up-40500039,40500039,Daulatpur,দৌলতপুর,24.04248,88.83424,482.3,daulatpur.kushtia.gov.bd,ds-4050,,,,hdx-cod-ab;nuhil-geocode
+up-40500063,40500063,Khoksa,খোকসা,23.79359,89.28298,106.6,khoksa.kushtia.gov.bd,ds-4050,,,,hdx-cod-ab;nuhil-geocode
+up-40500071,40500071,Kumarkhali,কুমারখালী,23.86437,89.21332,267.9,kumarkhali.kushtia.gov.bd,ds-4050,,,,hdx-cod-ab;nuhil-geocode
+up-40500079,40500079,Kushtia Sadar,কুষ্টিয়া সদর,23.82273,89.08907,319.7,kushtiasadar.kushtia.gov.bd,ds-4050,,,,hdx-cod-ab;nuhil-geocode
+up-40500094,40500094,Mirpur,মিরপুর,23.92701,89.01838,310.1,mirpurkushtia.kushtia.gov.bd,ds-4050,,,,hdx-cod-ab;nuhil-geocode
+up-40550057,40550057,Magura Sadar,মাগুরা সদর,23.46836,89.39868,401.6,magurasadar.magura.gov.bd,ds-4055,,,,hdx-cod-ab;nuhil-geocode
+up-40550066,40550066,Mohammadpur,মহম্মদপুর,23.43715,89.55013,226.4,mohammadpur.magura.gov.bd,ds-4055,,,,hdx-cod-ab;nuhil-geocode
+up-40550085,40550085,Shalikha,শালিখা,23.37087,89.32216,229.2,shalikha.magura.gov.bd,ds-4055,,,,hdx-cod-ab;nuhil-geocode
+up-40550095,40550095,Sreepur,শ্রীপুর,23.60897,89.40232,185.1,sreepur.magura.gov.bd,ds-4055,,,,hdx-cod-ab;nuhil-geocode
+up-40570047,40570047,Gangni,গাংনী,23.84991,88.77012,340.8,gangni.meherpur.gov.bd,ds-4057,,,,hdx-cod-ab;nuhil-geocode
+up-40570060,40570060,Mujibnagar,মুজিবনগর,23.66651,88.60167,114.1,mujibnagar.meherpur.gov.bd,ds-4057,,,,hdx-cod-ab;nuhil-geocode
+up-40570087,40570087,Meherpur Sadar,মেহেরপুর সদর,23.77950,88.64137,264.8,meherpursadar.meherpur.gov.bd,ds-4057,,,,hdx-cod-ab;nuhil-geocode
+up-40650028,40650028,Kalia,কালিয়া,23.03224,89.62163,300.8,kalia.narail.gov.bd,ds-4065,,,,hdx-cod-ab;nuhil-geocode
+up-40650052,40650052,Lohagara,লোহাগড়া,23.26854,89.58336,292.2,lohagara.narail.gov.bd,ds-4065,,,,hdx-cod-ab;nuhil-geocode
+up-40650076,40650076,Narail Sadar,নড়াইল সদর,23.16960,89.49851,390.9,narailsadar.narail.gov.bd,ds-4065,,,,hdx-cod-ab;nuhil-geocode
+up-40870004,40870004,Ashashuni,আশাশুনি,22.58203,89.18717,372.8,assasuni.satkhira.gov.bd,ds-4087,,,,hdx-cod-ab;nuhil-geocode
+up-40870025,40870025,Debhata,দেবহাটা,22.57918,88.99852,172.2,debhata.satkhira.gov.bd,ds-4087,,,,hdx-cod-ab;nuhil-geocode
+up-40870043,40870043,Kalaroa,কলারোয়া,22.87849,89.02695,231.9,kalaroa.satkhira.gov.bd,ds-4087,,,,hdx-cod-ab;nuhil-geocode
+up-40870047,40870047,Kaliganj,কালিগঞ্জ,22.46466,89.06810,329.3,kaliganj.satkhira.gov.bd,ds-4087,,,,hdx-cod-ab;nuhil-geocode
+up-40870082,40870082,Satkhira Sadar,সাতক্ষীরা সদর,22.74216,89.02277,399.0,satkhirasadar.satkhira.gov.bd,ds-4087,,,,hdx-cod-ab;nuhil-geocode
+up-40870086,40870086,Shyamnagar,শ্যামনগর,22.29427,89.13018,1486.2,shyamnagar.satkhira.gov.bd,ds-4087,,,,hdx-cod-ab;nuhil-geocode
+up-40870090,40870090,Tala,তালা,22.74933,89.20677,338.6,tala.satkhira.gov.bd,ds-4087,,,,hdx-cod-ab;nuhil-geocode
+up-45390007,45390007,Bakshiganj,বকশীগঞ্জ,25.19902,89.84442,205.5,bokshiganj.jamalpur.gov.bd,ds-4539,,,,hdx-cod-ab;nuhil-geocode
+up-45390015,45390015,Dewanganj,দেওয়ানগঞ্জ,25.34194,89.77996,261.6,dewangonj.jamalpur.gov.bd,ds-4539,,,,hdx-cod-ab;nuhil-geocode
+up-45390029,45390029,Islampur,ইসলামপুর,25.07343,89.71902,342.2,islampur.jamalpur.gov.bd,ds-4539,,,,hdx-cod-ab;nuhil-geocode
+up-45390036,45390036,Jamalpur Sadar,জামালপুর সদর,24.83786,89.97427,488.8,jamalpursadar.jamalpur.gov.bd,ds-4539,,,,hdx-cod-ab;nuhil-geocode
+up-45390058,45390058,Madarganj,মাদারগঞ্জ,24.91668,89.73775,223.6,madarganj.jamalpur.gov.bd,ds-4539,,,,hdx-cod-ab;nuhil-geocode
+up-45390061,45390061,Melandaha,মেলান্দহ,24.91835,89.85299,268.7,melandah.jamalpur.gov.bd,ds-4539,,,,hdx-cod-ab;nuhil-geocode
+up-45390085,45390085,Sarishabari,সরিষাবাড়ী,24.75504,89.83467,261.6,sarishabari.jamalpur.gov.bd,ds-4539,,,,hdx-cod-ab;nuhil-geocode
+up-45610013,45610013,Bhaluka,ভালুকা,24.38027,90.32388,446.5,bhaluka.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610016,45610016,Dhobaura,ধোবাউড়া,25.10014,90.51448,257.6,dhobaura.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610020,45610020,Fulbaria,ফুলবাড়ীয়া,24.57971,90.24689,396.6,fulbaria.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610022,45610022,Gafargaon,গফরগাঁও,24.38102,90.56306,397.5,gafargaon.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610023,45610023,Gouripur,গৌরীপুর,24.76019,90.59207,282.9,gouripur.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610024,45610024,Haluaghat,হালুয়াঘাট,25.06656,90.36712,350.3,haluaghat.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610031,45610031,Ishwarganj,ঈশ্বরগঞ্জ,24.64680,90.62232,278.2,iswarganj.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610052,45610052,Mymensingh Sadar,ময়মনসিংহ সদর,24.84660,90.28052,282.3,mymensinghsadar.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610065,45610065,Muktagachha,মুক্তাগাছা,24.74969,90.20505,313.6,muktagacha.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610072,45610072,Nandail,নান্দাইল,24.56134,90.73165,327.2,nandail.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610081,45610081,Fulpur,ফুলপুর,24.94236,90.31708,284.8,phulpur.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610088,45610088,Tarakanda,তারাকান্দা,24.86332,90.45980,281.0,tarakanda.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45610094,45610094,Trishal,ত্রিশাল,24.58759,90.42026,336.1,trishal.mymensingh.gov.bd,ds-4561,,,,hdx-cod-ab;nuhil-geocode
+up-45720004,45720004,Atpara,আটপাড়া,24.79582,90.86223,193.8,atpara.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720009,45720009,Barhatta,বারহাট্টা,24.91578,90.89940,221.2,barhatta.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720018,45720018,Durgapur,দুর্গাপুর,25.08668,90.68050,278.2,durgapur.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720038,45720038,Khaliajuri,খালিয়াজুরী,24.68862,91.11720,292.7,khaliajuri.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720040,45720040,Kalmakanda,কলমাকান্দা,25.06607,90.86276,382.0,kalmakanda.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720047,45720047,Kendua,কেন্দুয়া,24.69397,90.78926,311.2,kendua.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720056,45720056,Madan,মদন,24.67041,90.98330,226.3,madan.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720063,45720063,Mohanganj,মোহনগঞ্জ,24.82554,91.01918,242.3,mohongonj.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720074,45720074,Netrakona Sadar,নেত্রকোণা সদর,24.87330,90.72652,334.6,netrokonasadar.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45720083,45720083,Purbadhala,পূর্বধলা,24.95261,90.60402,317.1,purbadhala.netrokona.gov.bd,ds-4572,,,,hdx-cod-ab;nuhil-geocode
+up-45890037,45890037,Jhenaigati,ঝিনাইগাতী,25.19030,90.06168,202.8,jhenaigati.sherpur.gov.bd,ds-4589,,,,hdx-cod-ab;nuhil-geocode
+up-45890067,45890067,Nakla,নকলা,24.95199,90.18241,171.2,nokla.sherpur.gov.bd,ds-4589,,,,hdx-cod-ab;nuhil-geocode
+up-45890070,45890070,Nalitabari,নালিতাবাড়ী,25.10671,90.18850,332.9,nalitabari.sherpur.gov.bd,ds-4589,,,,hdx-cod-ab;nuhil-geocode
+up-45890088,45890088,Sherpur Sadar,শেরপুর সদর,24.98786,90.04697,351.5,sherpursadar.sherpur.gov.bd,ds-4589,,,,hdx-cod-ab;nuhil-geocode
+up-45890090,45890090,Sreebardi,শ্রীবরদী,25.12216,89.95337,267.8,sreebordi.sherpur.gov.bd,ds-4589,,,,hdx-cod-ab;nuhil-geocode
+up-50100006,50100006,Adamdighi,আদমদিঘি,24.82564,89.04941,170.6,adamdighi.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100020,50100020,Bogura Sadar,বগুড়া সদর,24.89693,89.35921,178.1,sadar.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100027,50100027,Dhunat,ধুনট,24.73943,89.53229,251.9,dhunot.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100033,50100033,Dupchachia,দুপচাচিঁয়া,24.87158,89.13689,165.5,dupchanchia.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100040,50100040,Gabtali,গাবতলী,24.89361,89.46602,244.0,gabtali.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100054,50100054,Kahaloo,কাহালু,24.85544,89.25121,237.8,kahaloo.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100067,50100067,Nandigram,নন্দিগ্রাম,24.68787,89.22335,272.0,nondigram.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100081,50100081,Sariakandi,সারিয়াকান্দি,24.83956,89.61576,416.3,shariakandi.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100085,50100085,Shajahanpur,শাজাহানপুর,24.76282,89.36993,221.3,shajahanpur.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100088,50100088,Sherpur,শেরপুর,24.63218,89.41749,297.0,sherpur.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100094,50100094,Shibganj,শিবগঞ্জ,25.02936,89.31207,315.7,shibganj.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50100095,50100095,Sonatala,সোনাতলা,24.99310,89.50923,160.0,sonatala.bogra.gov.bd,ds-5010,,,,hdx-cod-ab;nuhil-geocode
+up-50380013,50380013,Akkelpur,আক্কেলপুর,24.92084,89.04297,140.5,akkelpur.joypurhat.gov.bd,ds-5038,,,,hdx-cod-ab;nuhil-geocode
+up-50380047,50380047,Joypurhat Sadar,জয়পুরহাট সদর,25.08949,89.04125,236.3,joypurhatsadar.joypurhat.gov.bd,ds-5038,,,,hdx-cod-ab;nuhil-geocode
+up-50380058,50380058,Kalai,কালাই,25.06690,89.20797,166.1,kalai.joypurhat.gov.bd,ds-5038,,,,hdx-cod-ab;nuhil-geocode
+up-50380061,50380061,Khetlal,ক্ষেতলাল,25.01550,89.10111,143.3,khetlal.joypurhat.gov.bd,ds-5038,,,,hdx-cod-ab;nuhil-geocode
+up-50380074,50380074,Panchbibi,পাঁচবিবি,25.21420,89.03258,280.2,panchbibi.joypurhat.gov.bd,ds-5038,,,,hdx-cod-ab;nuhil-geocode
+up-50640003,50640003,Atrai,আত্রাই,24.60985,89.02174,262.3,atrai.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640006,50640006,Badalgachhi,বদলগাছী,24.95822,88.94554,212.2,badalgachi.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640028,50640028,Dhamoirhat,ধামইরহাট,25.12803,88.87208,300.2,dhamoirhat.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640047,50640047,Manda,মান্দা,24.74249,88.69861,413.7,manda.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640050,50640050,Mahadebpur,মহাদেবপুর,24.92512,88.76524,391.9,mohadevpur.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640060,50640060,Naogaon Sadar,নওগাঁ সদর,24.79511,88.91684,277.2,naogaonsadar.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640069,50640069,Niamatpur,নিয়ামতপুর,24.83191,88.55093,450.5,niamatpur.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640075,50640075,Patnitala,পত্নিতলা,25.06219,88.67667,379.5,patnitala.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640079,50640079,Porsha,পোরশা,25.00877,88.49348,258.7,porsha.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640085,50640085,Raninagar,রাণীনগর,24.71824,89.03306,246.6,raninagar.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50640086,50640086,Sapahar,সাপাহার,25.13244,88.51755,244.1,sapahar.naogaon.gov.bd,ds-5064,,,,hdx-cod-ab;nuhil-geocode
+up-50690009,50690009,Bagatipara,বাগাতিপাড়া,24.31462,88.92758,139.3,bagatipara.natore.gov.bd,ds-5069,,,,hdx-cod-ab;nuhil-geocode
+up-50690015,50690015,Baraigram,বড়াইগ্রাম,24.27590,89.17244,307.7,baraigram.natore.gov.bd,ds-5069,,,,hdx-cod-ab;nuhil-geocode
+up-50690041,50690041,Gurudaspur,গুরুদাসপুর,24.37528,89.23976,200.6,gurudaspur.natore.gov.bd,ds-5069,,,,hdx-cod-ab;nuhil-geocode
+up-50690044,50690044,Lalpur,লালপুর,24.21448,88.98334,323.2,lalpur.natore.gov.bd,ds-5069,,,,hdx-cod-ab;nuhil-geocode
+up-50690055,50690055,Naldanga,নলডাঙ্গা,24.50599,88.98443,175.6,naldanga.natore.gov.bd,ds-5069,,,,hdx-cod-ab;nuhil-geocode
+up-50690063,50690063,Natore Sadar,নাটোর সদর,24.38907,89.02822,229.4,natoresadar.natore.gov.bd,ds-5069,,,,hdx-cod-ab;nuhil-geocode
+up-50690091,50690091,Singra,সিংড়া,24.50766,89.17770,529.4,singra.natore.gov.bd,ds-5069,,,,hdx-cod-ab;nuhil-geocode
+up-50700018,50700018,Bholahat,ভোলাহাট,24.90955,88.20912,124.1,bholahat.chapainawabganj.gov.bd,ds-5070,,,,hdx-cod-ab;nuhil-geocode
+up-50700037,50700037,Gomastapur,গোমস্তাপুর,24.89525,88.40363,318.9,gomostapur.chapainawabganj.gov.bd,ds-5070,,,,hdx-cod-ab;nuhil-geocode
+up-50700056,50700056,Nachole,নাচোল,24.71332,88.39417,283.3,nachol.chapainawabganj.gov.bd,ds-5070,,,,hdx-cod-ab;nuhil-geocode
+up-50700066,50700066,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,24.51496,88.24639,439.1,chapainawabganjsadar.chapainawabganj.gov.bd,ds-5070,,,,hdx-cod-ab;nuhil-geocode
+up-50700088,50700088,Shibganj,শিবগঞ্জ,24.70711,88.15789,525.2,shibganj.chapainawabganj.gov.bd,ds-5070,,,,hdx-cod-ab;nuhil-geocode
+up-50760005,50760005,Atgharia,আটঘরিয়া,24.11971,89.21553,181.9,atghoria.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760016,50760016,Bera,বেড়া,24.00133,89.66056,266.9,bera.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760019,50760019,Bhangura,ভাঙ্গুড়া,24.22882,89.38257,134.8,bhangura.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760022,50760022,Chatmohar,চাটমোহর,24.20445,89.27685,305.4,chatmohar.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760033,50760033,Faridpur,ফরিদপুর,24.16852,89.45706,139.8,faridpur.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760039,50760039,Ishwardi,ঈশ্বরদী,24.09244,89.08303,269.2,ishurdi.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760055,50760055,Pabna Sadar,পাবনা সদর,23.97215,89.31683,430.0,pabnasadar.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760072,50760072,Santhia,সাঁথিয়া,24.04787,89.51194,330.7,santhia.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50760083,50760083,Sujanagar,সুজানগর,23.89020,89.52429,333.1,sujanagar.pabna.gov.bd,ds-5076,,,,hdx-cod-ab;nuhil-geocode
+up-50810010,50810010,Bagha,বাঘা,24.18378,88.82060,185.7,bagha.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810012,50810012,Bagmara,বাগমারা,24.60055,88.77136,366.2,bagmara.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810025,50810025,Charghat,চারঘাট,24.28910,88.78497,174.1,charghat.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810031,50810031,Durgapur,দুর্গাপুর,24.46195,88.75695,199.5,durgapur.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810034,50810034,Godagari,গোদাগাড়ী,24.49743,88.41153,490.2,godagari.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810053,50810053,Mohanpur,মোহনপুর,24.55565,88.64627,161.9,mohonpur.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810072,50810072,Paba,পবা,24.45102,88.57191,304.9,paba.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810082,50810082,Puthia,পুঠিয়া,24.39860,88.84293,196.1,puthia.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50810094,50810094,Tanore,তানোর,24.61409,88.53243,297.2,tanore.rajshahi.gov.bd,ds-5081,,,,hdx-cod-ab;nuhil-geocode
+up-50880011,50880011,Belkuchi,বেলকুচি,24.30553,89.71481,164.5,belkuchi.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880027,50880027,Chouhali,চৌহালি,24.22501,89.74952,253.4,chauhali.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880044,50880044,Kamarkhanda,কামারখন্দ,24.36587,89.65475,92.1,kamarkhand.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880050,50880050,Kazipur,কাজীপুর,24.67182,89.71292,372.4,kazipur.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880061,50880061,Rayganj,রায়গঞ্জ,24.49229,89.55229,265.0,raigonj.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880067,50880067,Shahjadpur,শাহজাদপুর,24.15081,89.64993,324.6,shahjadpur.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880078,50880078,Sirajganj Sadar,সিরাজগঞ্জ সদর,24.48690,89.68359,325.5,sirajganjsadar.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880089,50880089,Tarash,তাড়াশ,24.43814,89.35457,300.1,tarash.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-50880094,50880094,Ullapara,উল্লাপাড়া,24.32714,89.51337,414.3,ullapara.sirajganj.gov.bd,ds-5088,,,,hdx-cod-ab;nuhil-geocode
+up-55270010,55270010,Birampur,বিরামপুর,25.35533,88.94080,214.7,birampur.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270012,55270012,Birganj,বীরগঞ্জ,25.93804,88.62353,414.7,birganj.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270017,55270017,Birol,বিরল,25.64163,88.54574,350.3,birol.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270021,55270021,Bochaganj,বোচাগঞ্জ,25.78698,88.44470,223.2,bochaganj.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270030,55270030,Chirirbandar,চিরিরবন্দর,25.63349,88.76293,315.4,chirirbandar.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270038,55270038,Fulbari,ফুলবাড়ী,25.46419,88.90628,233.0,fulbari.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270043,55270043,Ghoraghat,ঘোড়াঘাট,25.29209,89.20032,152.6,ghoraghat.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270047,55270047,Hakimpur,হাকিমপুর,25.27501,89.10680,101.0,hakimpur.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270056,55270056,Kaharole,কাহারোল,25.80847,88.55811,205.8,kaharol.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270060,55270060,Khansama,খানসামা,25.86103,88.77317,179.9,khansama.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270064,55270064,Dinajpur Sadar,দিনাজপুর সদর,25.55532,88.66269,354.8,dinajpursadar.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270069,55270069,Nababganj,নবাবগঞ্জ,25.36073,89.11888,316.7,nawabganj.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55270077,55270077,Parbatipur,পার্বতীপুর,25.63241,88.89270,396.5,parbatipur.dinajpur.gov.bd,ds-5527,,,,hdx-cod-ab;nuhil-geocode
+up-55320021,55320021,Fulchhari,ফুলছড়ি,25.25410,89.63870,310.7,phulchari.gaibandha.gov.bd,ds-5532,,,,hdx-cod-ab;nuhil-geocode
+up-55320024,55320024,Gaibandha Sadar,গাইবান্ধা সদর,25.38122,89.55972,324.3,gaibandhasadar.gaibandha.gov.bd,ds-5532,,,,hdx-cod-ab;nuhil-geocode
+up-55320030,55320030,Gobindaganj,গোবিন্দগঞ্জ,25.15541,89.40918,461.6,gobindaganj.gaibandha.gov.bd,ds-5532,,,,hdx-cod-ab;nuhil-geocode
+up-55320067,55320067,Palashbari,পলাশবাড়ী,25.27076,89.40029,185.5,palashbari.gaibandha.gov.bd,ds-5532,,,,hdx-cod-ab;nuhil-geocode
+up-55320082,55320082,Sadullapur,সাদুল্লাপুর,25.41447,89.43482,228.6,sadullapur.gaibandha.gov.bd,ds-5532,,,,hdx-cod-ab;nuhil-geocode
+up-55320088,55320088,Saghata,সাঘাটা,25.14893,89.55080,233.4,saghata.gaibandha.gov.bd,ds-5532,,,,hdx-cod-ab;nuhil-geocode
+up-55320091,55320091,Sundarganj,সুন্দরগঞ্জ,25.49549,89.60444,406.4,sundarganj.gaibandha.gov.bd,ds-5532,,,,hdx-cod-ab;nuhil-geocode
+up-55490006,55490006,Bhurungamari,ভুরুঙ্গামারী,26.10513,89.70847,230.1,bhurungamari.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490008,55490008,Rajibpur,চর রাজিবপুর,25.42589,89.73778,113.7,charrajibpur.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490009,55490009,Chilmari,চিলমারী,25.56939,89.72725,243.6,chilmari.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490018,55490018,Phulbari,ফুলবাড়ী,25.92837,89.57688,162.1,phulbari.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490052,55490052,Kurigram Sadar,কুড়িগ্রাম সদর,25.82442,89.65523,274.0,kurigramsadar.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490061,55490061,Nageshwari,নাগেশ্বরী,25.95497,89.75201,415.6,nageshwari.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490077,55490077,Rajarhat,রাজারহাট,25.78012,89.55077,163.3,rajarhat.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490079,55490079,Roumari,রৌমারী,25.63112,89.83530,200.0,rowmari.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55490094,55490094,Ulipur,উলিপুর,25.66544,89.60030,464.9,ulipur.kurigram.gov.bd,ds-5549,,,,hdx-cod-ab;nuhil-geocode
+up-55520002,55520002,Aditmari,আদিতমারী,25.94365,89.36866,189.4,aditmari.lalmonirhat.gov.bd,ds-5552,,,,hdx-cod-ab;nuhil-geocode
+up-55520033,55520033,Hatibandha,হাতীবান্ধা,26.09001,89.14484,287.4,hatibandha.lalmonirhat.gov.bd,ds-5552,,,,hdx-cod-ab;nuhil-geocode
+up-55520039,55520039,Kaliganj,কালীগঞ্জ,25.97014,89.24457,237.3,kaliganj.lalmonirhat.gov.bd,ds-5552,,,,hdx-cod-ab;nuhil-geocode
+up-55520055,55520055,Lalmonirhat Sadar,লালমনিরহাট সদর,25.89126,89.47181,262.8,sadar.lalmonirhat.gov.bd,ds-5552,,,,hdx-cod-ab;nuhil-geocode
+up-55520070,55520070,Patgram,পাটগ্রাম,26.35177,89.03789,260.0,patgram.lalmonirhat.gov.bd,ds-5552,,,,hdx-cod-ab;nuhil-geocode
+up-55730012,55730012,Dimla,ডিমলা,26.16519,88.96491,333.5,dimla.nilphamari.gov.bd,ds-5573,,,,hdx-cod-ab;nuhil-geocode
+up-55730015,55730015,Domar,ডোমার,26.14925,88.83961,251.1,domar.nilphamari.gov.bd,ds-5573,,,,hdx-cod-ab;nuhil-geocode
+up-55730036,55730036,Jaldhaka,জলঢাকা,26.03183,88.95882,308.1,jaldhaka.nilphamari.gov.bd,ds-5573,,,,hdx-cod-ab;nuhil-geocode
+up-55730045,55730045,Kishoreganj,কিশোরগঞ্জ,25.89785,89.03460,208.2,kishorganj.nilphamari.gov.bd,ds-5573,,,,hdx-cod-ab;nuhil-geocode
+up-55730064,55730064,Nilphamari Sadar,নীলফামারী সদর,25.92087,88.87754,373.8,nilphamarisadar.nilphamari.gov.bd,ds-5573,,,,hdx-cod-ab;nuhil-geocode
+up-55730085,55730085,Saidpur,সৈয়দপুর,25.79838,88.90632,121.7,syedpur.nilphamari.gov.bd,ds-5573,,,,hdx-cod-ab;nuhil-geocode
+up-55770004,55770004,Atowari,আটোয়ারী,26.26053,88.41198,207.1,atwari.panchagarh.gov.bd,ds-5577,,,,hdx-cod-ab;nuhil-geocode
+up-55770025,55770025,Boda,বোদা,26.24320,88.60742,330.8,boda.panchagarh.gov.bd,ds-5577,,,,hdx-cod-ab;nuhil-geocode
+up-55770034,55770034,Debiganj,দেবীগঞ্জ,26.12293,88.71747,303.7,debiganj.panchagarh.gov.bd,ds-5577,,,,hdx-cod-ab;nuhil-geocode
+up-55770073,55770073,Panchagarh Sadar,পঞ্চগড় সদর,26.38348,88.58755,334.7,panchagarhsadar.panchagarh.gov.bd,ds-5577,,,,hdx-cod-ab;nuhil-geocode
+up-55770090,55770090,Tentulia,তেতুলিয়া,26.52530,88.39932,188.8,tetulia.panchagarh.gov.bd,ds-5577,,,,hdx-cod-ab;nuhil-geocode
+up-55850003,55850003,Badarganj,বদরগঞ্জ,25.65528,89.07008,301.3,badargonj.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55850027,55850027,Gangachara,গংগাচড়া,25.89843,89.16946,245.0,gangachara.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55850042,55850042,Kaunia,কাউনিয়া,25.76870,89.37242,148.0,kaunia.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55850049,55850049,Rangpur Sadar,রংপুর সদর,25.80356,89.13726,137.9,rangpursadar.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55850058,55850058,Mithapukur,মিঠাপুকুর,25.59741,89.27631,518.1,mithapukur.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55850073,55850073,Pirgachha,পীরগাছা,25.64824,89.44199,264.3,pirgacha.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55850076,55850076,Pirganj,পীরগঞ্জ,25.42862,89.29033,412.0,pirgonj.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55850092,55850092,Taraganj,তারাগঞ্জ,25.77992,89.05407,129.2,taragonj.rangpur.gov.bd,ds-5585,,,,hdx-cod-ab;nuhil-geocode
+up-55940008,55940008,Baliadangi,বালিয়াডাঙ্গী,26.11440,88.25902,279.9,baliadangi.thakurgaon.gov.bd,ds-5594,,,,hdx-cod-ab;nuhil-geocode
+up-55940051,55940051,Haripur,হরিপুর,25.89410,88.14496,200.3,haripur.thakurgaon.gov.bd,ds-5594,,,,hdx-cod-ab;nuhil-geocode
+up-55940082,55940082,Pirganj,পীরগঞ্জ,25.81271,88.33002,353.0,pirganj.thakurgaon.gov.bd,ds-5594,,,,hdx-cod-ab;nuhil-geocode
+up-55940086,55940086,Ranishankail,রাণীশংকৈল,25.91939,88.26011,291.2,ranisankail.thakurgaon.gov.bd,ds-5594,,,,hdx-cod-ab;nuhil-geocode
+up-55940094,55940094,Thakurgaon Sadar,ঠাকুরগাঁও সদর,26.08602,88.46217,680.6,thakurgaonsadar.thakurgaon.gov.bd,ds-5594,,,,hdx-cod-ab;nuhil-geocode
+up-60360002,60360002,Ajmiriganj,আজমিরীগঞ্জ,24.53437,91.26451,179.6,ajmiriganj.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360005,60360005,Bahubal,বাহুবল,24.34182,91.54499,263.8,bahubal.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360011,60360011,Baniachong,বানিয়াচং,24.47923,91.39004,514.1,baniachong.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360026,60360026,Chunarughat,চুনারুঘাট,24.16894,91.54207,498.9,chunarughat.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360044,60360044,Habiganj Sadar,হবিগঞ্জ সদর,24.34293,91.42067,188.6,habiganjsadar.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360068,60360068,Lakhai,লাখাই,24.31084,91.28583,191.2,lakhai.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360071,60360071,Madhabpur,মাধবপুর,24.14198,91.33774,279.7,madhabpur.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360077,60360077,Nabiganj,নবীগঞ্জ,24.54037,91.56224,441.5,nabiganj.habiganj.gov.bd,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60360087,60360087,Shayestaganj,শায়েস্তাগঞ্জ,24.26823,91.42089,47.5,,ds-6036,,,,hdx-cod-ab;nuhil-geocode
+up-60580014,60580014,Baralekha,বড়লেখা,24.69538,92.18625,384.6,barlekha.moulvibazar.gov.bd,ds-6058,,,,hdx-cod-ab;nuhil-geocode
+up-60580035,60580035,Juri,জুড়ী,24.59904,92.11204,242.4,juri.moulvibazar.gov.bd,ds-6058,,,,hdx-cod-ab;nuhil-geocode
+up-60580056,60580056,Kamalganj,কমলগঞ্জ,24.29114,91.86367,423.0,kamolganj.moulvibazar.gov.bd,ds-6058,,,,hdx-cod-ab;nuhil-geocode
+up-60580065,60580065,Kulaura,কুলাউড়া,24.47413,92.02275,504.8,kulaura.moulvibazar.gov.bd,ds-6058,,,,hdx-cod-ab;nuhil-geocode
+up-60580074,60580074,Moulvibazar Sadar,মৌলভীবাজার সদর,24.48976,91.71245,345.3,moulvibazarsadar.moulvibazar.gov.bd,ds-6058,,,,hdx-cod-ab;nuhil-geocode
+up-60580080,60580080,Rajnagar,রাজনগর,24.57348,91.86188,347.3,rajnagar.moulvibazar.gov.bd,ds-6058,,,,hdx-cod-ab;nuhil-geocode
+up-60580083,60580083,Sreemangal,শ্রীমঙ্গল,24.29682,91.69942,432.1,sreemangal.moulvibazar.gov.bd,ds-6058,,,,hdx-cod-ab;nuhil-geocode
+up-60900018,60900018,Bishwambharpur,বিশ্বম্ভরপুর,25.11920,91.32277,190.3,bishwambarpur.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900023,60900023,Chhatak,ছাতক,24.91467,91.60446,438.9,chhatak.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900029,60900029,Derai,দিরাই,24.77648,91.39589,399.1,derai.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900032,60900032,Dharmapasha,ধর্মপাশা,24.95477,91.08161,274.0,dharmapasha.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900033,60900033,Dowarabazar,দোয়ারাবাজার,25.03581,91.52835,275.1,dowarabazar.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900047,60900047,Jagannathpur,জগন্নাথপুর,24.75036,91.54794,368.6,jagannathpur.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900050,60900050,Jamalganj,জামালগঞ্জ,24.96419,91.22244,334.4,jamalganj.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900063,60900063,Madhyanagar,মধ্যনগর,25.06024,91.01475,227.4,null,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900086,60900086,Shalla,শাল্লা,24.69446,91.28457,258.1,shalla.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900087,60900087,Shantiganj,শান্তিগঞ্জ,24.90299,91.43374,311.5,southsunamganj.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900089,60900089,Sunamganj Sadar,সুনামগঞ্জ সদর,25.01075,91.36866,276.4,sadar.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60900092,60900092,Tahirpur,তাহিরপুর,25.12621,91.16623,314.1,tahirpur.sunamganj.gov.bd,ds-6090,,,,hdx-cod-ab;nuhil-geocode
+up-60910008,60910008,Balaganj,বালাগঞ্জ,24.69588,91.86414,170.6,balaganj.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910017,60910017,Beanibazar,বিয়ানীবাজার,24.85984,92.17731,246.2,beanibazar.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910020,60910020,Bishwanath,বিশ্বনাথ,24.83562,91.73698,210.5,bishwanath.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910027,60910027,Companiganj,কোম্পানীগঞ্জ,25.10016,91.78642,261.4,companiganj.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910031,60910031,Dakkhin Surma,দক্ষিণ সুরমা,24.81710,91.87099,189.6,dakshinsurma.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910035,60910035,Fenchuganj,ফেঞ্চুগঞ্জ,24.68904,91.95758,112.3,fenchuganj.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910038,60910038,Golapganj,গোলাপগঞ্জ,24.82599,92.02137,273.0,golapganj.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910041,60910041,Gowainghat,গোয়াইনঘাট,25.08370,91.96156,485.4,gowainghat.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910053,60910053,Jaintapur,জৈন্তাপুর,25.08879,92.15732,269.9,jaintiapur.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910059,60910059,Kanaighat,কানাইঘাট,25.03298,92.27123,402.2,kanaighat.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910060,60910060,Osmaninagar,ওসমানী নগর,24.67238,91.70626,215.1,osmaninagar.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910062,60910062,Sylhet Sadar,সিলেট সদর,24.95876,91.77314,295.7,sylhetsadar.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-60910094,60910094,Zakiganj,জকিগঞ্জ,24.92424,92.38906,264.4,zakiganj.sylhet.gov.bd,ds-6091,,,,hdx-cod-ab;nuhil-geocode
+up-x0001,,Ruhia,রূহিয়া,,,,,ds-5594,2026-05-07,,,nuhil-geocode
+up-x0002,,Bhulli,ভূল্লী,,,,,ds-5594,2026-05-07,,,nuhil-geocode

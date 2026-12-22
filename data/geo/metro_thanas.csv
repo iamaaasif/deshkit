@@ -1,0 +1,23 @@
+id,name_en,city_corporation_id,district_id,postcodes,sources
+mt-chittagong-sadar,Chittagong Sadar,cc-20151600,ds-2015,4000;4202;4203;4204;4205;4206;4207;4208;4209;4210;4211;4212;4213;4214;4215;4216;4217;4218;4219;4220;4221;4222;4223;4224;4225;4226,geonames-postal;nuhil-geocode
+mt-demra,Demra,cc-30262000,ds-3026,1360;1361;1362,geonames-postal;nuhil-geocode
+mt-dhaka-cantt,Dhaka Cantt.,cc-30262500,ds-3026,1206,geonames-postal;nuhil-geocode
+mt-dhanmondi,Dhanmondi,cc-30262000,ds-3026,1209,geonames-postal;nuhil-geocode
+mt-gulshan,Gulshan,cc-30262500,ds-3026,1212;1213,geonames-postal;nuhil-geocode
+mt-jatrabari,Jatrabari,cc-30262000,ds-3026,1232,geonames-postal;nuhil-geocode
+mt-khilgaon,Khilgaon,cc-30262000,ds-3026,1219,geonames-postal;nuhil-geocode
+mt-khilkhet,Khilkhet,cc-30262500,ds-3026,1229,geonames-postal;nuhil-geocode
+mt-khulna-sadar,Khulna Sadar,cc-40473300,ds-4047,9000;9100;9201;9202;9203;9204;9205;9206;9207;9208,geonames-postal;nuhil-geocode
+mt-lalbag,Lalbag,cc-30262000,ds-3026,1211,geonames-postal;nuhil-geocode
+mt-mirpur,Mirpur,cc-30262500,ds-3026,1216,geonames-postal;nuhil-geocode
+mt-mohammadpur,Mohammadpur,cc-30262500,ds-3026,1207;1225,geonames-postal;nuhil-geocode
+mt-motijheel,Motijheel,cc-30262000,ds-3026,1222;1223,geonames-postal;nuhil-geocode
+mt-new-market,New market,cc-30262000,ds-3026,1205,geonames-postal;nuhil-geocode
+mt-palton,Palton,cc-30262000,ds-3026,1000,geonames-postal;nuhil-geocode
+mt-rajshahi-sadar,Rajshahi Sadar,cc-50816600,ds-5081,6000;6100,geonames-postal;nuhil-geocode
+mt-ramna,Ramna,cc-30262000,ds-3026,1217,geonames-postal;nuhil-geocode
+mt-sabujbag,Sabujbag,cc-30262000,ds-3026,1214,geonames-postal;nuhil-geocode
+mt-sutrapur,Sutrapur,cc-30262000,ds-3026,1100;1203;1204,geonames-postal;nuhil-geocode
+mt-tejgaon,Tejgaon,cc-30262500,ds-3026,1215,geonames-postal;nuhil-geocode
+mt-tejgaon-industrial-area,Tejgaon Industrial Area,cc-30262500,ds-3026,1208,geonames-postal;nuhil-geocode
+mt-uttara,Uttara,cc-30262500,ds-3026,1230,geonames-postal;nuhil-geocode

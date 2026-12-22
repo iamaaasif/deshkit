@@ -1,0 +1,43 @@
+{
+  "source_id": "cldr",
+  "retrieved_at": "2026-12-22",
+  "version": "release-49",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/LICENSE",
+      "sha256": "65eb33419e22a297550a811b5b535f5e532f9a7e0114b516c0ea18afd53c3804",
+      "bytes": 3193
+    },
+    {
+      "path": "main-bn.xml",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/main/bn.xml",
+      "sha256": "b0b0499a915143c37ae589928c555b720c2c3ac87c0befef44b180f3384ab02f",
+      "bytes": 570538
+    },
+    {
+      "path": "rbnf-bn.xml",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/rbnf/bn.xml",
+      "sha256": "d43d41a479536aa485e7e78df0138004159fa676c27a9ac81a2237d802ea0a1b",
+      "bytes": 4155
+    },
+    {
+      "path": "subdivisions-bn.xml",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/subdivisions/bn.xml",
+      "sha256": "39a3396900b4ef235fe1edd5bc05afc2d75c6916b12225ab5235030be882f8c5",
+      "bytes": 428651
+    },
+    {
+      "path": "subdivisions-en.xml",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/subdivisions/en.xml",
+      "sha256": "637705773cb923d63bf71abaf05e6246fd853ef98f143bd9796b11d2c5ac10c0",
+      "bytes": 338930
+    },
+    {
+      "path": "supplemental.xml",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/supplemental/supplementalData.xml",
+      "sha256": "745150ec1408d50e1a272b65654a5dd645f3e60f5cc2898b576f725b28538d1a",
+      "bytes": 394860
+    }
+  ]
+}

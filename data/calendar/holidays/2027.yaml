@@ -1,0 +1,86 @@
+# Holidays of 2027. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2027
+gazette: gazette-2027
+bank_circular: bank-2027
+moon_dates_final: false  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 15, executive_order: 14, muslim: 6, hindu: 9, christian: 8, buddhist: 7, ethnic_minorities: 2, bank: 31}
+
+general:
+- {date: 2027-02-21, key: language_martyrs_day}
+- {date: 2027-03-05, key: jumatul_bida}
+- {date: 2027-03-10, key: eid_ul_fitr}
+- {date: 2027-03-26, key: independence_day}
+- {date: 2027-04-13, key: chaitra_sankranti, regions: [ds-2003, ds-2046, ds-2084]}
+- {date: 2027-05-01, key: may_day}
+- {date: 2027-05-17, key: eid_ul_azha}
+- {date: 2027-05-20, key: buddha_purnima}
+- {date: 2027-08-05, key: july_uprising_day}
+- {date: 2027-08-15, key: eid_e_miladunnabi}
+- {date: 2027-08-25, key: janmashtami}
+- {date: 2027-10-10, key: durga_puja_dashami}
+- {date: 2027-11-07, key: revolution_solidarity_day}
+- {date: 2027-12-16, key: victory_day}
+- {date: 2027-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2027-01-24, key: shab_e_barat}
+- {date: 2027-03-07, key: shab_e_qadr}
+- {date: 2027-03-08, key: eid_ul_fitr_holiday}
+- {date: 2027-03-09, key: eid_ul_fitr_holiday}
+- {date: 2027-03-11, key: eid_ul_fitr_holiday}
+- {date: 2027-03-12, key: eid_ul_fitr_holiday}
+- {date: 2027-04-14, key: bangla_new_year}
+- {date: 2027-05-15, key: eid_ul_azha_holiday}
+- {date: 2027-05-16, key: eid_ul_azha_holiday}
+- {date: 2027-05-18, key: eid_ul_azha_holiday}
+- {date: 2027-05-19, key: eid_ul_azha_holiday}
+- {date: 2027-05-20, key: eid_ul_azha_holiday}
+- {date: 2027-06-16, key: ashura}
+- {date: 2027-10-09, key: durga_puja_nabami}
+
+muslim:
+- {date: 2027-01-06, key: shab_e_miraj}
+- {date: 2027-03-13, key: eid_ul_fitr_holiday}
+- {date: 2027-05-21, key: eid_ul_azha_holiday}
+- {date: 2027-07-28, key: akheri_chahar_somba}
+- {date: 2027-09-13, key: fateha_e_yazdaham}
+- {date: 2027-12-26, key: shab_e_miraj}
+
+hindu:
+- {date: 2027-02-11, key: saraswati_puja}
+- {date: 2027-03-06, key: shivaratri}
+- {date: 2027-03-22, key: dol_jatra}
+- {date: 2027-04-04, key: harichand_thakur_day}
+- {date: 2027-09-30, key: mahalaya}
+- {date: 2027-10-07, key: durga_puja_saptami}
+- {date: 2027-10-08, key: durga_puja_ashtami}
+- {date: 2027-10-14, key: lakshmi_puja}
+- {date: 2027-10-28, key: shyama_puja}
+
+christian:
+- {date: 2027-01-01, key: new_year}
+- {date: 2027-02-10, key: ash_wednesday}
+- {date: 2027-03-25, key: maundy_thursday}
+- {date: 2027-03-26, key: good_friday}
+- {date: 2027-03-27, key: holy_saturday}
+- {date: 2027-03-28, key: easter_sunday}
+- {date: 2027-12-24, key: christmas_holiday}
+- {date: 2027-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2027-02-20, key: maghi_purnima}
+- {date: 2027-04-13, key: chaitra_sankranti}
+- {date: 2027-05-19, key: buddha_purnima_holiday}
+- {date: 2027-05-21, key: buddha_purnima_holiday}
+- {date: 2027-07-18, key: ashari_purnima}
+- {date: 2027-09-15, key: modhu_purnima}
+- {date: 2027-10-14, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2027-04-12, key: boisabi}
+- {date: 2027-04-15, key: boisabi}
+
+bank:
+- {date: 2027-07-01, key: bank_holiday}
+- {date: 2027-12-31, key: bank_holiday}

@@ -17,6 +17,9 @@ run js-test pnpm -s test
 run py-lint sh -c 'cd packages/python && uv run -q ruff check . && uv run -q ruff format --check .'
 run py-types sh -c 'cd packages/python && uv run -q mypy'
 run py-test sh -c 'cd packages/python && uv run -q pytest'
+run data-lint sh -c 'cd pipeline && uv run -q ruff check . && uv run -q ruff format --check . && uv run -q mypy'
+run data-test sh -c 'cd pipeline && uv run -q pytest'
+run data-check sh -c 'cd pipeline && uv run -q deshkit-pipeline check'
 run php-test tools/php.sh packages/php vendor/bin/phpunit
 run php-types tools/php.sh packages/php vendor/bin/phpstan analyse --no-progress --memory-limit=1G
 status=0

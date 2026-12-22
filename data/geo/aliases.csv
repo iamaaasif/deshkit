@@ -1,0 +1,135 @@
+id,name,lang,kind,source
+ds-1006,Barisal,en,former,cldr
+ds-1042,Jhalokathi,en,alternative,geonames-postal
+ds-2012,ব্রাহ্মণবাড়ীয়া,bn,alternative,cldr
+ds-2015,Chittagong,en,former,cldr
+ds-2019,Comilla,en,former,cldr
+ds-2046,Khagrachari,en,alternative,cldr
+ds-2084,রাঙামাটি,bn,alternative,cldr
+ds-2084,Rangamati Hill,en,alternative,cldr
+ds-3068,Narshingdi,en,alternative,geonames-postal
+ds-3086,শরিয়তপুর,bn,alternative,cldr
+ds-4001,Bagherhat,en,alternative,geonames-postal
+ds-4041,Jessore,en,former,cldr
+ds-4044,Jinaidaha,en,alternative,geonames-postal
+ds-4050,Kustia,en,alternative,geonames-postal
+ds-4572,নেত্রকোনা,bn,alternative,cldr
+ds-4572,Netrokona,en,alternative,cldr
+ds-5010,Bogra,en,former,cldr
+ds-5070,Chapinawabganj,en,alternative,geonames-postal
+ds-5070,Nawabganj,en,alternative,cldr
+ds-6036,Hobiganj,en,alternative,geonames-postal
+ds-6058,Maulvi Bazar,en,alternative,cldr
+dv-10,Barisal,en,former,cldr
+dv-20,Chittagong,en,former,cldr
+up-10060002,Agailzhara,en,alternative,geonames-postal
+up-10060032,Gouranadi,en,alternative,geonames-postal
+up-10060051,Barishal Sadar,en,alternative,geonames-postal
+up-10060062,Mahendiganj,en,alternative,geonames-postal
+up-10060094,Uzirpur,en,alternative,geonames-postal
+up-10090025,Charfashion,en,alternative,geonames-postal
+up-10090029,Doulatkhan,en,alternative,geonames-postal
+up-10420043,Kathalia,en,alternative,geonames-postal
+up-10420073,Nalchhiti,en,alternative,geonames-postal
+up-10790047,kaukhali,en,alternative,geonames-postal
+up-20030089,Roanchhari,en,alternative,geonames-postal
+up-20120013,Brahamanbaria Sadar,en,alternative,geonames-postal
+up-20130047,Hayemchar,en,alternative,geonames-postal
+up-20150004,Anawara,en,alternative,geonames-postal
+up-20150053,Mirsharai,en,alternative,geonames-postal
+up-20150074,Rouzan,en,alternative,geonames-postal
+up-20190031,Chouddagram,en,alternative,geonames-postal
+up-20190040,Davidhar,en,alternative,geonames-postal
+up-20190087,Langalkot,en,alternative,geonames-postal
+up-20300014,Chhagalnaia,en,alternative,geonames-postal
+up-20300025,Dagonbhuia,en,alternative,geonames-postal
+up-20460043,Diginala,en,alternative,geonames-postal
+up-20460049,Khagrachari Sadar,en,alternative,geonames-postal
+up-20510043,Lakshimpur Sadar,en,alternative,geonames-postal
+up-20510058,Raypur,en,alternative,geonames-postal
+up-20840021,Barakal,en,alternative,geonames-postal
+up-20840029,Bilaichhari,en,alternative,geonames-postal
+up-20840047,Jarachhari,en,alternative,geonames-postal
+up-20840075,Naniachhar,en,alternative,geonames-postal
+up-20840078,Rajsthali,en,alternative,geonames-postal
+up-30290056,Madukhali,en,alternative,geonames-postal
+up-30330032,Kaliakaar,en,alternative,geonames-postal
+up-30330036,Kapashia,en,alternative,geonames-postal
+up-30330086,Sripur,en,alternative,geonames-postal
+up-30350058,Maksudpur,en,alternative,geonames-postal
+up-30480002,Ostagram,en,alternative,geonames-postal
+up-30480011,Bhairob,en,alternative,geonames-postal
+up-30480027,Hossenpur,en,alternative,geonames-postal
+up-30480059,Mithamoin,en,alternative,geonames-postal
+up-30560010,Doulatpur,en,alternative,geonames-postal
+up-30560022,Gheor,en,alternative,geonames-postal
+up-30560078,Shibloya,en,alternative,geonames-postal
+up-30560082,Singari,en,alternative,geonames-postal
+up-30590024,Gajaria,en,alternative,geonames-postal
+up-30590044,Lohajong,en,alternative,geonames-postal
+up-30590084,Srinagar,en,alternative,geonames-postal
+up-30590094,Tangibari,en,alternative,geonames-postal
+up-30680052,Monohordi,en,alternative,geonames-postal
+up-30680060,Narshingdi Sadar,en,alternative,geonames-postal
+up-30680064,Raypura,en,alternative,geonames-postal
+up-30860014,Bhedorganj,en,alternative,geonames-postal
+up-30860025,Damudhya,en,alternative,geonames-postal
+up-30860094,Jajira,en,alternative,geonames-postal
+up-30930019,Bhuapur,en,alternative,geonames-postal
+up-40410061,Monirampur,en,alternative,geonames-postal
+up-40410090,Sarsa,en,alternative,geonames-postal
+up-40440019,Jinaidaha Sadar,en,alternative,geonames-postal
+up-40440080,Shailakupa,en,alternative,geonames-postal
+up-40470012,Batiaghat,en,alternative,geonames-postal
+up-40470040,Digalia,en,alternative,geonames-postal
+up-40470094,Terakhada,en,alternative,geonames-postal
+up-40500079,Kustia Sadar,en,alternative,geonames-postal
+up-40550095,Shripur,en,alternative,geonames-postal
+up-40870025,Debbhata,en,alternative,geonames-postal
+up-40870090,Taala,en,alternative,geonames-postal
+up-45390015,Dewangonj,en,alternative,geonames-postal
+up-45390036,Jamalpur,en,alternative,geonames-postal
+up-45390058,Mathargonj,en,alternative,geonames-postal
+up-45390061,Malandah,en,alternative,geonames-postal
+up-45390085,Shorishabari,en,alternative,geonames-postal
+up-45610022,Gaforgaon,en,alternative,geonames-postal
+up-45610031,Isshwargonj,en,alternative,geonames-postal
+up-45610081,Phulpur,en,alternative,geonames-postal
+up-45720083,Purbadhola,en,alternative,geonames-postal
+up-45890037,Jhinaigati,en,alternative,geonames-postal
+up-45890090,Shribardi,en,alternative,geonames-postal
+up-50100006,Alamdighi,en,alternative,geonames-postal
+up-50100020,Bogra Sadar,en,alternative,geonames-postal
+up-50100040,Gabtoli,en,alternative,geonames-postal
+up-50100054,Kahalu,en,alternative,geonames-postal
+up-50100095,Sonatola,en,alternative,geonames-postal
+up-50640028,Dhamuirhat,en,alternative,geonames-postal
+up-50690041,Hatgurudaspur,en,alternative,geonames-postal
+up-50700056,Nachol,en,alternative,geonames-postal
+up-50700066,Chapinawabganj Sadar,en,alternative,geonames-postal
+up-50760072,Sathia,en,alternative,geonames-postal
+up-50810082,Putia,en,alternative,geonames-postal
+up-50810094,Tanor,en,alternative,geonames-postal
+up-55270017,Biral,en,alternative,geonames-postal
+up-55270030,Chrirbandar,en,alternative,geonames-postal
+up-55270038,Phulbari,en,alternative,geonames-postal
+up-55320021,Phulchhari,en,alternative,geonames-postal
+up-55320082,Saadullapur,en,alternative,geonames-postal
+up-55490061,Nageshwar,en,alternative,geonames-postal
+up-55730045,Kishoriganj,en,alternative,geonames-postal
+up-55730085,Syedpur,en,alternative,geonames-postal
+up-55770034,Dabiganj,en,alternative,geonames-postal
+up-55770073,Panchagra Sadar,en,alternative,geonames-postal
+up-55770090,Tetulia,en,alternative,geonames-postal
+up-55940086,Rani Sankail,en,alternative,geonames-postal
+up-60360002,Azmireeganj,en,alternative,geonames-postal
+up-60360011,Baniachang,en,alternative,geonames-postal
+up-60360044,Hobiganj Sadar,en,alternative,geonames-postal
+up-60580083,Srimangal,en,alternative,geonames-postal
+up-60900018,Bishamsarpur,en,alternative,geonames-postal
+up-60900033,Duara bazar,en,alternative,geonames-postal
+up-60900047,Jagnnathpur,en,alternative,geonames-postal
+up-60910017,Bianibazar,en,alternative,geonames-postal
+up-60910027,Kompanyganj,en,alternative,geonames-postal
+up-60910041,Goainhat,en,alternative,geonames-postal
+up-60910094,Jakiganj,en,alternative,geonames-postal

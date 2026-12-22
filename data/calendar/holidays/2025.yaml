@@ -1,0 +1,96 @@
+# Holidays of 2025. Every date was read from the documents named here; see data/calendar/documents.yaml.
+year: 2025
+gazette: gazette-2025
+bank_circular: bank-2025
+moon_dates_final: true  # false: lunar dates are provisional until the moon is sighted
+# Totals as printed, to check the lists against.
+totals: {general: 12, executive_order: 14, muslim: 5, hindu: 9, christian: 8, buddhist: 7, ethnic_minorities: 2, bank: 27}
+
+general:
+- {date: 2025-02-21, key: language_martyrs_day}
+- {date: 2025-03-26, key: independence_day}
+- {date: 2025-03-28, key: jumatul_bida}
+- {date: 2025-03-31, key: eid_ul_fitr}
+- {date: 2025-05-01, key: may_day}
+- {date: 2025-05-11, key: buddha_purnima}
+- {date: 2025-06-07, key: eid_ul_azha}
+- {date: 2025-08-16, key: janmashtami}
+- {date: 2025-09-06, key: eid_e_miladunnabi, status: changed, scheduled_date: 2025-09-05, documents: [bank-2025-09-01]}
+- {date: 2025-10-02, key: durga_puja_dashami}
+- {date: 2025-12-16, key: victory_day}
+- {date: 2025-12-25, key: christmas_day}
+
+executive_order:
+- {date: 2025-02-15, key: shab_e_barat}
+- {date: 2025-03-28, key: shab_e_qadr}
+- {date: 2025-03-29, key: eid_ul_fitr_holiday}
+- {date: 2025-03-30, key: eid_ul_fitr_holiday}
+- {date: 2025-04-01, key: eid_ul_fitr_holiday}
+- {date: 2025-04-02, key: eid_ul_fitr_holiday}
+- {date: 2025-04-14, key: bangla_new_year}
+- {date: 2025-06-05, key: eid_ul_azha_holiday}
+- {date: 2025-06-06, key: eid_ul_azha_holiday}
+- {date: 2025-06-08, key: eid_ul_azha_holiday}
+- {date: 2025-06-09, key: eid_ul_azha_holiday}
+- {date: 2025-06-10, key: eid_ul_azha_holiday}
+- {date: 2025-07-06, key: ashura}
+- {date: 2025-10-01, key: durga_puja_nabami}
+
+muslim:
+- {date: 2025-01-28, key: shab_e_miraj}
+- {date: 2025-04-03, key: eid_ul_fitr_holiday}
+- {date: 2025-06-11, key: eid_ul_azha_holiday}
+- {date: 2025-08-20, key: akheri_chahar_somba}
+- {date: 2025-10-04, key: fateha_e_yazdaham}
+
+hindu:
+- {date: 2025-02-03, key: saraswati_puja}
+- {date: 2025-02-26, key: shivaratri}
+- {date: 2025-03-14, key: dol_jatra}
+- {date: 2025-03-27, key: harichand_thakur_day}
+- {date: 2025-09-21, key: mahalaya}
+- {date: 2025-09-29, key: durga_puja_saptami}
+- {date: 2025-09-30, key: durga_puja_ashtami}
+- {date: 2025-10-06, key: lakshmi_puja}
+- {date: 2025-10-20, key: shyama_puja}
+
+christian:
+- {date: 2025-01-01, key: new_year}
+- {date: 2025-03-05, key: ash_wednesday}
+- {date: 2025-04-17, key: maundy_thursday}
+- {date: 2025-04-18, key: good_friday}
+- {date: 2025-04-19, key: holy_saturday}
+- {date: 2025-04-20, key: easter_sunday}
+- {date: 2025-12-24, key: christmas_holiday}
+- {date: 2025-12-26, key: christmas_holiday}
+
+buddhist:
+- {date: 2025-02-11, key: maghi_purnima}
+- {date: 2025-04-13, key: chaitra_sankranti}
+- {date: 2025-05-10, key: buddha_purnima_holiday}
+- {date: 2025-05-12, key: buddha_purnima_holiday}
+- {date: 2025-07-09, key: ashari_purnima}
+- {date: 2025-09-06, key: modhu_purnima}
+- {date: 2025-10-05, key: probarona_purnima}
+
+ethnic_minorities:
+- {date: 2025-04-12, key: boisabi}
+- {date: 2025-04-15, key: boisabi}
+
+bank:
+- {date: 2025-07-01, key: bank_holiday}
+- {date: 2025-12-31, key: bank_holiday}
+
+# Declared after the yearly list was published.
+special:
+- {date: 2025-04-03, key: eid_ul_fitr_holiday, closes: [government, bank], documents: [bank-2025-03-24]}
+- {date: 2025-04-13, key: chaitra_sankranti, closes: [government, bank], regions: [ds-2003, ds-2046, ds-2084], documents: [bank-2025-04-07]}
+- {date: 2025-06-11, key: eid_ul_azha_holiday, closes: [government, bank], documents: [bank-2025-05-08]}
+- {date: 2025-06-12, key: eid_ul_azha_holiday, closes: [government, bank], documents: [bank-2025-05-08]}
+- {date: 2025-08-05, key: july_uprising_day, closes: [government, bank], documents: [gazette-2025-07-02]}
+- {date: 2025-12-31, key: khaleda_zia_mourning, closes: [government, bank], documents: [gazette-2025-12-30]}
+
+# Weekly holidays on which offices and banks were told to work.
+working_days:
+- {date: 2025-05-17, opens: [government, bank], documents: [bank-2025-05-08]}
+- {date: 2025-05-24, opens: [government, bank], documents: [bank-2025-05-08]}

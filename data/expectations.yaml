@@ -1,0 +1,18 @@
+# Counts and totals the data must match. Change a number only with a reason in the commit and a maintainer's yes.
+counts:
+  geo/divisions: 8
+  geo/districts: 64
+  geo/upazilas: 497          # 495 on the COD-AB map, plus Ruhia and Bhulli, approved on 7 May 2026
+  geo/city_corporations: 12  # Bogura is the 13th, but no source has its code, area or map yet
+  geo/unions: 4524           # 4,541 from nuhil less 17 second copies
+  geo/metro_thanas: 22
+  postal/post_offices: 1349
+  telecom/mobile_prefixes: 10
+  telecom/area_codes: 112
+  finance/banks: 63
+# Bangladesh Bank's own count of each type.
+bank_types: {state: 7, specialised: 3, private: 33, islamic: 10, digital: 1, foreign: 9}
+# Unions whose centre point is off the coast of their upazila on the COD-AB map: river and sea islands.
+far_from_upazila:
+  - un-10092551  # Dalchar, Charfasson
+  - un-20157813  # Azimpur, Sandwip

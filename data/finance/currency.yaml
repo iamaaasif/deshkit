@@ -1,0 +1,13 @@
+code: BDT
+numeric_code: "050"
+symbol: ৳
+short_en: Tk
+name_en: Bangladeshi taka
+name_bn: বাংলাদেশী টাকা
+unit_en: taka
+unit_bn: টাকা
+minor_unit_en: poisha
+minor_unit_bn: পয়সা
+minor_units: 100
+decimals: 2
+sources: [cldr, wikipedia-currency]
