@@ -1,0 +1,12 @@
+{
+  "name": "deshkit",
+  "version": "0.1.0",
+  "description": "Bangladesh reference data and helpers: places, postcodes, holidays, Bangla calendar, taka, phone and ID formats",
+  "license": "(MIT AND CC-BY-4.0)",
+  "author": "Abdullah Al Asif",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  }
+}

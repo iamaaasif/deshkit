@@ -1,0 +1,12 @@
+{
+  "name": "deshkit/deshkit",
+  "description": "Bangladesh reference data and helpers: places, postcodes, holidays, Bangla calendar, taka, phone and ID formats",
+  "type": "library",
+  "license": ["MIT", "CC-BY-4.0"],
+  "authors": [{ "name": "Abdullah Al Asif" }],
+  "require": { "php": ">=8.2" },
+  "require-dev": { "phpunit/phpunit": "^11.5", "phpstan/phpstan": "^2.1", "friendsofphp/php-cs-fixer": "^3.90" },
+  "autoload": { "psr-4": { "Deshkit\\": "src/" } },
+  "autoload-dev": { "psr-4": { "Deshkit\\Tests\\": "tests/" } },
+  "config": { "sort-packages": true }
+}

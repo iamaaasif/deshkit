@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Run every check at the same time and print only what failed. Exit 1 if anything did.
+set -uo pipefail
+cd "$(dirname "$0")/.."
+logs=$(mktemp -d)
+trap 'rm -rf "$logs"' EXIT
+declare -A pids
+run() {
+  local name=$1
+  shift
+  "$@" >"$logs/$name" 2>&1 &
+  pids[$name]=$!
+}
+run js-lint pnpm -s lint
+run js-types pnpm -s typecheck
+run js-test pnpm -s test
+run py-lint sh -c 'cd packages/python && uv run -q ruff check . && uv run -q ruff format --check .'
+run py-types sh -c 'cd packages/python && uv run -q mypy'
+run py-test sh -c 'cd packages/python && uv run -q pytest'
+run php-test tools/php.sh packages/php vendor/bin/phpunit
+run php-types tools/php.sh packages/php vendor/bin/phpstan analyse --no-progress --memory-limit=1G
+status=0
+for name in "${!pids[@]}"; do
+  if wait "${pids[$name]}"; then
+    echo "ok    $name  $(grep -E 'Tests +[0-9]|passed|^OK|No errors|Success' "$logs/$name" | tail -1)"
+  else
+    status=1
+    echo "FAIL  $name"
+    tail -40 "$logs/$name"
+  fi
+done
+exit $status

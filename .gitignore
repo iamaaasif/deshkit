@@ -1,0 +1,22 @@
+node_modules/
+dist/
+build/
+coverage/
+.coverage*
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+vendor/
+.phpunit.cache/
+.php-cs-fixer.cache
+.superpowers/
+.tmp/
+# large raw downloads; their checksums are committed in the manifests
+/sources/**/raw/
+# owner-only planning notes; kept locally
+/docs/internal/
