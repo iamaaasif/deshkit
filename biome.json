@@ -9,6 +9,7 @@
     "includes": [
       "packages/js/**",
       "packages/boundaries/**",
+      "packages/shared/**",
       "packages/mcp/**",
       "api/**",
       "tools/**",

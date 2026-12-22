@@ -1,0 +1,22 @@
+# The API behind Caddy, which gets a certificate by itself. Set DOMAIN to a name that points to this machine:
+#   DOMAIN=api.example.com docker compose up -d --build
+services:
+  api:
+    build: { context: ../.., dockerfile: api/server/Dockerfile }
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    environment:
+      # Caddy is the one proxy in front, so the address it adds to X-Forwarded-For is the visitor's.
+      TRUSTED_PROXIES: 1
+      RATE_LIMIT: 300
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    command: caddy reverse-proxy --from ${DOMAIN:?set DOMAIN} --to api:8080
+    volumes: ["caddy:/data"]
+volumes:
+  caddy:

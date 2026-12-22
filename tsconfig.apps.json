@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "isolatedDeclarations": false,
+    "declaration": false
+  },
+  "include": [
+    "packages/js/src/data.d.ts",
+    "packages/shared/src",
+    "packages/mcp/src",
+    "packages/mcp/test",
+    "packages/mcp/*.config.ts",
+    "api"
+  ],
+  "exclude": ["**/dist", "**/node_modules"]
+}

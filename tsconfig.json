@@ -19,15 +19,16 @@
     "allowImportingTsExtensions": true,
     "paths": {
       "deshkit": ["./packages/js/src/index.ts"],
-      "@deshkit/boundaries": ["./packages/boundaries/src/index.ts"]
+      "@deshkit/boundaries": ["./packages/boundaries/src/index.ts"],
+      "@deshkit/shared": ["./packages/shared/src/index.ts"]
     }
   },
   "include": [
-    "packages/*/src",
-    "packages/*/test",
+    "packages/js/src",
+    "packages/js/test",
+    "packages/boundaries/src",
+    "packages/boundaries/test",
     "packages/*/*.config.ts",
-    "api/*/src",
-    "api/*/test",
     "tools/*.ts",
     "*.config.ts"
   ]

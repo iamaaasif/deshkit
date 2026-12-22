@@ -18,7 +18,8 @@ interface Name extends Keys {
   official: boolean;
   /** Keys that start at the second word, the third, and so on. */
   tails: string[];
-  /** Which letters `loose` has. */
+  /** Which letters `exact` and `loose` have. */
+  exactLetters: number;
   letters: number;
 }
 export interface NameKeys<T> {
@@ -45,8 +46,9 @@ export function nameKeys<T>(item: T, official: string[], others: string[] = []):
   const make = (isOfficial: boolean) => (name: string) => {
     const words = name.split(/[ (-]+/);
     const tails = words.slice(1).map((_, i) => nameKey(words.slice(i + 1).join('')));
-    const loose = searchKey(name);
-    return { text: name, official: isOfficial, exact: nameKey(name), loose, tails, letters: letters(loose) };
+    const [exact, loose] = [nameKey(name), searchKey(name)];
+    const own = { exactLetters: letters(exact), letters: letters(loose) };
+    return { text: name, official: isOfficial, exact, loose, tails, ...own };
   };
   return { item, names: [...official.map(make(true)), ...others.map(make(false))] };
 }
@@ -83,9 +85,11 @@ function editDistance(a: string, b: string, max: number): number {
 }
 
 /** The best kind of match among the names: 0 official, 1 another name, 2 start of a name, 3 start of a word. */
-function closestStart(names: Name[], query: string): { tier: number; name: string } | undefined {
+function closestStart(names: Name[], query: string, has: number): { tier: number; name: string } | undefined {
   let best: { tier: number; name: string } | undefined;
   for (const n of names) {
+    // A name without one of the query's letters cannot start with it. Most names stop here.
+    if (has & ~n.exactLetters) continue;
     let tier: number;
     if (n.exact.startsWith(query)) tier = n.exact.length !== query.length ? 2 : n.official ? 0 : 1;
     else if (n.tails.some((t) => t.startsWith(query))) tier = 3;
@@ -124,17 +128,18 @@ export function matchNames<T extends { id: string }>(
   if (!query.exact) return [];
   const found: (Match<T> & { tier: number; edits: number })[] = [];
   const rest: NameKeys<T>[] = [];
+  const has = letters(query.exact);
   for (const entry of entries) {
-    const hit = closestStart(entry.names, query.exact);
+    const hit = closestStart(entry.names, query.exact, has);
     if (hit)
       found.push({ item: entry.item, match: KINDS[hit.tier] as MatchKind, name: hit.name, tier: hit.tier, edits: 0 });
     else rest.push(entry);
   }
   if (query.loose && found.length < limit && found.every((f) => f.tier > 1)) {
     const max = allowedEdits(query.loose.length);
-    const has = letters(query.loose);
+    const loose = letters(query.loose);
     for (const { item, names } of rest) {
-      const best = closestSpelling(names, query.loose, has, max);
+      const best = closestSpelling(names, query.loose, loose, max);
       if (best) found.push({ item, match: 'fuzzy', name: best.name, tier: 4, edits: best.edits });
     }
   }

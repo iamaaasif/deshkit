@@ -1,0 +1,14 @@
+.git
+**/node_modules
+**/dist
+**/vendor
+**/.venv
+**/.*_cache
+.tmp
+sources
+data
+pipeline
+docs
+conformance
+packages/php
+packages/python

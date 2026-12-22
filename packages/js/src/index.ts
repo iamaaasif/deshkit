@@ -6,6 +6,7 @@ export * from './holidays/index.ts';
 export * from './meta.ts';
 export * from './numbers/index.ts';
 export * from './phone/index.ts';
+export { toPlain } from './plain.ts';
 export {
   lookupPostcode,
   type PostcodeResult,

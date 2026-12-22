@@ -183,11 +183,11 @@ final class Deshkit
     /**
      * @param 'division'|'district'|'city_corporation'|'upazila'|'union' $level
      *
-     * @return list<Place> every current place of one level
+     * @return list<Place> every current place of one level; with `$includeFormer` also those that no longer exist
      */
-    public static function listPlaces(string $level): array
+    public static function listPlaces(string $level, bool $includeFormer = false): array
     {
-        return Geo::listPlaces($level);
+        return Geo::listPlaces($level, $includeFormer);
     }
 
     /**

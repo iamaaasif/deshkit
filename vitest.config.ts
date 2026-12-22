@@ -8,6 +8,7 @@ const config: ViteUserConfig = {
   resolve: {
     alias: [
       { find: /^deshkit$/, replacement: source('packages/js/src/index.ts') },
+      { find: /^@deshkit\/shared$/, replacement: source('packages/shared/src/index.ts') },
       { find: /^@deshkit\/boundaries$/, replacement: source('packages/boundaries/src/index.ts') },
     ],
   },

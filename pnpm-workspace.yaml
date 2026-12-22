@@ -1,5 +1,8 @@
 packages:
   - packages/js
   - packages/boundaries
+  - packages/shared
   - packages/mcp
   - api/server
+minimumReleaseAgeExclude:
+  - hono@5.0.5

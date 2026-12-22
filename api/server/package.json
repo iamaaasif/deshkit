@@ -1,0 +1,24 @@
+{
+  "name": "@deshkit/api-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only HTTP API for Bangladesh reference data",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsdown",
+    "static": "node src/static.ts"
+  },
+  "dependencies": {
+    "@deshkit/shared": "workspace:*",
+    "@hono/node-server": "^2.1.13",
+    "deshkit": "workspace:*",
+    "hono": "^5.0.5",
+    "zod": "^4.6.7",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

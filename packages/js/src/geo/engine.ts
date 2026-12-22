@@ -110,9 +110,9 @@ export function getPlace(index: Index, code: string): Place {
   return found;
 }
 
-export function listPlaces(index: Index, level: Level): Place[] {
+export function listPlaces(index: Index, level: Level, includeFormer = false): Place[] {
   oneOf('level', level, LEVELS);
-  return index.places.filter((p) => p.level === level && isCurrent(p));
+  return index.places.filter((p) => p.level === level && (includeFormer || isCurrent(p)));
 }
 
 export function children(index: Index, id: string, level: Level | null = null): Place[] {
@@ -150,11 +150,9 @@ export function searchPlaces(index: Index, query: string, options: SearchPlacesO
   index.names ??= index.places
     .filter(isCurrent)
     .map((p) => nameKeys(p, [p.nameEn, p.nameBn], [...p.aliases.map((a) => a.name)]));
-  const wanted = index.names.filter(
-    ({ item }) =>
-      (level === null || item.level === level) &&
-      (inside === null || parents(index, item.id).some((p) => p.id === inside)),
-  );
+  let wanted = index.names;
+  if (level !== null) wanted = wanted.filter(({ item }) => item.level === level);
+  if (inside !== null) wanted = wanted.filter(({ item }) => parents(index, item.id).some((p) => p.id === inside));
   return matchNames(wanted, keys, limit, (p) => LEVELS.indexOf(p.level)).map(({ item, match, name }) => ({
     place: item,
     parents: parents(index, item.id),

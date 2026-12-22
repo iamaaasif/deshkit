@@ -108,10 +108,10 @@ def get_place(code: str) -> Place:
     raise DeshkitError("not_found", "no place has the id or code given")
 
 
-def list_places(level: Level) -> list[Place]:
-    """Every current place of one level."""
+def list_places(level: Level, *, include_former: bool = False) -> list[Place]:
+    """Every current place of one level. With ``include_former`` also those that no longer exist."""
     one_of("level", level, LEVELS)
-    return [p for p in _places(level == "union").values() if p.level == level and _current(p)]
+    return [p for p in _places(level == "union").values() if p.level == level and (include_former or _current(p))]
 
 
 def children(id: str, *, level: Level | None = None) -> list[Place]:

@@ -1,7 +1,7 @@
 // The Python package has the same commands and prints the same text. conformance/cli.json checks both.
 import { writeFileSync } from 'node:fs';
 import manifest from '../package.json' with { type: 'json' };
-import { exportTables, exportText, isTable, toSnake, writeSqlite } from './export.ts';
+import { exportTables, exportText, isTable, writeSqlite } from './export.ts';
 import * as d from './index.ts';
 
 export const HELP = `Bangladesh reference data and helpers.
@@ -292,7 +292,7 @@ export function main(argv: string[], print: (s: string) => void, warn: (s: strin
       return 0;
     }
     const { lines, value, ok = true } = answer(command, rest, options);
-    print('json' in options ? `${JSON.stringify(toSnake(value), null, 2)}\n` : lines.map((l) => `${l}\n`).join(''));
+    print('json' in options ? `${JSON.stringify(d.toPlain(value), null, 2)}\n` : lines.map((l) => `${l}\n`).join(''));
     if (!ok && !lines.length && !('json' in options)) warn('nothing found\n');
     return ok ? 0 : 1;
   } catch (error) {

@@ -37,13 +37,16 @@ final class Geo
         throw new DeshkitException('not_found', 'no place has the id or code given');
     }
 
-    /** @return list<Place> every current place of one level */
-    public static function listPlaces(string $level): array
+    /** @return list<Place> every current place of one level; with `$includeFormer` also those that no longer exist */
+    public static function listPlaces(string $level, bool $includeFormer = false): array
     {
         Check::oneOf('level', $level, self::LEVELS);
         $places = self::places($level === 'union' ? 'unions' : 'places');
 
-        return array_values(array_filter($places, static fn(Place $p): bool => $p->level === $level && $p->isCurrent()));
+        return array_values(array_filter(
+            $places,
+            static fn(Place $p): bool => $p->level === $level && ($includeFormer || $p->isCurrent()),
+        ));
     }
 
     /** @return list<Place> the places directly below, or all of one level below when `$level` is given */

@@ -15,9 +15,9 @@ export function getPlace(code: string): Place {
   return engine.getPlace(index(), code);
 }
 
-/** Every current place of one level. */
-export function listPlaces(level: Level): Place[] {
-  return engine.listPlaces(index(), level);
+/** Every current place of one level. With `includeFormer` also those that no longer exist. */
+export function listPlaces(level: Level, options: { includeFormer?: boolean } = {}): Place[] {
+  return engine.listPlaces(index(), level, options.includeFormer);
 }
 
 /** The places directly below, or all of one level below when `level` is given. */

@@ -21,16 +21,7 @@ const TABLES: Record<string, () => object[]> = {
 export const exportTables = (): string[] => Object.keys(TABLES);
 export const isTable = (name: string): boolean => Object.hasOwn(TABLES, name);
 
-const snake = (s: string): string => s.replace(/[A-Z]/g, (c) => `_${c.toLowerCase()}`);
-
-/** The same value with snake_case keys, as in the release files. */
-export function toSnake(value: unknown): unknown {
-  if (Array.isArray(value)) return value.map(toSnake);
-  if (value === null || typeof value !== 'object') return value;
-  return Object.fromEntries(Object.entries(value).map(([k, v]) => [snake(k), toSnake(v)]));
-}
-
-const rowsOf = (table: string): Row[] => (TABLES[table] as () => object[])().map((r) => toSnake(r) as Row);
+const rowsOf = (table: string): Row[] => (TABLES[table] as () => object[])().map((r) => d.toPlain(r) as Row);
 
 /** One cell of a table. Lists are joined with `;`, and of an alias only the name is kept. */
 function cell(value: unknown): unknown {

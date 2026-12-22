@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run every check at the same time and print only what failed. Exit 1 if anything did.
+# Run every check, 4 at a time (JOBS=8 for more), and print only what failed. Exit 1 if anything did.
 # With --full also build the packages, install them in empty folders, and check the size and speed limits.
 set -uo pipefail
 cd "$(dirname "$0")/.."
@@ -9,6 +9,7 @@ declare -A pids
 run() {
   local name=$1
   shift
+  while [ "$(jobs -rp | wc -l)" -ge "${JOBS:-4}" ]; do wait -n; done
   "$@" >"$logs/$name" 2>&1 &
   pids[$name]=$!
 }
@@ -24,6 +25,7 @@ run data-check sh -c 'cd pipeline && uv run -q deshkit-pipeline check'
 run php-test tools/php.sh packages/php vendor/bin/phpunit
 run php-types tools/php.sh packages/php vendor/bin/phpstan analyse --no-progress --memory-limit=1G
 run php-lint tools/php.sh packages/php vendor/bin/php-cs-fixer check
+run laravel tools/laravel-test.sh 8.2 12
 status=0
 for name in "${!pids[@]}"; do
   if wait "${pids[$name]}"; then

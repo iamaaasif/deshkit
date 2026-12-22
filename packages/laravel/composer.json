@@ -1,0 +1,27 @@
+{
+  "name": "deshkit/laravel",
+  "description": "Deshkit for Laravel: validation rules, Blade directives, tables and models for Bangladesh places, postcodes, taka and Bangla dates",
+  "type": "library",
+  "license": "MIT",
+  "authors": [{ "name": "Abdullah Al Asif" }],
+  "require": {
+    "php": ">=8.2",
+    "deshkit/deshkit": "^1.0",
+    "illuminate/database": "^12.0 || ^13.0",
+    "illuminate/support": "^12.0 || ^13.0",
+    "illuminate/validation": "^12.0 || ^13.0",
+    "illuminate/view": "^12.0 || ^13.0"
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.90",
+    "larastan/larastan": "^3.8",
+    "orchestra/testbench": "^10.0 || ^11.0"
+  },
+  "repositories": [
+    { "type": "path", "url": "../php", "options": { "versions": { "deshkit/deshkit": "1.0.0" } } }
+  ],
+  "autoload": { "psr-4": { "Deshkit\\Laravel\\": "src/" }, "files": ["src/helpers.php"] },
+  "autoload-dev": { "psr-4": { "Deshkit\\Laravel\\Tests\\": "tests/" } },
+  "extra": { "laravel": { "providers": ["Deshkit\\Laravel\\DeshkitServiceProvider"] } },
+  "config": { "sort-packages": true }
+}

@@ -20,3 +20,4 @@ vendor/
 /sources/**/raw/
 # owner-only planning notes; kept locally
 /docs/internal/
+/packages/laravel/composer.lock

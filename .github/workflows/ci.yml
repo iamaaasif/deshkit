@@ -45,6 +45,47 @@ jobs:
       - run: uv run --no-sync mypy
         if: matrix.python != '3.15'
       - run: uv run --no-sync pytest
+  laravel:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { php: '8.2', laravel: 12 }
+          - { php: '8.4', laravel: 12 }
+          - { php: '8.3', laravel: 13 }
+          - { php: '8.6', laravel: 13 }
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: packages/laravel } }
+    services:
+      mysql:
+        image: mariadb:11.4
+        env: { MARIADB_ROOT_PASSWORD: test, MARIADB_DATABASE: test }
+        ports: ['3306:3306']
+        options: --health-cmd "healthcheck.sh --connect --innodb_initialized" --health-interval 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with: { php-version: '${{ matrix.php }}', coverage: none, extensions: 'pdo_mysql, pdo_sqlite' }
+      - run: composer update --no-interaction --no-progress --with 'laravel/framework:^${{ matrix.laravel }}'
+      - run: vendor/bin/phpunit
+      - run: vendor/bin/phpunit --filter DatabaseTest
+        env: { TEST_MYSQL_HOST: 127.0.0.1 }
+      - run: vendor/bin/phpstan analyse --no-progress
+      - run: vendor/bin/php-cs-fixer check
+  docker:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 24 }
+      - run: tools/docker-test.sh
+        env: { DOCKER_BUILDKIT: 1 }
   packages:
     strategy:
       fail-fast: false
