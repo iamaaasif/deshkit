@@ -57,7 +57,7 @@ final class ConformanceTest extends TestCase
     private static function agrees(mixed $expected, mixed $actual, callable $camel): bool
     {
         if (!is_array($expected)) {
-            return $expected === $actual;
+            return $expected === $actual || (is_int($expected) && is_float($actual) && (float) $expected === $actual);
         }
         if (!is_array($actual) || (array_is_list($expected) && count($expected) !== count($actual))) {
             return false;

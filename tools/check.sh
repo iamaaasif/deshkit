@@ -22,6 +22,7 @@ run data-test sh -c 'cd pipeline && uv run -q pytest'
 run data-check sh -c 'cd pipeline && uv run -q deshkit-pipeline check'
 run php-test tools/php.sh packages/php vendor/bin/phpunit
 run php-types tools/php.sh packages/php vendor/bin/phpstan analyse --no-progress --memory-limit=1G
+run php-lint tools/php.sh packages/php vendor/bin/php-cs-fixer check
 status=0
 for name in "${!pids[@]}"; do
   if wait "${pids[$name]}"; then

@@ -62,6 +62,45 @@ final class Calendar
         return self::day($year + self::YEAR_OFFSET, 4, 14)->modify("+{$offset} days")->format('Y-m-d');
     }
 
+    /** `১ পৌষ ১৪৩৩`, or `1 Poush 1433` in English. `$weekday` puts the day of the week in front. */
+    public static function formatBanglaDate(
+        string|\DateTimeInterface $date,
+        string $lang = 'bn',
+        bool $weekday = false,
+    ): string {
+        Check::oneOf('lang', $lang, ['bn', 'en']);
+        $bangla = self::toBanglaDate($date);
+        $names = self::names();
+        $out = "{$bangla->day} {$names['months'][$bangla->month - 1][$lang]} {$bangla->year}";
+        if ($weekday) {
+            $out = $names['weekdays'][(int) self::parseDate($date)->format('N') - 1][$lang] . ", {$out}";
+        }
+
+        return $lang === 'bn' ? Text::toBanglaDigits($out) : $out;
+    }
+
+    /** The season of a Bangla month, 1 (Boishakh) to 12 (Chaitra). */
+    public static function season(int $month): Season
+    {
+        Check::whole('month', $month, 1, 12);
+        $names = self::names();
+
+        return new Season(...$names['seasons'][$names['months'][$month - 1]['season'] - 1]);
+    }
+
+    /**
+     * @return array{
+     *     months: list<array{number: int, bn: string, en: string, season: int}>,
+     *     seasons: list<array{number: int, bn: string, en: string, meaning: string}>,
+     *     weekdays: list<array{number: int, bn: string, en: string}>,
+     * }
+     */
+    private static function names(): array
+    {
+        // @phpstan-ignore return.type (the pipeline checks this file against its schema)
+        return Data::load('bangla_calendar');
+    }
+
     private static function day(int $year, int $month, int $day): \DateTimeImmutable
     {
         return new \DateTimeImmutable(sprintf('%04d-%02d-%02d', $year, $month, $day), new \DateTimeZone('UTC'));

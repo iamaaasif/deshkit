@@ -21,6 +21,8 @@ class Dataset:
     country: dict[str, Any]
     currency: dict[str, Any]
     bangla_calendar: dict[str, Any]
+    number_words: dict[str, Any]
+    search_folds: dict[str, Any]
     expectations: dict[str, Any]
     sources: dict[str, Source]
 
@@ -39,6 +41,8 @@ def load(data: Path = DATA) -> Dataset:
         _yaml(data / "meta/country.yaml"),
         _yaml(data / "finance/currency.yaml"),
         _yaml(data / "calendar/bangla.yaml"),
+        _yaml(data / "language/number-words.yaml"),
+        _yaml(data / "language/search-folds.yaml"),
         _yaml(data / "expectations.yaml"),
         load_sources(data / "sources.yaml"),
     )

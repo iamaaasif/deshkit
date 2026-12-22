@@ -127,7 +127,7 @@ def sources(ds: Dataset) -> list[str]:
                     out.append(f"{table} {name}: source {source or '(empty)'} is not in sources.yaml")
                 elif source in blocked:
                     out.append(f"{table} {name}: source {source} may not be redistributed")
-    for what in (ds.country, ds.currency, ds.bangla_calendar):
+    for what in (ds.country, ds.currency, ds.bangla_calendar, ds.number_words, ds.search_folds):
         out += [f"source {s} is not in sources.yaml" for s in what["sources"] if s not in ds.sources]
     for row in ds.tables["overrides"]:
         if not row["reason"] or not row["evidence"]:
@@ -195,6 +195,11 @@ def text(ds: Dataset) -> list[str]:
     for key, name in ds.holiday_names.items():
         look(key, name["name_en"], ENGLISH)
         look(key, name["name_bn"], BANGLA)
+    words = [word for row in ds.number_words["bangla_number_words"] for word in row]
+    if len(words) != 100 or len(set(words)) != 100:
+        out.append("number-words.yaml must have 100 different words")
+    for word in words:
+        look("number-words.yaml", word, BANGLA)
     for part in ("months", "seasons", "weekdays"):
         for row in ds.bangla_calendar[part]:
             look(part, row["en"], ENGLISH)

@@ -189,6 +189,8 @@ def library_files(ds: Dataset, data: Datasets) -> dict[str, str]:
             "names": dict(sorted(names.items())),
             **_compact(data["holidays"], holiday),
             "working_days": [[d["date"], d["opens"], d["documents"]] for d in data["working_days"]],
+            "districts": [d["id"] for d in data["districts"]],
+            "uncoded": _districts_of_uncoded(data),
         },
         "telecom": {
             "mobile_prefixes": _compact(data["mobile_prefixes"], ["prefix", "operator", "brand", "status", "note"]),
@@ -204,9 +206,28 @@ def library_files(ds: Dataset, data: Datasets) -> dict[str, str]:
             "country": {k: v for k, v in ds.country.items() if k != "sources"},
             "currency": {k: v for k, v in ds.currency.items() if k != "sources"},
         },
+        "language": {
+            "number_words": [word for row in ds.number_words["bangla_number_words"] for word in row],
+            "accents": {letter: plain for plain, letters in ds.search_folds["accents"].items() for letter in letters},
+            "latin": ds.search_folds["latin"],
+            "bangla": ds.search_folds["bangla"],
+        },
         "bangla_calendar": {k: v for k, v in ds.bangla_calendar.items() if k != "sources"},
     }
     return {f"{name}.json": _json(value, compact=True) for name, value in files.items()}
+
+
+def _districts_of_uncoded(data: dict[str, Any]) -> dict[str, str]:
+    """The district of each place without a BBS code. The ids of all others start with their district's code."""
+    above = {p["id"]: p["parent_id"] for kind in ("upazilas", "city_corporations", "unions") for p in data[kind]}
+    out = {}
+    for place in above:
+        if "-x" in place:
+            district = above[place]
+            while not district.startswith("ds-"):
+                district = above[district]
+            out[place] = district
+    return out
 
 
 def write_libraries(ds: Dataset, data: Datasets) -> None:

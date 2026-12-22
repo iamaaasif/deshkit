@@ -2,6 +2,8 @@ id,name,lang,kind,source
 ds-1006,Barisal,en,former,cldr
 ds-1042,Jhalokathi,en,alternative,geonames-postal
 ds-2012,ব্রাহ্মণবাড়ীয়া,bn,alternative,cldr
+ds-2012,B. Baria,en,short,deshkit
+ds-2015,CTG,en,short,deshkit
 ds-2015,Chittagong,en,former,cldr
 ds-2019,Comilla,en,former,cldr
 ds-2046,Khagrachari,en,alternative,cldr
@@ -16,11 +18,13 @@ ds-4050,Kustia,en,alternative,geonames-postal
 ds-4572,নেত্রকোনা,bn,alternative,cldr
 ds-4572,Netrokona,en,alternative,cldr
 ds-5010,Bogra,en,former,cldr
+ds-5070,Chapai,en,short,deshkit
 ds-5070,Chapinawabganj,en,alternative,geonames-postal
 ds-5070,Nawabganj,en,alternative,cldr
 ds-6036,Hobiganj,en,alternative,geonames-postal
 ds-6058,Maulvi Bazar,en,alternative,cldr
 dv-10,Barisal,en,former,cldr
+dv-20,CTG,en,short,deshkit
 dv-20,Chittagong,en,former,cldr
 up-10060002,Agailzhara,en,alternative,geonames-postal
 up-10060032,Gouranadi,en,alternative,geonames-postal

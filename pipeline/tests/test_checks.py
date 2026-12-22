@@ -70,6 +70,10 @@ def strange_licence(ds: Dataset) -> None:
     ds.sources["cldr"] = copy.replace(ds.sources["cldr"], licence="ODbL-1.0")
 
 
+def repeat_word(ds: Dataset) -> None:
+    ds.number_words["bangla_number_words"][5][6] = ds.number_words["bangla_number_words"][5][7]
+
+
 SAVAR = "up-30260072"
 BROKEN = [
     ("ids", reuse_id, "used by two records"),
@@ -97,6 +101,7 @@ BROKEN = [
     ("text", change("geo/districts", "ds-2046", name_bn="খাগ\u09dcাছড়ি"), "not in Unicode NFC"),
     ("text", change("geo/districts", "ds-2019", name_en="Cumillā"), "U+0101"),
     ("text", change("geo/districts", "ds-2019", name_bn=""), "a name is missing"),
+    ("text", repeat_word, "100 different words"),
     ("places", change("geo/districts", "ds-2019", lat="51.5", lon="0.1"), "outside Bangladesh"),
     ("places", change("geo/districts", "ds-2019", lat="", lon=""), "has no centre point"),
     ("places", change("geo/unions", "un-20464915", upazila_id="up-20460065"), "not where up-20460065 is"),

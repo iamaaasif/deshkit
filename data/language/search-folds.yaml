@@ -1,0 +1,77 @@
+# How search compares names. All three languages read these lists, so they fold names the same way.
+
+# Accented Latin letters and the plain letters they become.
+accents:
+  a: ÀÁÂÃÄÅàáâãäåĀāĂăĄą
+  ae: Ææ
+  c: ÇçĆćĈĉĊċČč
+  d: ĎďĐđ
+  e: ÈÉÊËèéêëĒēĔĕĖėĘęĚě
+  g: ĜĝĞğĠġĢģ
+  h: Ĥĥ
+  i: ÌÍÎÏìíîïĨĩĪīĬĭĮįİ
+  ij: Ĳĳ
+  j: Ĵĵ
+  k: Ķķ
+  l: ĹĺĻļĽľĿŀŁł
+  "n": ÑñŃńŅņŇňŉ
+  o: ÒÓÔÕÖØòóôõöøŌōŎŏŐő
+  oe: Œœ
+  r: ŔŕŖŗŘř
+  s: ŚśŜŝŞşŠšſ
+  ss: ß
+  t: ŢţŤť
+  u: ÙÚÛÜùúûüŨũŪūŬŭŮůŰűŲų
+  w: Ŵŵ
+  "y": ÝýÿŶŷŸ
+  z: ŹźŻżŽž
+
+# Applied in order to a lower-case Latin name. They join spellings that people use for the same sound:
+# Cumilla and Kumilla, Kushtia and Kustia, Bhola and Vola, Moulvibazar and Maulvibazar, Nawabganj and Nababgonj.
+# After the last pair, repeated letters become one.
+latin:
+  - [chh, "@"]
+  - [ch, "@"]
+  - [c, k]
+  - ["@", c]
+  - [x, ks]
+  - [sh, s]
+  - [ph, f]
+  - [bh, b]
+  - [dh, d]
+  - [gh, g]
+  - [jh, j]
+  - [kh, k]
+  - [th, t]
+  - [zh, j]
+  - [z, j]
+  - [q, k]
+  - [v, b]
+  - [w, b]
+  - [oo, u]
+  - [ou, u]
+  - [au, u]
+  - [ee, i]
+  - ["y", i]
+  - [o, a]
+
+# Applied in order to a Bangla name: long and short vowels, and letters that sound the same.
+bangla:
+  - ["ত্স", "ৎস"]
+  - ["ঈ", "ই"]
+  - ["ঊ", "উ"]
+  - ["ী", "ি"]
+  - ["ূ", "ু"]
+  - ["ণ", "ন"]
+  - ["শ", "স"]
+  - ["ষ", "স"]
+  - ["য়", "@"]
+  - ["য", "জ"]
+  - ["@", "য়"]
+  - ["ড়", "র"]
+  - ["ঢ়", "র"]
+  - ["ৎ", "ত"]
+  - ["ঁ", ""]
+  - ["ঃ", ""]
+  - ["ং", "ঙ"]
+sources: [deshkit]

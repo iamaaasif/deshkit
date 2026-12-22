@@ -25,6 +25,8 @@ def matches(expected: Any, actual: Any) -> bool:
     if isinstance(expected, list):
         same = isinstance(actual, list | tuple) and len(actual) == len(expected)
         return same and all(matches(e, a) for e, a in zip(expected, actual, strict=True))
+    if type(actual) is float and type(expected) is int:  # JSON written by JavaScript has 24 for 24.0
+        return expected == actual
     return type(expected) is type(actual) and expected == actual
 
 
