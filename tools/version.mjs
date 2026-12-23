@@ -27,8 +27,10 @@ for (const [file, pattern] of Object.entries(FILES)) {
 if (wanted === '--check') {
   const [version] = found.keys();
   if (found.size > 1) throw new Error(`different versions: ${JSON.stringify(Object.fromEntries(found), null, 2)}`);
-  if (!readFileSync(`${root}CHANGELOG.md`, 'utf8').includes(`\n## ${version}`))
-    throw new Error(`CHANGELOG.md has no ${version}`);
+  // 1.2.3-rc.1 is a trial of 1.2.3, so it needs no entry of its own.
+  const release = version.split('-')[0];
+  if (!readFileSync(`${root}CHANGELOG.md`, 'utf8').includes(`\n## ${release}`))
+    throw new Error(`CHANGELOG.md has no ${release}`);
   console.log(`every package has the version ${version}`);
 } else {
   execFileSync('uv', ['lock', '--check'], { cwd: `${root}packages/python`, stdio: 'inherit' });
