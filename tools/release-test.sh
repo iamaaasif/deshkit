@@ -6,6 +6,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 root=$PWD
 version=$(node -p "require('./packages/js/package.json').version")
+# npm and Composer keep a pre-release away from everyone who did not ask for one.
+case $version in *-*) tag=next stability=RC ;; *) tag=latest stability=stable ;; esac
 mkdir -p .tmp
 dir=$(mktemp -d "$root/.tmp/release-XXXXXX")
 name=deshkit-registry-$$
@@ -33,7 +35,7 @@ YAML
   export NPM_CONFIG_USERCONFIG=$dir/npm/.npmrc NPM_CONFIG_CACHE=$dir/npm-cache
   for file in "$root"/build/release/npm/deshkit-[0-9]*.tgz "$root"/build/release/npm/deshkit-boundaries-*.tgz \
     "$root"/build/release/npm/deshkit-mcp-*.tgz; do
-    npm publish "$file" --registry "$address/" --access public --provenance=false >/dev/null 2>"$dir/npm.txt" ||
+    npm publish "$file" --registry "$address/" --access public --tag "$tag" --provenance=false >/dev/null 2>"$dir/npm.txt" ||
       { cat "$dir/npm.txt"; return 1; }
   done
   npm init -y >/dev/null
@@ -71,6 +73,7 @@ php_test() {
 {
   "repositories": [{ "type": "vcs", "url": "../php" }, { "type": "vcs", "url": "../laravel" }],
   "require": { "deshkit/laravel": "^$version" },
+  "minimum-stability": "$stability",
   "config": { "platform": { "php": "8.2.0" } }
 }
 JSON
