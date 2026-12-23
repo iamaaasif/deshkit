@@ -63,7 +63,8 @@ jobs:
       - run: uv run --no-sync ruff check . ../../examples && uv run --no-sync ruff format --check . ../../examples
       - run: uv run --no-sync mypy
         if: matrix.python != '3.15'
-      - run: uv run --no-sync pytest
+      # The coverage limit needs the optional parts, which the newest Python does not have yet.
+      - run: uv run --no-sync pytest ${{ matrix.python != '3.15' && '--cov' || '' }}
   laravel:
     strategy:
       fail-fast: false
@@ -172,3 +173,12 @@ jobs:
       - run: vendor/bin/phpunit
       - run: vendor/bin/phpstan analyse --no-progress
       - run: vendor/bin/php-cs-fixer check
+  mutation: # changes the PHP code in small ways and checks that a test notices
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: docker build -q -t deshkit-php:8.2 --build-arg PHP=8.2 -f tools/php.Dockerfile tools
+      - run: tools/php.sh packages/php composer install --no-interaction --no-progress
+      - run: tools/mutation-test.sh

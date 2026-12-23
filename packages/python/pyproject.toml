@@ -39,6 +39,13 @@ packages = ["src/deshkit"]
 testpaths = ["tests"]
 addopts = "-q"
 
+[tool.coverage.run]
+source = ["deshkit"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 95
+
 [tool.mypy]
 strict = true
 packages = ["deshkit"]

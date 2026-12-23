@@ -1,0 +1,8 @@
+{
+  // Changes the code in small ways and checks that a test notices. tools/mutation-test.sh runs it.
+  "source": { "directories": ["src"] },
+  "timeout": 20,
+  "logs": { "text": "/repo/.tmp/infection/log.txt", "summary": "/repo/.tmp/infection/summary.txt" },
+  "mutators": { "@default": true },
+  "minMsi": 70
+}

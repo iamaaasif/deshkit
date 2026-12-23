@@ -21,7 +21,7 @@ run versions node tools/version.mjs --check
 run js-test pnpm -s test --coverage
 run py-lint sh -c 'cd packages/python && uv run -q ruff check . ../../examples && uv run -q ruff format --check . ../../examples'
 run py-types sh -c 'cd packages/python && uv run -q mypy'
-run py-test sh -c 'cd packages/python && uv run -q pytest'
+run py-test sh -c 'cd packages/python && uv run -q pytest --cov'
 run data-lint sh -c 'cd pipeline && uv run -q ruff check . && uv run -q ruff format --check . && uv run -q mypy'
 run data-test sh -c 'cd pipeline && uv run -q pytest'
 run data-check sh -c 'cd pipeline && uv run -q deshkit-pipeline check'

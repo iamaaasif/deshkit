@@ -85,7 +85,8 @@ function handler(route: Route, kept: Map<string, Uint8Array<ArrayBuffer>>): (c: 
   const readQuery = reader(route.query ?? z.strictObject({}));
   return async (c) => {
     // Only answers that are the same for everyone are kept: nothing that has a query or a body.
-    const key = route.every && !c.req.url.includes('?') ? c.req.path : null;
+    // An address can be written in many ways with %, and each would be kept again, so those are not kept.
+    const key = route.every && !/[?%]/.test(c.req.url) ? c.req.path : null;
     const ready = key === null ? undefined : kept.get(key);
     if (ready !== undefined) return send(c, route, ready);
     const input: Record<string, unknown> = {};
