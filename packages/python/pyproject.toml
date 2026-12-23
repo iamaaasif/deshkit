@@ -14,8 +14,8 @@ authors = [{ name = "Abdullah Al Asif" }]
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/deshkit/deshkit"
-Issues = "https://github.com/deshkit/deshkit/issues"
+Repository = "https://github.com/iamaaasif/deshkit"
+Issues = "https://github.com/iamaaasif/deshkit/issues"
 
 [project.optional-dependencies]
 pandas = ["pandas>=2.2"]

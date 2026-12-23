@@ -5,7 +5,8 @@
 **Context.** The project needs a name, a copyright holder and licences before the first commit.
 
 **Decision.** The name is Deshkit, from দেশ ("country"). Code is MIT. Data is CC BY 4.0. The copyright holder is Abdullah
-Al Asif. Contributions need a DCO sign-off; there is no CLA. No GitHub organisation has been chosen yet.
+Al Asif. Contributions need a DCO sign-off; there is no CLA. The repository is
+`iamaaasif/deshkit`, chosen on 2026-12-23.
 
 **Alternatives.** AGPL for the libraries would keep many companies and agencies from using small helpers that are bundled
 into their apps. CC0 for the data is not possible, because two sources require attribution.

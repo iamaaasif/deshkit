@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.deshkit/deshkit",
+  "name": "io.github.iamaaasif/deshkit",
   "title": "Deshkit",
   "description": "Bangladesh places, postcodes, holidays, Bangla dates, taka, and phone and ID formats. Works offline.",
   "repository": {
-    "url": "https://github.com/deshkit/deshkit",
+    "url": "https://github.com/iamaaasif/deshkit",
     "source": "github",
     "subfolder": "packages/mcp"
   },

@@ -6,10 +6,10 @@
   "author": "Abdullah Al Asif",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deshkit/deshkit.git",
+    "url": "git+https://github.com/iamaaasif/deshkit.git",
     "directory": "packages/boundaries"
   },
-  "bugs": "https://github.com/deshkit/deshkit/issues",
+  "bugs": "https://github.com/iamaaasif/deshkit/issues",
   "type": "module",
   "sideEffects": false,
   "keywords": [

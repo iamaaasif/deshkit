@@ -14,7 +14,7 @@ docker run --rm -p 8080:8080 --read-only deshkit-api
 curl localhost:8080/v1/districts/ds-2019.json
 ```
 
-`/openapi.json` describes every address, for tools such as Postman or a client generator. [`compose.yaml`](https://github.com/deshkit/deshkit/blob/main/api/server/compose.yaml) runs it with HTTPS behind
+`/openapi.json` describes every address, for tools such as Postman or a client generator. [`compose.yaml`](https://github.com/iamaaasif/deshkit/blob/main/api/server/compose.yaml) runs it with HTTPS behind
 Caddy.
 
 | Setting | Default | |

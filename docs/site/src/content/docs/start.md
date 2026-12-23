@@ -65,7 +65,7 @@ Bangla     মঙ্গলবার, ১ বৈশাখ ১৪৩৩
 
 ## Longer examples
 
-The folder [`examples`](https://github.com/deshkit/deshkit/tree/main/examples) has an address form for React, Laravel and WooCommerce,
+The folder [`examples`](https://github.com/iamaaasif/deshkit/tree/main/examples) has an address form for React, Laravel and WooCommerce,
 delivery dates, and a join with pandas.
 
 ## A whole table

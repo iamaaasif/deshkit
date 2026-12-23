@@ -6,8 +6,8 @@ description: Sources, updates, corrections and versions
 ## Where it comes from
 
 Each record names its sources. The list with licences is in
-[`data/sources.yaml`](https://github.com/deshkit/deshkit/blob/main/data/sources.yaml), and
-[the sources report](https://github.com/deshkit/deshkit/blob/main/docs/sources-report.md) says what is missing or uncertain.
+[`data/sources.yaml`](https://github.com/iamaaasif/deshkit/blob/main/data/sources.yaml), and
+[the sources report](https://github.com/iamaaasif/deshkit/blob/main/docs/sources-report.md) says what is missing or uncertain.
 
 Some things are left out on purpose: anything from Google Maps, SWIFT or OpenStreetMap, and sites that do not allow it.
 
@@ -33,5 +33,5 @@ data release has a file `diff.json` that lists each change.
 
 ## Something is wrong?
 
-Please [open a data correction](https://github.com/deshkit/deshkit/issues/new/choose) with a link to an official source, in Bangla or
+Please [open a data correction](https://github.com/iamaaasif/deshkit/issues/new/choose) with a link to an official source, in Bangla or
 English. Do not write anyone's real phone number or NID there.

@@ -17,11 +17,10 @@ Nothing here is ticked, because only the owner can do it. Everything else that c
 ## Decide
 
 Decided on 2026-12-23: [decision 0012](decisions/0012-post-office-links.md) about the upazila of post offices, and five small corrections of
-the data, with the 13 expected values that they change.
+the data, with the 13 expected values that they change. The repository will be `iamaaasif/deshkit`.
 
 - [ ] **Six new upazilas** of 2026 are missing, because no source says which unions they have ([sources-report.md](sources-report.md)). Wait for
       the gazettes, or add them now without unions, as Ruhia and Bhulli were?
-- [ ] **The GitHub name.** `deshkit/deshkit` is only a stand-in. `node tools/set-repository.mjs owner/name` changes it everywhere.
 - [ ] **A message to the maintainer of nuhil/bangladesh-geocode?** Deshkit uses its Bangla names and union list, and has corrections for it.
 - [ ] **A public API or MCP address?** Not part of 1.0. It costs money and needs someone to watch it.
 
