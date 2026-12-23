@@ -16,13 +16,9 @@ Nothing here is ticked, because only the owner can do it. Everything else that c
 
 ## Decide
 
-- [ ] **The branch `fix/post-office-links`** (read it with
-      `git show fix/post-office-links:docs/decisions/0012-post-office-links.md`).
-      On `main`, 80 post offices are linked to an upazila by a point that several thanas share, and about 4 in 5 of these links are
-      probably wrong: postcode 3500, the centre of Cumilla, says Barura. The branch corrects this, and with it three expected values, which
-      nobody but the owner may change. It should be in 1.0.
-- [ ] **The branch `fix/expected-values`**: small corrections from the last review. Each one is a commit of its own, and changes an expected
-      value: the spelling of Ruhia (রুহিয়া), the apostrophe in Cox's Bazar Sadar, the Bangla name of Standard Islami Bank, the sources of two bank closures, and a note that landline area codes are old ones.
+Decided on 2026-12-23: [decision 0012](decisions/0012-post-office-links.md) about the upazila of post offices, and five small corrections of
+the data, with the 13 expected values that they change.
+
 - [ ] **Six new upazilas** of 2026 are missing, because no source says which unions they have ([sources-report.md](sources-report.md)). Wait for
       the gazettes, or add them now without unions, as Ruhia and Bhulli were?
 - [ ] **The GitHub name.** `deshkit/deshkit` is only a stand-in. `node tools/set-repository.mjs owner/name` changes it everywhere.

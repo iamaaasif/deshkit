@@ -1,6 +1,6 @@
 # 0012: When a post office's point decides its upazila
 
-2026-12-23 · proposed
+2026-12-23 · accepted
 
 **Context.** nuhil/bangladesh-geocode links a post office to an upazila by the name of its postal thana, and by its point
 when no name fits. The points come from GeoNames, which marks many of them as "estimated" and gives the same one to several
