@@ -120,6 +120,27 @@ def post_office_link(links: dict[str, Row], postcode: str) -> Row:
     return links.get(postcode) or {"upazila_id": "", "city_corporation_id": "", "link_method": "district"}
 
 
+def without_upo(thana: str) -> str:
+    """The name without the mark of an "upazila post office"."""
+    return re.sub(r"\s+U\.?P\.?O\.?$", "", thana)
+
+
+def upazila_of_office(
+    thana: str, upazila: str, method: str, names: dict[str, set[str]], vague: bool
+) -> tuple[str, str]:
+    """Check a link that rests on the point of a post office. Returns the upazila and how it was found.
+
+    ``names`` has the upazilas of the district by folded name. A point is ``vague`` when GeoNames only estimated it and
+    gives it to several thanas: such a point is in the right upazila one time in five (docs/decisions/0012).
+    """
+    if method != "coordinates" or not upazila:
+        return upazila, method
+    named = names.get(fold(without_upo(thana)), set())
+    if len(named) == 1:
+        return next(iter(named)), "thana_name"
+    return ("", "district") if vague else (upazila, method)
+
+
 class Builder:
     def __init__(self, src: Sources, registry: Registry, overrides: Overrides) -> None:
         self.src, self.ids, self.overrides = src, registry, overrides
@@ -210,7 +231,18 @@ class Builder:
             raise ValueError("expected 72 different ISO codes")
         return out
 
-    def post_offices(self) -> None:
+    def post_offices(self, by_hand: list[Row]) -> None:
+        names: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
+        home = {row["id"]: row["district_id"] for row in self.tables["geo/upazilas"]}
+        for row in self.tables["geo/upazilas"]:
+            names[row["district_id"]][fold(row["name_en"])].add(row["id"])
+        for row in by_hand:
+            if row["id"] in home and row["lang"] == "en":
+                names[home[row["id"]]][fold(row["name"])].add(row["id"])
+        thanas_at = defaultdict(set)
+        for *_, adm2, thana, _, lat, lon, accuracy in self.src.geonames:
+            if accuracy == "1":
+                thanas_at[lat, lon].add((adm2, thana))
         links = {row["postcode"]: row for row in self.src.nuhil["postcodes"]}
         districts = {row["bbs_code"][2:]: row["id"] for row in self.tables["geo/districts"]}
         rows, thanas = [], defaultdict[tuple[str, str, str], list[str]](list)
@@ -223,6 +255,8 @@ class Builder:
             key = f"post/{postcode}"
             upazila = self.place["upazilas", link["upazila_id"]] if link["upazila_id"] else ""
             city = self.place["city_corporations", link["city_corporation_id"]] if link["city_corporation_id"] else ""
+            vague = len(thanas_at[lat, lon]) > 1
+            upazila, method = upazila_of_office(thana, upazila, link["link_method"], names[district], vague)
             row = {
                 "id": self.ids.get("po", key, postcode, name),
                 "postcode": postcode,
@@ -231,7 +265,7 @@ class Builder:
                 "district_id": district,
                 "upazila_id": self.overrides.value(key, "upazila_id", upazila),
                 "city_corporation_id": self.overrides.value(key, "city_corporation_id", city),
-                "link_method": self.overrides.value(key, "link_method", link["link_method"]),
+                "link_method": self.overrides.value(key, "link_method", method),
                 "lat": f"{float(lat):.4f}",
                 "lon": f"{float(lon):.4f}",
                 "sources": "geonames-postal;nuhil-geocode",
@@ -282,7 +316,7 @@ class Builder:
             add(districts[office[6][2:]], office[5], "en", "alternative", "geonames-postal")
         for post in self.tables["postal/post_offices"]:
             if post["upazila_id"] and post["link_method"] == "thana_name":
-                add(post["upazila_id"], post["thana"].removesuffix(" UPO"), "en", "alternative", "geonames-postal")
+                add(post["upazila_id"], without_upo(post["thana"]), "en", "alternative", "geonames-postal")
         self.tables["geo/aliases"] = sorted(rows, key=lambda r: (r["id"], r["lang"], r["name"]))
 
 
@@ -312,8 +346,9 @@ def build(data: Path = DATA, root: Path = SOURCES, today: dt.date | None = None)
     builder = Builder(load(root), registry, overrides)
     builder.units()
     builder.unions()
-    builder.post_offices()
-    builder.aliases([row for row in known if row["source"] == "deshkit"])
+    by_hand = [row for row in known if row["source"] == "deshkit"]
+    builder.post_offices(by_hand)
+    builder.aliases(by_hand)
     for name, rows in builder.tables.items():
         if name != "geo/aliases":
             rows.sort(key=lambda r: r["id"])
