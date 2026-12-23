@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # A trial release that nobody else can see. Publishes to a registry on this computer and to local Git repositories, and
-# installs from there the way a user would. Needs: tools/release-build.sh, Docker.
+# installs from there the way a user would. Usage: tools/release-test.sh [npm] [python] [php]
+# Needs: tools/release-build.sh, Docker.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 root=$PWD
@@ -56,27 +57,34 @@ php_test() {
   mkdir "$dir/app"
   for package in php laravel; do
     git init -q "$dir/$package"
-    git -C "$root" archive "HEAD:packages/$package" --worktree-attributes | tar -C "$dir/$package" -xf -
+    git -C "$root" archive "HEAD:packages/$package" | tar -C "$dir/$package" -xf -
     git -C "$dir/$package" add -A
     git -C "$dir/$package" -c user.name=trial -c user.email=trial@example.invalid commit -qm trial
     git -C "$dir/$package" tag "v$version"
+    # What GitHub packs for Composer. Tests and settings stay out.
+    if git -C "$dir/$package" archive "v$version" | tar -t | grep -E '^(tests|phpunit|composer.lock)'; then
+      echo "php: these files must not be in the $package package"
+      return 1
+    fi
   done
   cat >"$dir/app/composer.json" <<JSON
 {
   "repositories": [{ "type": "vcs", "url": "../php" }, { "type": "vcs", "url": "../laravel" }],
-  "require": { "deshkit/laravel": "^$version" }
+  "require": { "deshkit/laravel": "^$version" },
+  "config": { "platform": { "php": "8.2.0" } }
 }
 JSON
-  "$root/tools/php.sh" "$app" composer update --quiet --no-interaction --prefer-dist 2>&1 | grep -v -i 'tini\|zombie' || true
+  mkdir -p "$root/.tmp/composer"
+  DOCKER_ARGS="-e COMPOSER_CACHE_DIR=/repo/.tmp/composer" "$root/tools/php.sh" "$app" composer update --quiet --no-interaction --prefer-dist 2>&1 | grep -v -i 'tini\|zombie' || true
   "$root/tools/php.sh" "$app" php -r 'require "vendor/autoload.php"; exit(Deshkit\Deshkit::getPlace("2019")->nameEn === "Cumilla" && class_exists("Deshkit\\Laravel\\DeshkitServiceProvider") ? 0 : 1);'
-  [ ! -e "$dir/app/vendor/deshkit/deshkit/tests" ]
   echo "php: both packages install from their own repositories and work"
 }
 
 (cd build/release && sha256sum --quiet -c SHA256SUMS)
 status=0
-npm_test & a=$!
-python_test & b=$!
-php_test & c=$!
-for job in $a $b $c; do wait "$job" || status=1; done
+jobs=()
+for part in "${@:-npm python php}"; do
+  for kind in $part; do "${kind}_test" & jobs+=($!); done
+done
+for job in "${jobs[@]}"; do wait "$job" || status=1; done
 exit $status

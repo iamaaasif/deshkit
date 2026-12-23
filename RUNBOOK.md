@@ -97,7 +97,30 @@ report as above. For CLDR, also run `python tools/oracles/check.py` and compare 
 
 ## Release
 
-1. Every check passes: `tools/check.sh --full`.
-2. `release --from <tag of the last release>` writes `build/deshkit-data-<version>.zip` with its checksum. Read `diff.json`.
-3. The owner reads the difference and approves each destination by itself. Nobody else publishes, and no script does it alone.
-4. Tag the commit `data-<version>`.
+The workflow `release` publishes one thing at a time, and only when a maintainer starts it by hand on a version tag. The owner reads what
+changed and approves each destination by itself. Nobody else publishes.
+
+### Once, before the first release
+
+1. Choose the GitHub name. Run `node tools/set-repository.mjs owner/name` and `node tools/docs-reference.ts`, and commit.
+2. On GitHub, make the environments `npm`, `pypi`, `docker`, `github-release`, `github-pages`, `php` and `mcp-registry`. **Give each one a
+   required reviewer.** GitHub makes a missing environment by itself, without any protection.
+3. npm: make the organisation `deshkit`. npm only knows a trusted publisher for a package that exists, so the owner publishes the first
+   version from their own computer: `npm publish <file>` for the three files that `tools/release-build.sh` puts into
+   `build/release/npm`, `deshkit` first and `mcp` last. Then add this repository, `release.yml` and the environment `npm` as the trusted
+   publisher of each package, and allow `npm publish`.
+4. PyPI: add a pending publisher for `deshkit` with this repository, `release.yml` and the environment `pypi`. It does not keep the name for
+   us until the first release.
+5. Packagist reads the root of a repository, so make `deshkit-php` and `deshkit-laravel`, empty. Put a token that can write to only these two
+   into the environment `php` as `PHP_REPOSITORIES_TOKEN`. After the first `php` release, submit both to Packagist.
+6. Pages: choose "GitHub Actions" as the source.
+
+### Every release
+
+1. `node tools/version.mjs 1.2.3`, and write what changed in `CHANGELOG.md`.
+2. Every check passes in a fresh clone: `tools/check.sh --full`.
+3. `tools/release-build.sh --from <last tag>` builds everything into `build/release`, and `tools/release-test.sh` publishes it to a registry on this
+   computer and installs it from there. Read `diff.json` in the data file.
+4. Commit, and tag it `v1.2.3`. The tag publishes nothing.
+5. Start the workflow `release` on the tag with `nothing`. When it passes, start it again for each destination: `npm`, `pypi`, `docker`,
+   `github-release`, `docs`, `php`, and `mcp-registry` last, because it looks for the package on npm.

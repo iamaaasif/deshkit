@@ -16,6 +16,8 @@ run() {
 }
 run js-lint pnpm -s lint
 run js-types pnpm -s typecheck
+run licences node tools/licences.mjs --check
+run versions node tools/version.mjs --check
 run js-test pnpm -s test --coverage
 run py-lint sh -c 'cd packages/python && uv run -q ruff check . ../../examples && uv run -q ruff format --check . ../../examples'
 run py-types sh -c 'cd packages/python && uv run -q mypy'

@@ -1,0 +1,45 @@
+# One pull request a month for each kind of package. A new version waits a week, so that a bad one is found first.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
+  - package-ecosystem: uv
+    directory: /packages/python
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
+  - package-ecosystem: uv
+    directory: /pipeline
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
+  - package-ecosystem: composer
+    directory: /packages/php
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
+  - package-ecosystem: composer
+    directory: /packages/laravel
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
+  - package-ecosystem: docker
+    directory: /api/server
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
