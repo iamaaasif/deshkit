@@ -309,6 +309,13 @@ gazette-2025-12-30:
   url: https://www.dpp.gov.bd/upload_file/gazettes/59646_80085.pdf
   sha256: 8f433197cd67ca8a0d0cf4d01fe4a0126239b4a4fcdb338806eaa93325418fcb
   about: "Holiday on 31 December 2025 on the death of former prime minister Khaleda Zia"
+news-2023-06-21:
+  publisher: The Daily Star Bangla
+  reference: null
+  date: "2023-06-21"
+  url: https://bangla.thedailystar.net/economy/news-489911
+  sha256: null
+  about: "Bangladesh Bank lets some branches in named areas open on 27 June 2023, during the holiday"
 news-2024-07-30:
   publisher: Bangla Tribune
   reference: null
@@ -316,6 +323,13 @@ news-2024-07-30:
   url: https://www.banglatribune.com/national/856178/
   sha256: null
   about: "Says that 21, 22 and 23 July 2024 were declared general holidays"
+news-2024-10-09:
+  publisher: Bangla Tribune
+  reference: null
+  date: "2024-10-09"
+  url: https://www.banglatribune.com/business/money-and-investment/867112/
+  sha256: null
+  about: "Bangladesh Bank says that all scheduled banks are closed on 10 October 2024"
 news-2024-08-05:
   publisher: Somoy Journal
   reference: null
