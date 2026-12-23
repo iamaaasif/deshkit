@@ -84,7 +84,7 @@ jobs:
       - run: |
           case $VERSION in *-*) tag=next ;; *) tag=latest ;; esac
           for file in deshkit deshkit-boundaries deshkit-mcp; do
-            file=release/npm/$file-$VERSION.tgz
+            file=./release/npm/$file-$VERSION.tgz
             name=$(tar -xzOf "$file" package/package.json | jq -r .name)
             # So that a run that stopped halfway can be started again.
             if [ "$(npm view "$name@$VERSION" version 2>/dev/null)" = "$VERSION" ]; then
