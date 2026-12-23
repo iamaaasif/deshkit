@@ -12,7 +12,7 @@ makes sure that all three languages agree.
 
 | | |
 | --- | --- |
-| Places | 8 divisions, 64 districts, 497 upazilas, 12 city corporations and 4,509 unions, with Bangla and English names, BBS and ISO codes, former names and boundaries |
+| Places | 8 divisions, 64 districts, 497 upazilas ([six new ones](docs/sources-report.md#what-is-missing-or-uncertain) are still missing), 12 city corporations and 4,509 unions, with Bangla and English names, BBS and ISO codes, former names and boundaries |
 | Post | 1,349 post offices with postcode, thana, district and upazila |
 | Holidays | 2020 to 2027, from the government gazettes and Bangladesh Bank, and working days |
 | Bangla calendar | Both directions, with the rules of 1987 and 2019 |

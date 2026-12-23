@@ -32,6 +32,7 @@ BOX = (88.0, 20.5, 92.7, 26.7)  # west, south, east, north
 NEAR = 0.02  # degrees, about 2 km: the centre points of unions are not exact
 BANGLA = re.compile(r"[\u0980-\u09ff ().,/&-]+")
 ENGLISH = re.compile(r"[A-Za-z0-9 ().,'/&-]+")
+WEBSITE = re.compile(r"[a-z0-9-]+(\.[a-z0-9-]+)+")
 
 
 def _units(ds: Dataset) -> Iterator[tuple[str, Row]]:
@@ -190,6 +191,11 @@ def text(ds: Dataset) -> list[str]:
             look(row["id"], row["name_en"], ENGLISH)
             if "name_bn" in row:
                 look(row["id"], row["name_bn"], BANGLA)
+    for _, row in _units(ds):
+        # A number in the name of a place was so far always a mistake of the source.
+        out += [f"{row['id']}: {row[k]} has a digit" for k in ("name_en", "name_bn") if re.search(r"\d", row[k])]
+        if row.get("website") and not WEBSITE.fullmatch(row["website"]):
+            out.append(f"{row['id']}: {row['website']} is not the address of a website")
     for row in ds.tables["geo/aliases"]:
         look(f"alias of {row['id']}", row["name"], ENGLISH if row["lang"] == "en" else BANGLA)
     for key, name in ds.holiday_names.items():

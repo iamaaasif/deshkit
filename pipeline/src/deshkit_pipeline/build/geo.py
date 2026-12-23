@@ -36,6 +36,12 @@ CLDR_NAMES = {
 FORMER = {"Barisal", "Bogra", "Comilla", "Chittagong", "Jessore"}  # renamed by the government in 2018
 
 
+def website(url: str) -> str:
+    """The address without www. nuhil's file has the word NULL for a few upazilas that have none."""
+    address = url.strip().lower().removeprefix("www.")
+    return "" if address == "null" else address
+
+
 @dataclass
 class Overrides:
     """``data/overrides.csv``: every hand-made change to a source value, with its reason."""
@@ -134,7 +140,7 @@ class Builder:
             "name_bn": self.overrides.value(key, "name_bn", clean(extra["bn_name"]) if extra else ""),
             "lat": "" if lat is None else f"{lat:.5f}",
             "lon": "" if lon is None else f"{lon:.5f}",
-            "website": extra["url"].strip().lower().removeprefix("www.") if extra else "",
+            "website": website(extra["url"]) if extra else "",
             "sources": sources,
         }
 

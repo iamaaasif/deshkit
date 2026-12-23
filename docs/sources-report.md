@@ -37,7 +37,15 @@ nuhil's latitude and longitude for districts come from Google Maps. Deshkit does
   Brahmandora (Shayestaganj), Bhawal Gar and Pirujali (Gazipur Sadar). Only 13 upazilas were compared with the census, so
   others may be missing too.
 - **134 unions** have no BBS code or centre point in any source.
-- **Ruhia and Bhulli**, upazilas approved on 7 May 2026, have no code, area or boundary yet.
+- **Upazilas of 2026.** The government approved five new ones on
+  [7 May 2026](https://www.ittefaq.com.bd/787760) and three on [1 July 2026](https://www.banglatribune.com/national/954826).
+  Two of them, Ruhia and Bhulli (Thakurgaon), are in the data, without a code, area or boundary. Six are missing: Mokamtala
+  (Bogura), Matamuhuri (Cox's Bazar), Chandraganj (Lakshmipur), Fatikchhari Uttar (Chattogram), Bangra (Cumilla) and Dakshin
+  Gafargaon (Mymensingh). No gazette was found that says which unions belong to them. Until then their areas are under the upazila
+  they were split from.
+- **Barguna** has no landline area code in the source.
+- **Chaitra Sankranti as an optional holiday** does not count in Bandarban, Khagrachhari and Rangamati, which have it as a general
+  holiday. The data has no way to leave districts out, so both rows appear there.
 - **Bogura City Corporation** has been reported as the 13th. No source has its code or boundary, so it is not in the data.
 - **15 unions** taken over by the Gazipur, Rangpur and Mymensingh city corporations have no end date.
 - **Bangla names** come from nuhil, and those of holidays and banks were typed from the gazettes and Wikipedia. A native

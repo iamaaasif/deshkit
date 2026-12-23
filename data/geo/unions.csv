@@ -370,8 +370,8 @@ un-20120276,20120276,Monionda,মনিয়ন্দ,23.80801,91.20352,moniond
 un-20120285,20120285,Mogra,মোগড়া,23.83759,91.19952,mograup.brahmanbaria.gov.bd,up-20120002,,,,nuhil-geocode
 un-20120423,20120423,Dariadulat,দরিয়াদৌলত,23.81534,90.80569,dariadulatup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
 un-20120430,20120430,Pahariya Kandi,পাহাড়িয়া কান্দি,23.83856,90.81502,pahariyakandiup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
-un-20120445,20120445,Rupushdi,রুপসদী পশ্চিম,23.76993,90.85286,rupushdiup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
-un-20120477,20120477,Ujanchar,উজানচর পূর্ব,23.71758,90.76749,ujancharup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
+un-20120445,20120445,Rupushdi West,রুপসদী পশ্চিম,23.76993,90.85286,rupushdiup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
+un-20120477,20120477,Ujanchar East,উজানচর পূর্ব,23.71758,90.76749,ujancharup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
 un-20120481,20120481,Salimabad,ছলিমাবাদ,23.74859,90.83316,salimabadup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
 un-20120483,20120483,Sonarampur,সোনারামপুর,23.81760,90.77948,sonarampurup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
 un-20120488,20120488,Tazkhali,তেজখালী,23.82793,90.85907,tazkhaliup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
@@ -420,8 +420,8 @@ un-20128542,20128542,Kaitala (North),কাইতলা (উত্তর),23.865
 un-20128545,20128545,Krishnanagar,কৃষ্ণনগর,23.93771,90.98541,krishnanagarup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
 un-20128547,20128547,Laurfatehpur,লাউরফতেপুর,23.80928,91.01676,laurfatehpurup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
 un-20128558,20128558,Nathghar,নাটঘর,23.91279,91.06723,nathgharup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
-un-20128560,20128560,Nabinagarw,নবীনগর(পশ্চিম),23.90281,90.94656,nabinagarwup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
-un-20128562,20128562,Nabinagare,নবীনগর (পূর্ব),23.89003,90.99383,nabinagareup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
+un-20128560,20128560,Nabinagar West,নবীনগর(পশ্চিম),23.90281,90.94656,nabinagarwup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
+un-20128562,20128562,Nabinagar East,নবীনগর (পূর্ব),23.89003,90.99383,nabinagareup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
 un-20128567,20128567,Rasullabad,রসুল্লাবাদ,23.82616,90.93695,rasullabadup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
 un-20128572,20128572,Ratanpur,রতনপুর,23.78301,90.90175,ratanpurup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
 un-20128575,20128575,Salimganj,ছলিমগঞ্জ,23.83222,90.87945,salimganjup.brahmanbaria.gov.bd,up-20120085,,,,nuhil-geocode
@@ -528,7 +528,7 @@ un-20137973,20137973,Satnal,ষাটনল,23.46327,90.59207,satnalup.chandpur.
 un-20137990,20137990,Sultanabad,সুলতানাবাদ,23.38235,90.72203,sultanabadup.chandpur.gov.bd,up-20130079,,,,nuhil-geocode
 un-20137994,20137994,Fatehpur (West),ফতেহপুর (পশ্চিম),23.38472,90.65543,westfatehpurup.chandpur.gov.bd,up-20130079,,,,nuhil-geocode
 un-20139515,20139515,Chitoshi (East),চিতষী (পূর্ব),23.16070,90.99293,chitoshieastup.chandpur.gov.bd,up-20130095,,,,nuhil-geocode
-un-20139520,20139520,Chitoshiwest,চিতষী (পশ্চিম),23.16676,90.96774,chitoshiwestup.chandpur.gov.bd,up-20130095,,,,nuhil-geocode
+un-20139520,20139520,Chitoshi West,চিতষী (পশ্চিম),23.16676,90.96774,chitoshiwestup.chandpur.gov.bd,up-20130095,,,,nuhil-geocode
 un-20139560,20139560,Meher (North),মেহের (উত্তর),23.25211,90.98251,mehernorthup.chandpur.gov.bd,up-20130095,,,,nuhil-geocode
 un-20139565,20139565,Meher (South),মেহের (দক্ষিণ),23.22023,90.95462,mehersouthup.chandpur.gov.bd,up-20130095,,,,nuhil-geocode
 un-20139580,20139580,Raysree (North),রায়শ্রী (উত্তর),23.23429,91.00576,raysreenorthup.chandpur.gov.bd,up-20130095,,,,nuhil-geocode
@@ -781,7 +781,7 @@ un-20193333,20193333,Bhuloin (North),ভূলইন (উত্তর),23.33058,
 un-20193335,20193335,Bijoypur,বিজয়পুর,23.41788,91.14584,bijoypurup.comilla.gov.bd,up-20190033,,,,nuhil-geocode
 un-20193339,20193339,Chuwara,চৌয়ারা,23.37046,91.19087,chuwaraup.comilla.gov.bd,up-20190033,,,,nuhil-geocode
 un-20193358,20193358,Goliara,গলিয়ারা,23.41815,91.24989,goliaraup.comilla.gov.bd,up-20190033,,,,nuhil-geocode
-un-20193380,20193380,Jorkanonwest,জোড়কানন (পশ্চিম),23.37674,91.22680,jorkanonwestup.comilla.gov.bd,up-20190033,,,,nuhil-geocode
+un-20193380,20193380,Jorkanon West,জোড়কানন (পশ্চিম),23.37674,91.22680,jorkanonwestup.comilla.gov.bd,up-20190033,,,,nuhil-geocode
 un-20193383,20193383,Perul (South),পেরুল (দক্ষিন),23.26859,91.14616,perulsouthup.comilla.gov.bd,up-20190073,,,,nuhil-geocode
 un-20193387,20193387,Perul (North),পেরুল (উত্তর),23.29526,91.14115,perulnorthup.comilla.gov.bd,up-20190073,,,,nuhil-geocode
 un-20193625,20193625,Betessor,বিটেশ্বর,23.48272,90.76854,betessorup.comilla.gov.bd,up-20190036,,,,nuhil-geocode
@@ -917,7 +917,7 @@ un-20222459,20222459,Khurushkhul,খুরুশকুল,21.47864,91.99594,khur
 un-20222483,20222483,Pokkhali,পোকখালী,21.57499,92.01825,pokkhaliup.coxsbazar.gov.bd,up-20220032,,,,nuhil-geocode
 un-20224513,20224513,Ali Akbar Deil,আলি আকবর ডেইল,21.76310,91.84546,aliakbardeilup.coxsbazar.gov.bd,up-20220045,,,,nuhil-geocode
 un-20224527,20224527,Baragho,বড়ঘোপ,21.80955,91.85860,baraghopup.coxsbazar.gov.bd,up-20220045,,,,nuhil-geocode
-un-20224540,20224540,Dakshi Dhurung,দক্ষিণ ধুরুং,21.87114,91.85571,dakshidhurungup.coxsbazar.gov.bd,up-20220045,,,,nuhil-geocode
+un-20224540,20224540,Dakshin Dhurung,দক্ষিণ ধুরুং,21.87114,91.85571,dakshidhurungup.coxsbazar.gov.bd,up-20220045,,,,nuhil-geocode
 un-20224554,20224554,Kaiyarbil,কৈয়ারবিল,21.84519,91.85514,kaiyarbilup.coxsbazar.gov.bd,up-20220045,,,,nuhil-geocode
 un-20224567,20224567,Lemsikhali,লেমসিখালী,21.85525,91.87887,lemsikhaliup.coxsbazar.gov.bd,up-20220045,,,,nuhil-geocode
 un-20224581,20224581,Uttar Dhurung,উত্তর ধুরুং,21.90207,91.86936,uttardhurungup.coxsbazar.gov.bd,up-20220045,,,,nuhil-geocode
@@ -1062,7 +1062,7 @@ un-20514385,20514385,Sakchor,শাকচর,22.91240,90.80413,sakchorup.lakshmi
 un-20514387,20514387,Tearigonj,তেয়ারীগঞ্জ,22.85672,90.88326,tearigonjup.lakshmipur.gov.bd,up-20510043,,,,nuhil-geocode
 un-20514389,20514389,Tumchor,টুমচর,22.90047,90.82479,tumchorup.lakshmipur.gov.bd,up-20510043,,,,nuhil-geocode
 un-20514390,20514390,Hamsadi (South),হামছাদী (দক্ষিন),22.97903,90.82257,southhamsadiup.lakshmipur.gov.bd,up-20510043,,,,nuhil-geocode
-un-20514395,20514395,Nourthjoypur,উত্তর জয়পুর,22.97468,90.95571,nourthjoypurup.lakshmipur.gov.bd,up-20510043,,,,nuhil-geocode
+un-20514395,20514395,North Joypur,উত্তর জয়পুর,22.97468,90.95571,nourthjoypurup.lakshmipur.gov.bd,up-20510043,,,,nuhil-geocode
 un-20515811,20515811,Bamni,বামনী,23.01460,90.79148,bamniup.lakshmipur.gov.bd,up-20510058,,,,nuhil-geocode
 un-20515823,20515823,North Char Ababil,উত্তর চর আবাবিল,23.03130,90.67962,northcharababilup.lakshmipur.gov.bd,up-20510058,,,,nuhil-geocode
 un-20515828,20515828,South Char Ababil,দক্ষিন চর আবাবিল,23.03137,90.70298,southcharababilup.lakshmipur.gov.bd,up-20510058,,,,nuhil-geocode
@@ -1832,7 +1832,7 @@ un-30685274,30685274,Khidirpur,খিদিরপুর,24.21349,90.74807,khidir
 un-30685281,30685281,Labutala,লেবুতলা,24.20997,90.69389,labutalaup.narsingdi.gov.bd,up-30680052,,,,nuhil-geocode
 un-30685294,30685294,Shukundi,শুকুন্দি,24.12048,90.71309,shukundiup.narsingdi.gov.bd,up-30680052,,,,nuhil-geocode
 un-30686020,30686020,Alokbali,আলোকবালী,23.88832,90.79741,alokbaliup.narsingdi.gov.bd,up-30680060,,,,nuhil-geocode
-un-30686021,30686021,Amdia,আমদিয়া ২,23.87364,90.62471,amdiaup.narsingdi.gov.bd,up-30680060,,,,nuhil-geocode
+un-30686021,30686021,Amdia,আমদিয়া,23.87364,90.62471,amdiaup.narsingdi.gov.bd,up-30680060,,,,nuhil-geocode
 un-30686023,30686023,Chardighaldi,চরদিঘলদী,23.81812,90.75959,chardighaldiup.narsingdi.gov.bd,up-30680060,,,,nuhil-geocode
 un-30686025,30686025,Chinishpur,চিনিশপুর,23.93314,90.69886,chinishpurup.narsingdi.gov.bd,up-30680060,,,,nuhil-geocode
 un-30686029,30686029,Hajipur,হাজীপুর,23.92758,90.74390,hajipurup.narsingdi.gov.bd,up-30680060,,,,nuhil-geocode
@@ -3014,7 +3014,7 @@ un-50102719,50102719,Chowkibari,চৌকিবাড়ী,24.62316,89.52660,ch
 un-50102728,50102728,Chikashi,চিকাশী,24.75062,89.56549,chikashiup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
 un-50102738,50102738,Dhunat Sadar,ধুনট সদর,24.66504,89.52322,dhunatsadarup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
 un-50102747,50102747,Elangi,এলাঙ্গী,24.69613,89.50666,elangiup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
-un-50102757,50102757,Gopalnagar,১গোপালনগর,24.58701,89.58895,gopalnagarup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
+un-50102757,50102757,Gopalnagar,গোপালনগর,24.58701,89.58895,gopalnagarup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
 un-50102766,50102766,Gossainbari,গোসাইবাড়ী,24.72399,89.59872,gossainbariup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
 un-50102776,50102776,Kalerpara,কালেরপাড়া,24.72687,89.52662,kalerparaup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
 un-50102785,50102785,Mothurapur,মথুরাপুর,24.57794,89.55144,mothurapurup.bogra.gov.bd,up-50100027,,,,nuhil-geocode
@@ -4402,7 +4402,7 @@ un-x0010,,Laksam Purba,লাকসাম পুর্ব,,,laksampurbaup.comill
 un-x0011,,Kalirbazer,কালীর বাজার,,,kalirbazerup.comilla.gov.bd,up-20190067,,,,nuhil-geocode
 un-x0012,,Vaorkhola,ভাওরখোলা,,,vaorkholaup.comilla.gov.bd,up-20190075,,,,nuhil-geocode
 un-x0013,,Uttarhowla,উত্তর হাওলা,,,uttarhowlaup.comilla.gov.bd,up-20190074,,,,nuhil-geocode
-un-x0014,,Jorkanoneast,জোড়কানন (পুর্ব),,,jorkanoneastup.comilla.gov.bd,up-20190033,,,,nuhil-geocode
+un-x0014,,Jorkanon East,জোড়কানন (পুর্ব),,,jorkanoneastup.comilla.gov.bd,up-20190033,,,,nuhil-geocode
 un-x0015,,Bagmara (South),বাগমারা (দক্ষিন),,,bagmarasouthup.comilla.gov.bd,up-20190073,,,,nuhil-geocode
 un-x0016,,Belgor (South),বেলঘর (দক্ষিন),,,belgorsouthup.comilla.gov.bd,up-20190073,,,,nuhil-geocode
 un-x0017,,Boxmahmmud,বক্সমাহমুদ,,,boxmahmmudup.feni.gov.bd,up-20300051,,,,nuhil-geocode
@@ -4410,9 +4410,9 @@ un-x0018,,Talsahar,তালশহর,,,talsahar.brahmanbaria.gov.bd,up-20120013
 un-x0019,,Natai South,নাটাই (দক্ষিন),,,natais.brahmanbaria.gov.bd,up-20120013,,,,nuhil-geocode
 un-x0020,,Shuhilpur,সুহিলপুর,,,shuhilpur.brahmanbaria.gov.bd,up-20120013,,,,nuhil-geocode
 un-x0021,,Panishor,পানিশ্বর,,,panishorup.brahmanbaria.gov.bd,up-20120094,,,,nuhil-geocode
-un-x0022,,Talshaharw,তালশহর(পঃ),,,talshaharwup.brahmanbaria.gov.bd,up-20120033,,,,nuhil-geocode
-un-x0023,,Akhauran,আখাউড়া (উঃ),,,akhauranup.brahmanbaria.gov.bd,up-20120002,,,,nuhil-geocode
-un-x0024,,Akhauras,আখাউড়া (দঃ),,,akhaurasup.brahmanbaria.gov.bd,up-20120002,,,,nuhil-geocode
+un-x0022,,Talshahar West,তালশহর(পঃ),,,talshaharwup.brahmanbaria.gov.bd,up-20120033,,,,nuhil-geocode
+un-x0023,,Akhaura North,আখাউড়া (উঃ),,,akhauranup.brahmanbaria.gov.bd,up-20120002,,,,nuhil-geocode
+un-x0024,,Akhaura South,আখাউড়া (দঃ),,,akhaurasup.brahmanbaria.gov.bd,up-20120002,,,,nuhil-geocode
 un-x0025,,Darikandi,দড়িকান্দি,,,darikandiup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
 un-x0026,,Saifullyakandi,ছয়ফুল্লাকান্দি,,,saifullyakandiup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode
 un-x0027,,Ayabpur,আইয়ুবপুর,,,ayabpurup.brahmanbaria.gov.bd,up-20120004,,,,nuhil-geocode

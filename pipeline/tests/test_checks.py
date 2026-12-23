@@ -101,6 +101,8 @@ BROKEN = [
     ("text", change("geo/districts", "ds-2046", name_bn="খাগ\u09dcাছড়ি"), "not in Unicode NFC"),
     ("text", change("geo/districts", "ds-2019", name_en="Cumillā"), "U+0101"),
     ("text", change("geo/districts", "ds-2019", name_bn=""), "a name is missing"),
+    ("text", change("geo/unions", "un-50102757", name_bn="১গোপালনগর"), "has a digit"),
+    ("text", change("geo/upazilas", "up-20220032", website="null"), "not the address of a website"),
     ("text", repeat_word, "100 different words"),
     ("places", change("geo/districts", "ds-2019", lat="51.5", lon="0.1"), "outside Bangladesh"),
     ("places", change("geo/districts", "ds-2019", lat="", lon=""), "has no centre point"),

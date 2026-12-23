@@ -14,6 +14,8 @@ The newest version of each package gets fixes.
 
 A wrong name, date or postcode is not a security problem. Please open a "Data correction" issue for it.
 
+[What was checked before 1.0](docs/security-review.md), and what is left.
+
 ## What we promise
 
 - The libraries use no network and collect nothing. The servers store nothing, and their logs have no addresses, bodies or numbers.

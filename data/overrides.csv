@@ -78,3 +78,22 @@ geo/unions,bbs/60903290,upazila_id,up-60900063,nuhil lists it under the upazila 
 geo/unions,nuhil/unions/918,upazila_id,up-20460047,nuhil lists it under the upazila that Guimara was split from; the 2022 census has it in Guimara (it has no code or centre point),https://www.citypopulation.de/en/bangladesh/chittagong/admin/4647__guimara/
 geo/upazilas,nuhil/upazilas/496,valid_from,2026-05-07,New upazila approved by the National Implementation Committee for Administrative Reform on this date,https://github.com/nuhil/bangladesh-geocode/pull/50
 geo/upazilas,nuhil/upazilas/497,valid_from,2026-05-07,New upazila approved by the National Implementation Committee for Administrative Reform on this date,https://github.com/nuhil/bangladesh-geocode/pull/50
+geo/upazilas,bbs/30670058,name_bn,নারায়ণগঞ্জ সদর,"The same source writes the district with ণ, and so do we",https://github.com/nuhil/bangladesh-geocode
+geo/upazilas,bbs/30860069,name_bn,শরীয়তপুর সদর,"The same source writes the district with ী, and so do we",https://github.com/nuhil/bangladesh-geocode
+geo/upazilas,bbs/50100033,name_bn,দুপচাঁচিয়া,The source has the chandrabindu on the wrong letter,https://www.banglatribune.com/dupchanchia-news
+geo/upazilas,bbs/55770090,name_bn,তেঁতুলিয়া,The upazila's own website has a chandrabindu in its name,https://tetulia.panchagarh.gov.bd
+geo/upazilas,nuhil/upazilas/497,name_bn,ভুল্লী,Reports of the decision have ু,https://www.ittefaq.com.bd/787760
+geo/unions,bbs/50102757,name_bn,গোপালনগর,The source has the union's number in front of its name,gopalnagarup.bogra.gov.bd
+geo/unions,bbs/30686021,name_bn,আমদিয়া,The source has a number after the name,amdiaup.narsingdi.gov.bd
+geo/unions,bbs/20128560,name_en,Nabinagar West,The source name is the website slug (Nabinagarw); the Bangla name says West,https://github.com/nuhil/bangladesh-geocode
+geo/unions,bbs/20128562,name_en,Nabinagar East,The source name is the website slug (Nabinagare); the Bangla name says East,https://github.com/nuhil/bangladesh-geocode
+geo/unions,nuhil/unions/283,name_en,Talshahar West,The source name is the website slug (Talshaharw); the Bangla name says West,https://github.com/nuhil/bangladesh-geocode
+geo/unions,nuhil/unions/290,name_en,Akhaura North,The source name is the website slug (Akhauran); the Bangla name says North,https://github.com/nuhil/bangladesh-geocode
+geo/unions,nuhil/unions/291,name_en,Akhaura South,The source name is the website slug (Akhauras); the Bangla name says South,https://github.com/nuhil/bangladesh-geocode
+geo/unions,bbs/20139520,name_en,Chitoshi West,The source name is the website slug (Chitoshiwest); the Bangla name says West,https://github.com/nuhil/bangladesh-geocode
+geo/unions,bbs/20193380,name_en,Jorkanon West,The source name is the website slug (Jorkanonwest); the Bangla name says West,https://github.com/nuhil/bangladesh-geocode
+geo/unions,nuhil/unions/156,name_en,Jorkanon East,The source name is the website slug (Jorkanoneast); the Bangla name says East,https://github.com/nuhil/bangladesh-geocode
+geo/unions,bbs/20514395,name_en,North Joypur,The source name is the website slug (Nourthjoypur); the Bangla name says North,https://github.com/nuhil/bangladesh-geocode
+geo/unions,bbs/20224540,name_en,Dakshin Dhurung,The source name is the website slug (Dakshi Dhurung); the Bangla name says Dakshin,https://github.com/nuhil/bangladesh-geocode
+geo/unions,bbs/20120445,name_en,Rupushdi West,The Bangla name says West,https://github.com/nuhil/bangladesh-geocode
+geo/unions,bbs/20120477,name_en,Ujanchar East,The Bangla name says East,https://github.com/nuhil/bangladesh-geocode

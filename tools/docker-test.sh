@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 DOCKER_BUILDKIT=${DOCKER_BUILDKIT:-0} docker build -q -f api/server/Dockerfile -t deshkit-api:test . >/dev/null
 # Unpacked. What is downloaded is about a third of it.
-size=$(($(docker image inspect deshkit-api:test --format '{{.Size}}') / 1000000))
+size=$(docker image ls deshkit-api:test --format '{{.Size}}' | sed 's/B$//' | numfmt --from=si --to-unit=1M)
 name=deshkit-api-test-$$
 trap 'docker rm -f $name >/dev/null 2>&1' EXIT
 docker run -d --name $name --cpus 1 --memory 256m --read-only --cap-drop ALL --security-opt no-new-privileges \
