@@ -5,7 +5,7 @@ description: Install Deshkit and make the first call in each language
 
 ## JavaScript and TypeScript
 
-Node.js 22 or later, and current browsers: `npm install deshkit`
+Node.js 22 or later, Bun, Deno, and current browsers: `npm install deshkit`
 
 ```js
 import { lookupPostcode, searchPlaces } from 'deshkit';

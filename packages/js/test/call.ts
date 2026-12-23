@@ -57,12 +57,27 @@ const POSITIONAL: Record<string, string[]> = {
 
 export const FUNCTIONS: string[] = Object.keys(POSITIONAL);
 
-export function call(c: Case): unknown {
-  const fn = (deshkit as Record<string, unknown>)[camel(c.fn)];
+/** Run a case with the source of the library, or with another copy of it such as the built package. */
+export function call(c: Case, library: Record<string, unknown> = deshkit): unknown {
+  const fn = library[camel(c.fn)];
   const names = POSITIONAL[c.fn];
   if (typeof fn !== 'function' || !names) throw new Error(`no such function ${c.fn}`);
   const rest = Object.entries(c.args).filter(([k]) => !names.includes(k));
   const args = names.map((n) => c.args[n]);
   if (rest.length) args.push(Object.fromEntries(rest.map(([k, v]) => [camel(k), v])));
   return fn(...args);
+}
+
+/** Vectors use snake_case keys; the library returns camelCase ones. */
+export function matches(expected: unknown, actual: unknown): boolean {
+  if (Array.isArray(expected)) {
+    return (
+      Array.isArray(actual) && actual.length === expected.length && expected.every((e, i) => matches(e, actual[i]))
+    );
+  }
+  if (expected !== null && typeof expected === 'object') {
+    if (actual === null || typeof actual !== 'object') return false;
+    return Object.entries(expected).every(([k, v]) => matches(v, (actual as Record<string, unknown>)[camel(k)]));
+  }
+  return Object.is(expected, actual);
 }

@@ -1,23 +1,9 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import * as deshkit from '../src/index.ts';
-import { type Case, call, camel, FUNCTIONS } from './call.ts';
+import { type Case, call, FUNCTIONS, matches } from './call.ts';
 
 const dir = new URL('../../../conformance/vectors/', import.meta.url);
-/** Vectors use snake_case keys; the library returns camelCase ones. */
-function matches(expected: unknown, actual: unknown): boolean {
-  if (Array.isArray(expected)) {
-    return (
-      Array.isArray(actual) && actual.length === expected.length && expected.every((e, i) => matches(e, actual[i]))
-    );
-  }
-  if (expected !== null && typeof expected === 'object') {
-    if (actual === null || typeof actual !== 'object') return false;
-    return Object.entries(expected).every(([k, v]) => matches(v, (actual as Record<string, unknown>)[camel(k)]));
-  }
-  return Object.is(expected, actual);
-}
-
 const files = readdirSync(dir).filter((f) => f.endsWith('.json'));
 
 it('tests every function', () => {
