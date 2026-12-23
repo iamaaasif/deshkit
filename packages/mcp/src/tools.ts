@@ -134,7 +134,7 @@ const because = (reason: string | null): string => REASONS[reason ?? ''] ?? Stri
 
 const AREA_NOTES: Record<d.AreaCode['status'], string> = {
   active: '',
-  old: '',
+  old: ', by its old area code',
   unconfirmed: ', by a list that is not confirmed',
 };
 
