@@ -17,7 +17,7 @@ run() {
 run js-lint pnpm -s lint
 run js-types pnpm -s typecheck
 run js-test pnpm -s test --coverage
-run py-lint sh -c 'cd packages/python && uv run -q ruff check . && uv run -q ruff format --check .'
+run py-lint sh -c 'cd packages/python && uv run -q ruff check . ../../examples && uv run -q ruff format --check . ../../examples'
 run py-types sh -c 'cd packages/python && uv run -q mypy'
 run py-test sh -c 'cd packages/python && uv run -q pytest'
 run data-lint sh -c 'cd pipeline && uv run -q ruff check . && uv run -q ruff format --check . && uv run -q mypy'

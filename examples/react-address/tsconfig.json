@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "isolatedDeclarations": false,
+    "declaration": false,
+    "jsx": "react-jsx",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "paths": {
+      "deshkit/geo": ["../../packages/js/src/geo/index.ts"]
+    }
+  },
+  "include": [".", "../../packages/js/src/data.d.ts"],
+  "exclude": ["node_modules"]
+}

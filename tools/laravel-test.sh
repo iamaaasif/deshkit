@@ -26,8 +26,19 @@ if [ "${MYSQL:-}" ]; then
   run vendor/bin/phpunit --filter DatabaseTest | tail -40
   exit
 fi
+logs=$(mktemp -d)
+trap 'rm -rf "$logs"' EXIT
+run vendor/bin/phpunit >"$logs/tests" &
+tests=$!
+run vendor/bin/phpstan analyse --no-progress --memory-limit=1G >"$logs/types" &
+types=$!
+run vendor/bin/php-cs-fixer check --show-progress=none >"$logs/style" &
+style=$!
 status=0
-run vendor/bin/phpunit | tail -40 || status=1
-run vendor/bin/phpstan analyse --no-progress --memory-limit=1G | grep -v '^ *$' | tail -60 || status=1
-run vendor/bin/php-cs-fixer check | tail -30 || status=1
+wait $tests || status=1
+wait $types || status=1
+wait $style || status=1
+tail -40 "$logs/tests"
+grep -v '^ *$' "$logs/types" | tail -60
+tail -30 "$logs/style"
 exit $status

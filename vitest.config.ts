@@ -8,12 +8,13 @@ const config: ViteUserConfig = {
   resolve: {
     alias: [
       { find: /^deshkit$/, replacement: source('packages/js/src/index.ts') },
+      { find: /^deshkit\/geo$/, replacement: source('packages/js/src/geo/index.ts') },
       { find: /^@deshkit\/shared$/, replacement: source('packages/shared/src/index.ts') },
       { find: /^@deshkit\/boundaries$/, replacement: source('packages/boundaries/src/index.ts') },
     ],
   },
   test: {
-    include: ['packages/*/test/**/*.test.ts', 'api/*/test/**/*.test.ts'],
+    include: ['packages/*/test/**/*.test.ts', 'api/*/test/**/*.test.ts', 'examples/**/*.test.tsx'],
     maxWorkers: 3,
     // Some tests go through thousands of files or requests, which takes longer on a busy machine.
     testTimeout: 60_000,

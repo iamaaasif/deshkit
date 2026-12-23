@@ -44,7 +44,7 @@ jobs:
         with: { python-version: '${{ matrix.python }}' }
       # pandas and shapely may not have builds for the newest Python yet. Their tests are skipped there.
       - run: uv sync --locked ${{ matrix.python == '3.15' && '--no-group extras' || '' }}
-      - run: uv run --no-sync ruff check . && uv run --no-sync ruff format --check .
+      - run: uv run --no-sync ruff check . ../../examples && uv run --no-sync ruff format --check . ../../examples
       - run: uv run --no-sync mypy
         if: matrix.python != '3.15'
       - run: uv run --no-sync pytest

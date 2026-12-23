@@ -63,4 +63,11 @@ Bangla     মঙ্গলবার, ১ বৈশাখ ১৪৩৩
 ...
 ```
 
+## Longer examples
+
+The folder [`examples`](https://github.com/deshkit/deshkit/tree/main/examples) has an address form for React, Laravel and WooCommerce,
+delivery dates, and a join with pandas.
+
+## A whole table
+
 `deshkit export districts --format csv --out districts.csv` writes a whole table to a file.

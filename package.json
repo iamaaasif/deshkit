@@ -10,7 +10,7 @@
     "build": "pnpm -r --if-present build",
     "lint": "biome check .",
     "format": "biome check --write .",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.apps.json",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.apps.json && tsc --noEmit -p examples/react-address",
     "test": "vitest run",
     "check": "tools/check.sh"
   },

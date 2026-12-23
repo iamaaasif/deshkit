@@ -12,6 +12,7 @@
       "packages/shared/**",
       "packages/mcp/**",
       "api/**",
+      "examples/**",
       "tools/**",
       "*.json",
       "*.ts",
