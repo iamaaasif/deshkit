@@ -23,7 +23,7 @@ do not allow it.
 
 ## Change the code
 
-You need Node.js 22 with pnpm, Python 3.11 with [uv](https://docs.astral.sh/uv/), and Docker for PHP.
+You need Node.js 22.23 or later with pnpm 12, Python 3.11 or later with [uv](https://docs.astral.sh/uv/), and Docker for PHP.
 
 ```sh
 pnpm install

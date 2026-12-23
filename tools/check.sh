@@ -7,6 +7,9 @@ cd "$(dirname "$0")/.."
 logs=$(mktemp -d)
 trap 'rm -rf "$logs"' EXIT
 declare -A pids
+if [ ! -d packages/php/vendor ]; then
+  tools/php.sh packages/php composer install --quiet --no-interaction 2>&1 | grep -v -i 'tini\|zombie'
+fi
 run() {
   local name=$1
   shift
@@ -40,7 +43,8 @@ for name in "${!pids[@]}"; do
   fi
 done
 if [ "${1:-}" = --full ] && [ $status = 0 ]; then
-  pnpm -s build >"$logs/build" 2>&1 || { tail -40 "$logs/build"; exit 1; }
+  { pnpm -s build && (cd pipeline && uv run -q deshkit-pipeline build); } >"$logs/build" 2>&1 ||
+    { tail -40 "$logs/build"; exit 1; }
   tools/package-test.sh js python php 2>&1 | grep -v -i 'tini\|zombie' && node tools/budgets.mjs && tools/docs-check.sh || status=1
 fi
 exit $status
