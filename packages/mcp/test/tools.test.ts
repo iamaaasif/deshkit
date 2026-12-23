@@ -133,6 +133,44 @@ describe('what the tools say', () => {
     expect(reason('2026-12-16')).toBe('holiday');
   });
 
+  it('says when an answer about a working day can be wrong', () => {
+    const ask = (date: string, more = {}): { text: string; doubts: string[] } => {
+      const { data, text } = run('check_working_day', { date, ...more });
+      return { text, doubts: (data as { doubts: string[] }).doubts };
+    };
+    // Ashura is expected on 2027-06-16. The day after it is only a working day if the moon agrees.
+    for (const date of ['2027-06-15', '2027-06-16', '2027-06-17']) {
+      expect(ask(date).text, date).toContain('depends on the moon: Ashura on 2027-06-16');
+    }
+    expect(ask('2027-06-21').doubts).toEqual([]);
+    // Holidays that have passed are settled.
+    expect(ask('2025-07-07').doubts).toEqual([]);
+    expect(ask('2026-04-13').doubts).toEqual(['Closed in Bandarban, Khagrachhari, Rangamati for Chaitra Sankranti.']);
+    expect(ask('2026-04-13', { region_id: 'ds-2019' }).doubts).toEqual([]);
+    expect(ask('2027-12-31', { kind: 'bank' }).doubts).toEqual([]);
+  });
+
+  it('says what it does not know about a number, a point or a name', () => {
+    for (const number of ['999', '১৬২৬৩']) {
+      expect(run('phone_info', { number }).text, number).toContain('short number of a service');
+      expect(run('validate_identifier', { kind: 'phone', value: number }).text).toContain('not covered here');
+    }
+    expect(run('phone_info', { number: '0171123' }).text).not.toContain('short number');
+    expect(run('phone_info', { number: '09610000000' }).text).toContain('by a list that is not confirmed');
+    expect(run('nearest_place', { lat: 22.5726, lon: 88.3639 }).text).toContain('may be outside Bangladesh');
+    const near = run('search_post_offices', { query: 'Dhanmodni' });
+    expect(near.text).toMatch(/^No post office has exactly this name/);
+    expect((near.data as { matches: { match: string }[] }).matches[0]?.match).toBe('fuzzy');
+    expect(run('validate_identifier', { kind: 'postcode', value: '9999' }).text).toContain(
+      'has the form of a postcode',
+    );
+  });
+
+  it('refuses a number that JSON could not carry exactly', () => {
+    expect(() => run('number_to_words', { number: Number('9007199254740993') })).toThrow('give it as text');
+    expect(run('number_to_words', { number: '9007199254740993' }).text).toMatch(/Ninety-Three$/);
+  });
+
   it('gives no next working day after the last year with data', () => {
     const { data, text } = run('check_working_day', { date: '2027-12-31', kind: 'bank' });
     expect((data as { next_working_day: string | null }).next_working_day).toBeNull();

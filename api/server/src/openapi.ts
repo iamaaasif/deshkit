@@ -18,6 +18,7 @@ export const Problem: z.ZodType = z.strictObject({
       'not_found',
       'year_not_covered',
       'invalid_argument',
+      'method_not_allowed',
       'too_large',
       'too_many_requests',
       'internal',
@@ -109,7 +110,8 @@ export function openApi(routes: Route[], options: { static?: boolean; version: s
         'The data is CC BY 4.0; /v1/index.json has the text to show when you pass it on.',
       license: { name: 'MIT', identifier: 'MIT' },
     },
-    servers: [{ url: '/' }],
+    // Files can be in any folder of a website, so their address is relative to this document.
+    servers: [{ url: options.static ? '.' : '/' }],
     security: [],
     paths,
     components: { schemas },

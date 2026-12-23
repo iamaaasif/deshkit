@@ -24,6 +24,38 @@ export function rateLimit(perMinute: number, now: () => number = Date.now): Rate
   };
 }
 
+/** A limit on answers that a client has asked for and not yet read. Unread answers stay in memory. */
+export interface OpenLimit {
+  /** Count one more. Gives the function to call when it is over, or null when there are too many. */
+  start: (client: string) => (() => void) | null;
+}
+
+export function openLimit(most: number): OpenLimit {
+  const open = new Map<string, number>();
+  return {
+    start(client) {
+      const now = open.get(client) ?? 0;
+      if (now >= most) return null;
+      open.set(client, now + 1);
+      let over = false;
+      return () => {
+        if (over) return;
+        over = true;
+        const left = (open.get(client) ?? 1) - 1;
+        if (left > 0) open.set(client, left);
+        else open.delete(client);
+      };
+    },
+  };
+}
+
+/** The names in a list such as `a.example, b.example`. */
+export const listed = (text: string | undefined): string[] =>
+  (text ?? '')
+    .split(',')
+    .map((name) => name.trim())
+    .filter(Boolean);
+
 /**
  * The address to count requests by. Behind proxies the socket is the proxy's, so the address comes from
  * X-Forwarded-For: the entry that the outermost of `proxies` trusted proxies added. Entries before it are the
@@ -32,7 +64,11 @@ export function rateLimit(perMinute: number, now: () => number = Date.now): Rate
 export function clientAddress(socket: string | undefined, forwarded: string | undefined, proxies: number): string {
   const entries = forwarded?.split(',').map((e) => e.trim()) ?? [];
   const address = (proxies > 0 ? entries.at(-proxies) : undefined) ?? socket ?? 'unknown';
-  const plain = address.replace(/^::ffff:(?=[0-9.]+$)/i, '').slice(0, 45);
+  const plain = address
+    .replace(/^\[(.*)\](?::\d+)?$/, '$1') // some proxies add the port, which changes with every connection
+    .replace(/^([0-9.]+):\d+$/, '$1')
+    .replace(/^::ffff:(?=[0-9.]+$)/i, '')
+    .slice(0, 45);
   // One IPv6 customer has at least a /64, so its addresses count as one client.
   return plain.includes(':') ? first64(plain) : plain;
 }

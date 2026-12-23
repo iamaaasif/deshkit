@@ -207,8 +207,19 @@ describe('hostile requests', () => {
     expect((await post([{ kind: 'nid', value: '1'.repeat(201) }])).status).toBe(400);
     expect((await post(`"${'x'.repeat(600_000)}"`)).status).toBe(413);
     expect((await post([item], { 'Content-Type': 'text/plain' })).status).toBe(400);
-    expect((await app.request('/v1/validate')).status).toBe(404);
-    expect((await app.request('/v1/divisions', { method: 'DELETE' })).status).toBe(404);
+  });
+
+  it('are refused at addresses that take none', async () => {
+    const refused = [
+      await app.request('/v1/search?q=dhaka', { method: 'POST' }),
+      await app.request('/v1/divisions.json', { method: 'DELETE' }),
+      await app.request('/v1/validate'),
+    ];
+    expect(refused.map((r) => [r.status, r.headers.get('allow')])).toEqual([
+      [405, 'GET, HEAD'],
+      [405, 'GET, HEAD'],
+      [405, 'POST'],
+    ]);
   });
 
   it('do not leave what they submitted in the log or in errors', async () => {
@@ -252,6 +263,7 @@ describe('headers', () => {
       'referrer-policy': 'no-referrer',
     });
     expect(headers.has('x-powered-by')).toBe(false);
+    expect(headers.has('vary')).toBe(false);
   });
 
   it('let a client keep its copy', async () => {
@@ -259,7 +271,15 @@ describe('headers', () => {
     const etag = first.headers.get('etag') as string;
     const again = await app.request('/v1/districts.json', { headers: { 'If-None-Match': `W/${etag}` } });
     expect([again.status, await again.text()]).toEqual([304, '']);
+    expect(again.headers.get('cache-control')).toBe('public, max-age=86400');
     expect((await app.request('/v1/divisions/zz.json')).headers.get('etag')).toBeNull();
+    // Every address has the same tag, so a wrong address must be found out first.
+    for (const [address, status] of [
+      ['/v1/divisions/zz.json', 404],
+      ['/v1/search?nonsense=1', 400],
+    ] as const) {
+      expect((await app.request(address, { headers: { 'If-None-Match': etag } })).status).toBe(status);
+    }
   });
 
   it('let only chosen websites send', async () => {
@@ -305,8 +325,21 @@ describe('rate limit', () => {
     expect((await limited.request('/healthz')).status).toBe(200);
   });
 
+  it('stops a client that asks and does not read', async () => {
+    const waiting: (() => void)[] = [];
+    const busy = createApp({ version: 'test', perMinute: 0, maxOpen: 2, whenOver: (_, over) => waiting.push(over) });
+    const ask = async (): Promise<number> => (await busy.request('/v1/meta')).status;
+    expect([await ask(), await ask(), await ask()]).toEqual([200, 200, 429]);
+    const [first] = waiting;
+    first?.();
+    first?.(); // told twice, counted once
+    expect([await ask(), await ask()]).toEqual([200, 429]);
+  });
+
   it.each([
     ['203.0.113.7', undefined, 0, '203.0.113.7'],
+    ['10.0.0.1', '1.2.3.4:5001', 1, '1.2.3.4'],
+    ['10.0.0.1', '[2001:db8:1:2::9]:443', 1, '2001:db8:1:2'],
     ['::ffff:203.0.113.7', undefined, 0, '203.0.113.7'],
     ['10.0.0.1', '198.51.100.9', 0, '10.0.0.1'],
     ['10.0.0.1', '1.1.1.1, 198.51.100.9', 1, '198.51.100.9'],

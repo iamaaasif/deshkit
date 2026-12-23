@@ -32,9 +32,18 @@ const FORM_ONLY = 'Only the form was checked: this does not say that the number 
 const placeId = s.inputs.code.describe('Deshkit id (ds-2019), BBS code (2019) or ISO 3166-2 code (BD-08)');
 const level = s.Level.optional();
 const digits = z.enum(['latin', 'bangla']).default('latin');
-const number = z.union([z.number(), z.string().max(100)]);
+const number = z.union([
+  z
+    .number()
+    .refine((n) => Math.abs(n) <= Number.MAX_SAFE_INTEGER, 'too large to be exact as a number, so give it as text'),
+  z.string().max(100),
+]);
 const cursor = z.string().max(10).optional().describe('next_cursor of the answer before');
 const nextCursor = z.string().nullable().describe('Give this as cursor to get the next page. Null on the last page');
+
+const MatchKind = z
+  .enum(['exact', 'alias', 'prefix', 'fuzzy'])
+  .describe('fuzzy: a close spelling, so check with the user');
 
 const Reason = z.enum(['working_day', 'weekend', 'holiday', 'special_working_day']);
 type Reason = z.output<typeof Reason>;
@@ -123,6 +132,47 @@ const REASONS: Record<string, string> = {
 };
 const because = (reason: string | null): string => REASONS[reason ?? ''] ?? String(reason);
 
+const AREA_NOTES: Record<d.AreaCode['status'], string> = {
+  active: '',
+  old: '',
+  unconfirmed: ', by a list that is not confirmed',
+};
+
+/** 999 and 16263 are real numbers, so an assistant must not call them wrong. */
+const shortNumber = (value: string): string =>
+  /^[0-9]{3,5}$/.test(d.toLatinDigits(value).trim())
+    ? ' It can be the short number of a service, such as 999 for emergencies. Those are not covered here.'
+    : '';
+
+const DAY_MS = 86_400_000;
+/** Whether two dates are the same day or next to each other. */
+const near = (a: string, b: string | null): boolean => b !== null && Math.abs(Date.parse(a) - Date.parse(b)) <= DAY_MS;
+
+function inYear(year: string, regionId: string | null): d.Holiday[] {
+  try {
+    return d.holidays(Number(year), { regionId });
+  } catch (error) {
+    if (error instanceof d.DeshkitError && error.kind === 'year_not_covered') return [];
+    throw error;
+  }
+}
+
+/** What could make an answer about a working day wrong: the moon, or a holiday of a few districts. */
+function doubts(date: string, next: string | null, kind: d.OfficeKind, regionId: string | null): string[] {
+  const years = [...new Set([date, next ?? date].map((day) => day.slice(0, 4)))];
+  const closing = years.flatMap((year) => inYear(year, regionId)).filter((h) => h.closes.includes(kind));
+  const moon = closing.filter((h) => h.lunar && h.status === 'scheduled' && (near(h.date, date) || near(h.date, next)));
+  const local = regionId === null ? closing.filter((h) => h.regions.length && h.date === date) : [];
+  return [
+    ...(moon.length
+      ? [
+          `This can change by a day, because it depends on the moon: ${moon.map((h) => `${h.nameEn} on ${h.date}`).join('; ')}.`,
+        ]
+      : []),
+    ...local.map((h) => `Closed in ${h.regions.map((r) => d.getPlace(r).nameEn).join(', ')} for ${h.nameEn}.`),
+  ];
+}
+
 const few = (items: string[], most: number): string =>
   items.length > most ? `${items.slice(0, most).join('; ')}; and ${items.length - most} more` : items.join('; ');
 
@@ -154,9 +204,7 @@ export const tools: Tool[] = [
     output: z.strictObject({
       matches: z.array(
         PlaceShort.extend({
-          match: z
-            .enum(['exact', 'alias', 'prefix', 'fuzzy'])
-            .describe('fuzzy: a close spelling, so check with the user'),
+          match: MatchKind,
           matched_name: z.string(),
         }),
       ),
@@ -167,7 +215,7 @@ export const tools: Tool[] = [
       const guess = found[0]?.match === 'fuzzy' ? 'No place has exactly this name. Close spellings: ' : '';
       return {
         data: {
-          matches: found.map((m) => ({ ...short(m.place), match: m.match as 'exact', matched_name: m.name })),
+          matches: found.map((m) => ({ ...short(m.place), match: m.match, matched_name: m.name })),
         },
         text: found.length ? `${guess}${few(lines, 5)}.` : `No place in Bangladesh matches "${query}".`,
       };
@@ -249,7 +297,8 @@ export const tools: Tool[] = [
       const near = d.getPlace(nearest.place.id);
       const text = inside
         ? `The point is in ${describe(inside)}.`
-        : `No boundary is known here. The nearest centre is ${describe(near)}, ${nearest.distance_km} km away.`;
+        : `No boundary is known here${level === 'union' ? '' : ', so the point may be outside Bangladesh or on water'}. ` +
+          `The nearest centre is ${describe(near)}, ${nearest.distance_km} km away.`;
       return {
         data: { containing: inside && short(inside), nearest: { ...short(near), distance_km: nearest.distance_km } },
         text,
@@ -279,14 +328,17 @@ export const tools: Tool[] = [
       district_id: s.inputs.code.optional().describe('Only this district'),
       limit: z.int().min(1).max(50).default(10),
     }),
-    output: z.strictObject({ matches: z.array(PostOfficeNamed) }),
+    output: z.strictObject({
+      matches: z.array(PostOfficeNamed.extend({ match: MatchKind, matched_name: z.string() })),
+    }),
     run: ({ query, district_id = null, limit }) => {
-      const found = d.searchPostOffices(query, { districtId: district_id, limit }).map((m) => m.postOffice);
+      const found = d.searchPostOffices(query, { districtId: district_id, limit });
+      const guess = found[0]?.match === 'fuzzy' ? 'No post office has exactly this name. Close spellings: ' : '';
       return {
-        data: { matches: found.map(named) },
+        data: { matches: found.map((m) => ({ ...named(m.postOffice), match: m.match, matched_name: m.name })) },
         text: found.length
-          ? `${few(
-              found.map((o) => `${o.postcode} ${o.nameEn}, ${o.thana}`),
+          ? `${guess}${few(
+              found.map(({ postOffice: o }) => `${o.postcode} ${o.nameEn}, ${o.thana}`),
               8,
             )}.`
           : `No post office in Bangladesh matches "${query}".`,
@@ -335,6 +387,7 @@ export const tools: Tool[] = [
       reason: Reason,
       holidays: z.array(s.Holiday).describe('Holidays on this date that close these offices'),
       next_working_day: z.string().nullable().describe('Null when it is after the last year with holiday data'),
+      doubts: z.array(z.string()).describe('What can make this answer wrong. Pass it on'),
     }),
     run: ({ date, kind, region_id = null }) => {
       const regionId = s.placeId(region_id);
@@ -358,6 +411,7 @@ export const tools: Tool[] = [
       } catch (error) {
         if (!(error instanceof d.DeshkitError && error.kind === 'year_not_covered')) throw error;
       }
+      const unsure = doubts(gregorian, next, kind, regionId);
       const who = kind === 'bank' ? 'Banks' : 'Government offices';
       const why = {
         working_day: 'a normal working day',
@@ -373,10 +427,11 @@ export const tools: Tool[] = [
           reason,
           holidays: d.toPlain(today) as never,
           next_working_day: next,
+          doubts: unsure,
         },
         text:
           `${who} are ${working ? 'open' : 'closed'} on ${weekday}, ${gregorian}: ${why}.` +
-          `${next ? ` The next working day is ${next}.` : ''}`,
+          `${next ? ` The next working day is ${next}.` : ''}${unsure.map((u) => ` ${u}`).join('')}`,
       };
     },
   }),
@@ -470,7 +525,9 @@ export const tools: Tool[] = [
       }[kind];
       const text = result.valid
         ? `The form is right for ${name}: ${result.normalized}. ${kind === 'postcode' ? 'It exists.' : FORM_ONLY}`
-        : `This does not have the form of ${name}: ${because(result.reason)}.`;
+        : result.reason === 'not_found'
+          ? `This has the form of ${name}, but ${because(result.reason)}.`
+          : `This does not have the form of ${name}: ${because(result.reason)}.${kind === 'phone' ? shortNumber(value) : ''}`;
       return { data: result, text };
     },
   }),
@@ -500,14 +557,14 @@ export const tools: Tool[] = [
         mobile:
           `a mobile number. Its prefix was given to ${originalOperator ?? 'no operator that is known'}, ` +
           'but people can keep a number when they change operator',
-        landline: `a landline number${area ? ` of ${area.name}` : ''}`,
-        ip_telephony: 'an IP telephony number',
+        landline: `a landline number${area ? ` of ${area.name}${AREA_NOTES[area.status]}` : ''}`,
+        ip_telephony: `an IP telephony number${area ? AREA_NOTES[area.status] : ''}`,
       };
       return {
         data: { ...data, area: d.toPlain(area) as never },
         text: type
           ? `${international} has the form of ${details[type]}. This does not say that it is in use.`
-          : `This is not a valid Bangladeshi phone number: ${because(reason)}.`,
+          : `This is not a valid Bangladeshi phone number: ${because(reason)}.${shortNumber(number)}`,
       };
     },
   }),

@@ -1,5 +1,5 @@
-import { clientAddress } from '@deshkit/shared';
-import { serve } from '@hono/node-server';
+import { clientAddress, listed } from '@deshkit/shared';
+import { type HttpBindings, serve } from '@hono/node-server';
 import { getConnInfo } from '@hono/node-server/conninfo';
 import manifest from '../package.json' with { type: 'json' };
 import { createApp } from './app.ts';
@@ -21,8 +21,9 @@ const app = createApp({
   version: (manifest as { version: string }).version,
   perMinute: setting('RATE_LIMIT', 300, 1_000_000),
   maxBody: setting('MAX_BODY', 512 * 1024, 10 * 1024 * 1024),
-  postOrigins: (process.env.POST_ORIGINS ?? '').split(',').filter(Boolean),
+  postOrigins: listed(process.env.POST_ORIGINS),
   clientOf: (c) => clientAddress(getConnInfo(c).remote.address, c.req.header('X-Forwarded-For'), proxies),
+  whenOver: (c, over) => (c.env as HttpBindings).outgoing.once('close', over),
   log: process.env.LOG === 'off' ? undefined : (line) => console.log(JSON.stringify(line)),
 });
 
@@ -37,10 +38,19 @@ const server = serve(
     fetch: app.fetch,
     port: setting('PORT', 8080, 65_535),
     hostname: process.env.HOST ?? '0.0.0.0',
-    serverOptions: { requestTimeout: 15_000, headersTimeout: 10_000, keepAliveTimeout: 10_000, maxHeaderSize: 8_192 },
+    serverOptions: {
+      requestTimeout: 15_000,
+      headersTimeout: 10_000,
+      keepAliveTimeout: 10_000,
+      connectionsCheckingInterval: 2_000,
+      maxHeaderSize: 8_192,
+    },
   },
   ({ port }) => console.log(JSON.stringify({ listening: port })),
 );
+
+// A client that reads nothing for this long is cut off.
+server.setTimeout(20_000);
 
 for (const signal of ['SIGINT', 'SIGTERM'] as const) {
   process.on(signal, () => {

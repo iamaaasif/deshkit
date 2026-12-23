@@ -108,6 +108,9 @@ describe.each([
       uri = body.next_cursor && `deshkit://datasets/upazilas?cursor=${body.next_cursor}`;
     }
     expect(rows).toBe(497);
+    await expect(client.readResource({ uri: 'deshkit://datasets/upazilas?cursor=x' })).rejects.toMatchObject({
+      code: -32602,
+    });
   });
 
   it('reads the attribution and what changed', async () => {
@@ -175,6 +178,8 @@ describe('over HTTP', () => {
     expect(refused.headers.get('WWW-Authenticate')).toBe('Bearer');
     expect((await post(app, ping, { Authorization: 'Bearer a long' })).status).toBe(401);
     expect((await post(app, ping, { Authorization: 'Bearer a long secret' })).status).toBe(200);
+    expect((await post(app, ping, { Authorization: 'bearer a long secret' })).status).toBe(200);
+    expect((await post(app, ping, { Authorization: 'a long secret' })).status).toBe(401);
     expect((await app.request('/healthz')).status).toBe(200);
   });
 
@@ -195,6 +200,20 @@ describe('over HTTP', () => {
       expect(response.status, body).toBeLessThan(500);
     }
     expect((await post(app, ping, { 'Content-Type': 'text/plain' })).status).toBe(415);
+  });
+
+  it('takes one message at a time, so that nobody gets many answers for one request', async () => {
+    const response = await post(createHttpApp(), [ping, { ...ping, id: 2 }]);
+    expect(response.status).toBe(400);
+    expect(await response.json()).toMatchObject({ error: { code: -32600, message: 'send one message at a time' } });
+  });
+
+  it('stops a client that opens many requests and ends none', async () => {
+    const waiting: (() => void)[] = [];
+    const app = createHttpApp({ maxOpen: 1, whenOver: (_, over) => waiting.push(over) });
+    expect([(await post(app)).status, (await post(app)).status]).toEqual([200, 429]);
+    waiting[0]?.();
+    expect((await post(app)).status).toBe(200);
   });
 
   it('keeps no session, so there is nothing to open or delete', async () => {

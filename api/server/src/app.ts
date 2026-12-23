@@ -1,4 +1,4 @@
-import { type RateLimit, rateLimit } from '@deshkit/shared';
+import { openLimit, type RateLimit, rateLimit } from '@deshkit/shared';
 import { DATA_VERSION, DeshkitError, type ErrorKind } from 'deshkit';
 import { type Context, Hono } from 'hono';
 import { bodyLimit } from 'hono/body-limit';
@@ -28,13 +28,18 @@ export interface AppOptions {
   /** Websites whose pages may send POST requests. Every website may read. */
   postOrigins?: string[];
   clientOf?: (c: Context) => string;
+  /** Answers that one client may leave unread at the same time. Only used together with `whenOver`. */
+  maxOpen?: number;
+  /** Call `over` when the answer was sent, or the client has gone. */
+  whenOver?: (c: Context, over: () => void) => void;
   log?: (line: LogLine) => void;
 }
 
-type Kind = ErrorKind | 'too_large' | 'too_many_requests' | 'internal';
+type Kind = ErrorKind | 'method_not_allowed' | 'too_large' | 'too_many_requests' | 'internal';
 const TITLES: Record<number, string> = {
   400: 'Bad request',
   404: 'Not found',
+  405: 'Method not allowed',
   413: 'Body too large',
   429: 'Too many requests',
   500: 'Server error',
@@ -80,15 +85,21 @@ function check(schema: z.ZodType, value: unknown): unknown {
 const MOST_KEPT = 2_000;
 
 /** Read a request, answer it, and wrap the answer. */
-function handler(route: Route, kept: Map<string, Uint8Array<ArrayBuffer>>): (c: Context) => Promise<Response> {
+function handler(
+  route: Route,
+  kept: Map<string, Uint8Array<ArrayBuffer>>,
+  etag: string,
+): (c: Context) => Promise<Response> {
+  const files = new Set(
+    route.every?.().map((given) => route.path.replace(/\{(\w+)\}/g, (_, name: string) => given[name] as string)),
+  );
   const readParams = route.params && reader(route.params);
   const readQuery = reader(route.query ?? z.strictObject({}));
   return async (c) => {
-    // Only answers that are the same for everyone are kept: nothing that has a query or a body.
-    // An address can be written in many ways with %, and each would be kept again, so those are not kept.
-    const key = route.every && !/[?%]/.test(c.req.url) ? c.req.path : null;
+    // Only the addresses of files are kept. Others can be written in many ways, such as /v1/districts/2019.
+    const key = !c.req.url.includes('?') && files.has(c.req.path) ? c.req.path : null;
     const ready = key === null ? undefined : kept.get(key);
-    if (ready !== undefined) return send(c, route, ready);
+    if (ready !== undefined) return send(c, route, ready, etag);
     const input: Record<string, unknown> = {};
     if (readParams) input.params = readParams(Object.entries(c.req.param()));
     input.query = readQuery(new URL(c.req.url).searchParams);
@@ -98,7 +109,8 @@ function handler(route: Route, kept: Map<string, Uint8Array<ArrayBuffer>>): (c: 
       }
       const body: unknown = await c.req.json().catch((error) => {
         if (error instanceof SyntaxError) throw bad('the body is not valid JSON');
-        throw error;
+        if (error instanceof Error && error.name === 'BodyLimitError') throw error;
+        throw bad('the body did not arrive'); // the client left, or was too slow
       });
       input.body = check(route.body, body);
     }
@@ -108,23 +120,30 @@ function handler(route: Route, kept: Map<string, Uint8Array<ArrayBuffer>>): (c: 
       if (kept.size >= MOST_KEPT) kept.delete(kept.keys().next().value as string);
       kept.set(key, body);
     }
-    return send(c, route, body);
+    return send(c, route, body, etag);
   };
 }
 
-function send(c: Context, route: Route, body: Uint8Array<ArrayBuffer>): Response {
+function send(c: Context, route: Route, body: Uint8Array<ArrayBuffer>, etag: string): Response {
   // Files change once a day at most. Computed answers get a shorter time, as fixes to the code can change them.
   c.header('Cache-Control', route.method === 'post' ? 'no-store' : `public, max-age=${route.every ? 86_400 : 3_600}`);
+  if (route.method === 'get') {
+    c.header('ETag', etag);
+    const theirs = c.req.header('If-None-Match')?.split(',') ?? [];
+    if (theirs.some((t) => t.trim().replace(/^W\//, '') === etag)) return c.body(null, 304);
+  }
   c.header('Content-Type', 'application/json');
   return c.body(body);
 }
 
 export function createApp(options: AppOptions): Hono<Env> {
   const { version, perMinute = 300, maxBody = 512 * 1024, postOrigins = [], clientOf = () => 'all', log } = options;
+  const { maxOpen = 50, whenOver } = options;
   // Addresses work with and without `.json`, so the static files and the server have the same ones.
   const app = new Hono<Env>({ getPath: (request) => new URL(request.url).pathname.replace(/\.json$/, '') });
   const etag = `"${version}-${DATA_VERSION}"`;
   const limit: RateLimit | null = perMinute > 0 ? rateLimit(perMinute) : null;
+  const open = openLimit(maxOpen);
 
   app.use(async (c, next) => {
     const start = performance.now();
@@ -144,17 +163,18 @@ export function createApp(options: AppOptions): Hono<Env> {
       strictTransportSecurity: 'max-age=31536000',
     }),
   );
-  app.use(
-    cors({
-      origin: (origin, c) => {
-        const asked = c.req.header('Access-Control-Request-Method') ?? c.req.method;
-        return asked !== 'POST' ? '*' : postOrigins.includes(origin) ? origin : null;
-      },
-      allowMethods: ['GET', 'HEAD', 'POST'],
-      allowHeaders: ['Content-Type', 'If-None-Match'],
-      exposeHeaders: ['ETag', 'Retry-After'],
-      maxAge: 86_400,
-    }),
+  const headers = {
+    allowMethods: ['GET', 'HEAD', 'POST'],
+    allowHeaders: ['Content-Type', 'If-None-Match'],
+    exposeHeaders: ['ETag', 'Retry-After'],
+    maxAge: 86_400,
+  };
+  // Two of them, because a list of websites adds `Vary: Origin`. For reading that is wrong, and it makes Hono copy each
+  // answer: a client that asks for a large file many times and reads nothing would then fill the memory.
+  const reading = cors({ ...headers, origin: '*' });
+  const sending = cors({ ...headers, origin: (origin) => (postOrigins.includes(origin) ? origin : null) });
+  app.use((c, next) =>
+    ((c.req.header('Access-Control-Request-Method') ?? c.req.method) === 'POST' ? sending : reading)(c, next),
   );
   app.get('/healthz', (c) => {
     c.set('route', '/healthz');
@@ -162,10 +182,19 @@ export function createApp(options: AppOptions): Hono<Env> {
     return c.json({ status: 'ok' });
   });
   app.use(async (c, next) => {
-    const wait = limit?.take(clientOf(c)) ?? 0;
+    const client = clientOf(c);
+    const wait = limit?.take(client) ?? 0;
     if (wait) {
       c.header('Retry-After', String(wait));
       return problem(c, 429, 'too_many_requests', `try again in ${wait} seconds`);
+    }
+    if (whenOver) {
+      const over = open.start(client);
+      if (!over) {
+        c.header('Retry-After', '1');
+        return problem(c, 429, 'too_many_requests', `read the ${maxOpen} answers you asked for first`);
+      }
+      whenOver(c, over);
     }
     return next();
   });
@@ -178,26 +207,20 @@ export function createApp(options: AppOptions): Hono<Env> {
   });
   const kept = new Map<string, Uint8Array<ArrayBuffer>>();
   for (const route of routes) {
-    const answer = handler(route, kept);
+    const answer = handler(route, kept, etag);
     app.on(route.method.toUpperCase(), route.path.replace(/\{(\w+)\}/g, ':$1'), async (c) => {
       c.set('route', route.path);
-      if (route.method === 'get') {
-        c.header('ETag', etag);
-        if (
-          c.req
-            .header('If-None-Match')
-            ?.split(',')
-            .some((t) => t.trim().replace(/^W\//, '') === etag)
-        ) {
-          return c.body(null, 304);
-        }
-      }
       return answer(c);
+    });
+    app.all(route.path.replace(/\{(\w+)\}/g, ':$1'), (c) => {
+      c.set('route', route.path);
+      const allow = route.method === 'get' ? 'GET, HEAD' : 'POST';
+      c.header('Allow', allow);
+      return problem(c, 405, 'method_not_allowed', `this address takes ${allow}`);
     });
   }
   app.notFound((c) => problem(c, 404, 'not_found', 'there is nothing at this address; see /v1/index.json'));
   app.onError((error, c) => {
-    c.header('ETag', undefined);
     if (error instanceof DeshkitError) {
       return problem(c, NOT_FOUND.includes(error.kind) ? 404 : 400, error.kind, error.message);
     }

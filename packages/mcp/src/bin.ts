@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { parseArgs } from 'node:util';
-import { clientAddress } from '@deshkit/shared';
-import { serve } from '@hono/node-server';
+import { clientAddress, listed } from '@deshkit/shared';
+import { type HttpBindings, serve } from '@hono/node-server';
 import { getConnInfo } from '@hono/node-server/conninfo';
 import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import { createHttpApp, LOCAL } from './http.ts';
@@ -61,14 +61,23 @@ if (options.help) console.log(HELP.trimEnd());
 else if (options.version) console.log(VERSION);
 else if (options.http) {
   const host = options.host ?? '127.0.0.1';
-  const local = ['127.0.0.1', '::1', 'localhost'].includes(host);
+  const local = /^(127\.[0-9.]+|::1|localhost)$/.test(host);
   const proxies = whole('trusted-proxies', options['trusted-proxies'], 0, 10);
-  const hosts = options['allowed-hosts']?.split(',').filter(Boolean);
+  const named = listed(options['allowed-hosts']);
+  const hosts = named.length ? named : local ? [...(LOCAL.hosts ?? []), host] : undefined;
+  const token = process.env.DESHKIT_MCP_TOKEN;
+  if (token !== undefined && !token.trim()) stop('DESHKIT_MCP_TOKEN is empty. Give it a value, or unset it');
+  if (!hosts) {
+    console.error(
+      'deshkit-mcp: without --allowed-hosts, a website open in a browser on this network can use this server',
+    );
+  }
   const app = createHttpApp({
     ...(local ? LOCAL : {}),
     ...(hosts ? { hosts } : {}),
     perMinute: whole('rate-limit', options['rate-limit'], 120, 1_000_000),
-    token: process.env.DESHKIT_MCP_TOKEN,
+    token,
+    whenOver: (c, over) => (c.env as HttpBindings).outgoing.once('close', over),
     clientOf: (c) => clientAddress(getConnInfo(c).remote.address, c.req.header('X-Forwarded-For'), proxies),
   });
   const server = serve(
@@ -76,11 +85,18 @@ else if (options.http) {
       fetch: app.fetch,
       hostname: host,
       port: whole('port', options.port, 8787, 65_535),
-      serverOptions: { requestTimeout: 15_000, headersTimeout: 10_000, maxHeaderSize: 8_192 },
+      serverOptions: {
+        requestTimeout: 15_000,
+        headersTimeout: 10_000,
+        connectionsCheckingInterval: 2_000,
+        maxHeaderSize: 8_192,
+      },
     },
     ({ port }) =>
       console.error(`deshkit-mcp ${VERSION} on http://${host.includes(':') ? `[${host}]` : host}:${port}/mcp`),
   );
+  // A client that reads nothing for this long is cut off. Open streams send something every 15 seconds.
+  server.setTimeout(20_000);
   for (const signal of ['SIGINT', 'SIGTERM'] as const) {
     process.on(signal, () => {
       server.close(() => process.exit(0));

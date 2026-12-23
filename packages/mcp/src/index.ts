@@ -1,6 +1,8 @@
 import * as s from '@deshkit/shared';
 import {
   McpServer,
+  ProtocolError,
+  ProtocolErrorCode,
   type ReadResourceResult,
   ResourceNotFoundError,
   ResourceTemplate,
@@ -24,6 +26,15 @@ const HINTS: Partial<Record<d.ErrorKind, string>> = {
   not_found: 'Use search_places or search_post_offices to find it by name.',
   year_not_covered: 'Say that there is no data for that year, and do not guess.',
 };
+
+/** Tell the client that what it sent is wrong, instead of that the server broke. */
+function wrongParams<T>(run: () => T): T {
+  try {
+    return run();
+  } catch (error) {
+    throw error instanceof d.DeshkitError ? new ProtocolError(ProtocolErrorCode.InvalidParams, error.message) : error;
+  }
+}
 
 /** A new server with all tools, resources and prompts. It keeps nothing between calls. */
 export function createServer(): McpServer {
@@ -80,7 +91,7 @@ export function createServer(): McpServer {
     const dataset = Object.hasOwn(s.datasets, String(name)) ? s.datasets[String(name)] : undefined;
     if (!dataset) throw new ResourceNotFoundError(uri.href);
     const all = dataset.rows();
-    const { rows, next } = page(all, cursor === undefined ? undefined : String(cursor));
+    const { rows, next } = wrongParams(() => page(all, cursor === undefined ? undefined : String(cursor)));
     const body = { data_version: d.DATA_VERSION, sources: SOURCES, total: all.length, next_cursor: next };
     return {
       contents: [
