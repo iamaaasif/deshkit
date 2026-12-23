@@ -91,13 +91,13 @@ def _of_year(year: int) -> list[Holiday]:
 
 
 def _district_of(region_id: str | None) -> str | None:
-    """The district a region is in. The id of every other place starts with its district's code."""
+    """The district a region is in. The id of a place inside one starts with its code."""
     if region_id is None:
         return None
     data = load("holidays")
     id = clean(text("region_id", region_id)).lower()
-    code = re.match("(?:ds|up|cc|un)-([0-9]{4})", id)
-    district: str | None = f"ds-{code[1]}" if code else data["uncoded"].get(id)
+    m = re.fullmatch("ds-([0-9]{4})|(?:up|cc|un)-([0-9]{4})[0-9]{4}", id)
+    district: str | None = f"ds-{m[1] or m[2]}" if m else data["uncoded"].get(id)
     if district in data["districts"]:
         return district
     if id.startswith("dv-"):
@@ -177,6 +177,9 @@ def add_working_days(
     step = dt.timedelta(days=-1 if days < 0 else 1)
     left = abs(days)
     while left:
-        day += step
+        try:
+            day += step
+        except OverflowError:
+            raise DeshkitError("year_not_covered", "there is no holiday data for that year") from None
         left -= _works(day, kind, district)
     return day

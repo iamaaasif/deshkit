@@ -51,9 +51,16 @@ def to_exact(value: NumberInput) -> Exact:
     """Write out a number the way it prints, so 1.005 is 1.005 and not 1.00499999999999989."""
     if isinstance(value, str):
         return _parse(value)
-    if isinstance(value, bool) or not isinstance(value, int | float | Decimal) or not isfinite(value):
-        raise DeshkitError("invalid_number", "expected a finite number")
-    digits, _, power = str(abs(value)).lower().partition("e")
+    # Python writes no whole number of more than 4,300 digits. 2,000 bits are about 600.
+    if isinstance(value, int) and not isinstance(value, bool) and value.bit_length() < 2000:
+        return _parse(str(value))
+    if isinstance(value, float) and isfinite(value):
+        size: float | Decimal = abs(value)
+    elif isinstance(value, Decimal) and value.is_finite() and abs(value.adjusted()) < _MAX_LENGTH:
+        size = value.copy_abs()  # abs() would round it
+    else:
+        raise DeshkitError("invalid_number", "expected a finite number of at most 500 digits")
+    digits, _, power = str(size).lower().partition("e")
     front, _, fraction = digits.partition(".")
     if isinstance(value, float) and fraction == "0":
         fraction = ""

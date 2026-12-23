@@ -80,11 +80,12 @@ function ofYear(year: number): Holiday[] {
   return found;
 }
 
-/** The district a region is in. The id of every other place starts with its district's code. */
+/** The district a region is in. The id of a place inside one starts with the district's code; the rest is not looked up. */
 function districtOf(regionId: string | null): string | null {
   if (regionId === null) return null;
   const id = clean(text('region_id', regionId)).toLowerCase();
-  const code = /^(?:ds|up|cc|un)-([0-9]{4})/.exec(id)?.[1];
+  const m = /^(?:ds-([0-9]{4})|(?:up|cc|un)-([0-9]{4})[0-9]{4})$/.exec(id);
+  const code = m?.[1] ?? m?.[2];
   const district = code ? `ds-${code}` : Object.hasOwn(stored().uncoded, id) ? stored().uncoded[id] : undefined;
   if (district && stored().districts.includes(district)) return district;
   if (id.startsWith('dv-')) {

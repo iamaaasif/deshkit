@@ -22,4 +22,7 @@ Mistakes throw a `Deshkit\DeshkitException` with a `kind`, such as `not_found` o
 `validateNid` and the others) never throw: they return `valid` and a `reason`. They check only the form of a number, not whether
 it exists.
 
+A date is a calendar day without a time zone. For today in Bangladesh on a server that runs on another time, give
+`new DateTimeImmutable('now', new DateTimeZone('Asia/Dhaka'))`.
+
 Code: MIT. Data: CC BY 4.0, so show the text of `Deshkit::attribution()` somewhere.

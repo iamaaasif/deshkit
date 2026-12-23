@@ -1,6 +1,7 @@
 """Bangla text: digits, one spelling for what looks the same, and keys for search."""
 
 import re
+from decimal import Decimal
 
 from ._data import load
 from ._options import text
@@ -23,14 +24,24 @@ _ONE_SPELLING = [
 ]
 
 
-def to_latin_digits(value: str | int | float) -> str:
+def _written(value: str | int | float | Decimal) -> str:
+    """A number with all its digits: 1e21 is 1 and 21 zeros."""
+    if isinstance(value, str):
+        return value
+    from .numbers import to_exact  # that module needs this one
+
+    exact = to_exact(value)
+    return ("-" if exact.negative else "") + exact.whole + (f".{exact.fraction}" if exact.fraction else "")
+
+
+def to_latin_digits(value: str | int | float | Decimal) -> str:
     """Change Bangla digits to 0-9. Everything else stays."""
-    return str(value).translate(_LATIN_DIGITS)
+    return _written(value).translate(_LATIN_DIGITS)
 
 
-def to_bangla_digits(value: str | int | float) -> str:
+def to_bangla_digits(value: str | int | float | Decimal) -> str:
     """Change 0-9 to Bangla digits. Everything else stays."""
-    return str(value).translate(_BANGLA_DIGITS)
+    return _written(value).translate(_BANGLA_DIGITS)
 
 
 def clean(value: str) -> str:

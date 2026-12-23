@@ -66,6 +66,12 @@
     {"id":"add-working-days-6","fn":"add_working_days","args":{"date":"2027-12-20","days":20},"error":"year_not_covered"},
     {"id":"add-working-days-7","fn":"add_working_days","args":{"date":"2020-01-05","days":-5},"error":"year_not_covered"},
     {"id":"add-working-days-8","fn":"add_working_days","args":{"date":"2024-01-01","days":250},"expect":"2025-01-20"},
-    {"id":"add-working-days-9","fn":"add_working_days","args":{"date":"2026-01-01","days":5001},"error":"invalid_argument"}
+    {"id":"add-working-days-9","fn":"add_working_days","args":{"date":"2026-01-01","days":5001},"error":"invalid_argument"},
+    {"id":"is-holiday-region-1","fn":"is_holiday","args":{"date":"2027-01-01","region_id":"un-3026zzzz"},"error":"not_found"},
+    {"id":"is-holiday-region-2","fn":"is_holiday","args":{"date":"2027-01-01","region_id":"ds-30269999"},"error":"not_found"},
+    {"id":"is-holiday-region-3","fn":"is_holiday","args":{"date":"2027-01-01","region_id":"up-3026"},"error":"not_found"},
+    {"id":"is-holiday-region-4","fn":"is_holiday","args":{"date":"2027-04-13","region_id":"cc-20151600"},"expect":false},
+    {"id":"next-working-day-end","fn":"next_working_day","args":{"date":"9999-12-31"},"error":"year_not_covered"},
+    {"id":"add-working-days-start","fn":"add_working_days","args":{"date":"0001-01-01","days":-1},"error":"year_not_covered"}
   ]
 }

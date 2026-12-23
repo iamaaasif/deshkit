@@ -1,4 +1,5 @@
 import language from '../data/language.json' with { type: 'json' };
+import { toDecimal } from '../numbers/decimal.ts';
 import { text as checkText } from '../options.ts';
 import { open } from '../table.ts';
 
@@ -19,14 +20,21 @@ export function clean(value: string): string {
   return toLatinDigits(value.replace(INVISIBLE, '').replace(SPACES, ' ').replace(/^ | $/g, ''));
 }
 
+/** A number with all its digits: 1e21 is 1 and 21 zeros. */
+function written(value: string | number): string {
+  if (typeof value === 'string') return value;
+  const { negative, whole, fraction } = toDecimal(value);
+  return `${negative ? '-' : ''}${whole}${fraction && `.${fraction}`}`;
+}
+
 /** Change Bangla digits to 0-9. Everything else stays. */
 export function toLatinDigits(value: string | number): string {
-  return String(value).replace(/[০-৯]/g, (d) => String.fromCharCode(d.charCodeAt(0) - 0x09e6 + 48));
+  return written(value).replace(/[০-৯]/g, (d) => String.fromCharCode(d.charCodeAt(0) - 0x09e6 + 48));
 }
 
 /** Change 0-9 to Bangla digits. Everything else stays. */
 export function toBanglaDigits(value: string | number): string {
-  return String(value).replace(/[0-9]/g, (d) => String.fromCharCode(d.charCodeAt(0) - 48 + 0x09e6));
+  return written(value).replace(/[0-9]/g, (d) => String.fromCharCode(d.charCodeAt(0) - 48 + 0x09e6));
 }
 
 /**

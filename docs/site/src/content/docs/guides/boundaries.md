@@ -9,7 +9,7 @@ editUrl: false
 Map boundaries of Bangladesh's divisions, districts, upazilas and city corporations, and the upazila a point is in.
 
 ```sh
-npm install @deshkit/boundaries
+npm install @deshkit/boundaries deshkit
 ```
 
 ```js
@@ -22,6 +22,6 @@ console.log(geojson('districts', 'small').features.length); // 64
 
 There are two sizes, `small` for overviews and `medium` for closer maps. `topology(level, detail)` gives TopoJSON, and the files
 are also at `@deshkit/boundaries/data/`. The lines are simplified and right to about 300 metres. Do not use them to settle where
-a border is.
+a border is. Outer rings run clockwise, as D3 needs them; RFC 7946 asks for the other way, but map software reads both.
 
 Code: MIT. Data: CC BY 4.0, from the Bangladesh Bureau of Statistics via OCHA. See `ATTRIBUTION.md`.

@@ -13,7 +13,7 @@ if (!function_exists('taka')) {
      */
     function taka(int|float|string $amount, string $style = 'symbol', ?string $lang = null): string
     {
-        $lang ??= app()->getLocale() === 'bn' ? 'bn' : 'en';
+        $lang ??= preg_match('/\Abn(?:[_-]|\z)/i', app()->getLocale()) === 1 ? 'bn' : 'en';
         if ($style === 'words') {
             return Deshkit::amountToWords($amount, $lang);
         }

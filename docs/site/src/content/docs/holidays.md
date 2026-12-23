@@ -17,7 +17,7 @@ const bankOnly = holidays(2027, { category: 'bank' });
 console.log(bankOnly.map((h) => h.date).join(', ')); // 2027-07-01, 2027-12-31
 ```
 
-The weekend is Friday and Saturday.
+The weekend is Friday and Saturday. To ask about today, use [the day in Dhaka](../calendar/#today), not the server's.
 
 ## Categories
 

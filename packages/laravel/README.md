@@ -28,7 +28,8 @@ The rules are `bd_phone` (with `mobile`, `landline` or `ip_telephony`), `bd_nid`
 @banglaDigits($order->number) {{-- ১২৩ --}}
 ```
 
-`taka()`, `bangla_date()` and `bangla_digits()` do the same in PHP code.
+`taka()`, `bangla_date()` and `bangla_digits()` do the same in PHP code. For today, give `now('Asia/Dhaka')`: a
+server on UTC is a day behind until 6 in the morning.
 
 ## Tables
 

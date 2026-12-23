@@ -1,7 +1,7 @@
 """What the shared vectors cannot say: Python types, and rules that hold for any input."""
 
 import datetime as dt
-from decimal import Decimal
+from decimal import Decimal, localcontext
 from pathlib import Path
 from typing import Any
 
@@ -53,10 +53,25 @@ def test_types_of_results() -> None:
     assert d.format_number(Decimal("1E+3")) == "1,000"
 
 
-@pytest.mark.parametrize("bad", [None, True, float("nan"), float("inf"), Decimal("NaN"), [], b"5"])
+def test_a_decimal_keeps_every_digit_whatever_the_context() -> None:
+    big = Decimal("99999999999999999999999999999.99")
+    assert d.format_money(big, system="international") == "৳99,999,999,999,999,999,999,999,999,999.99"
+    with localcontext() as context:
+        context.prec = 6
+        assert d.format_money(Decimal("1234567.89")) == "৳12,34,567.89"
+        assert d.to_bangla_digits(Decimal("-1234567.89")) == "-১২৩৪৫৬৭.৮৯"
+    assert d.format_number(10**399, system="international") == "1" + ",000" * 133
+
+
+NOT_NUMBERS = [None, True, float("nan"), float("inf"), Decimal("NaN"), Decimal("sNaN"), [], b"5"]
+TOO_LONG = [10**500, 10**5000, Decimal("1e600"), Decimal("1e999999"), Decimal("1e-999999")]
+
+
+@pytest.mark.parametrize("bad", [*NOT_NUMBERS, *TOO_LONG], ids=lambda bad: type(bad).__name__)
 def test_what_is_not_a_number(bad: Any) -> None:
     assert kind(d.format_number, bad) == "invalid_number"
     assert kind(d.number_to_words, bad) == "invalid_number"
+    assert kind(d.to_bangla_digits, bad) == "invalid_number"
 
 
 def test_arguments_of_the_wrong_type() -> None:

@@ -26,7 +26,8 @@ console.log(nid.valid, nid.reason); // false length
 | `validateBin` | 13 digits, written `NNNNNNNNN-NNNN` |
 | `validatePostcode` | 4 digits, and a post office has it |
 
-All of them accept Bangla digits, spaces and dashes, and give the clean form back in `normalized`. They never throw an error for a text.
+All of them accept Bangla digits, and never throw an error for a text. All but `validatePostcode` also accept spaces and dashes. The
+clean form comes back in `normalized`, or for `parsePhone` in `e164`.
 
 ## What to store and show
 

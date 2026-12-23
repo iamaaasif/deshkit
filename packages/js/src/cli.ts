@@ -3,6 +3,7 @@ import { writeFileSync } from 'node:fs';
 import manifest from '../package.json' with { type: 'json' };
 import { exportTables, exportText, isTable, writeSqlite } from './export.ts';
 import * as d from './index.ts';
+import { oneOf } from './options.ts';
 
 export const HELP = `Bangladesh reference data and helpers.
 
@@ -182,7 +183,7 @@ function holidays(year: number, options: Record<string, string>): Output {
 
 function money(amount: string, options: Record<string, string>): Output {
   const lang = (options.lang ?? 'en') as d.Lang;
-  const style = options.style ?? 'symbol';
+  const style = oneOf('style', options.style ?? 'symbol', ['symbol', 'tk', 'code', 'words']);
   const digits = lang === 'bn' ? 'bangla' : 'latin';
   const text =
     style === 'words'

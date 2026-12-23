@@ -21,6 +21,9 @@ console.log(parseNumber('১২,৩৪,৫৬৭.৫')); // 1234567.5
 Numbers in JavaScript and floats in Python and PHP hold about 15 digits. For larger amounts, or to be sure of every poisha, give the
 amount as text: `formatMoney('12345678901234567.89')`. Python also takes `Decimal`.
 
+`parseNumber` gives such a number back, so it has the same limit. It refuses a number above 9,007,199,254,740,991, and rounds a
+fraction to the nearest one that can be held.
+
 Amounts are rounded to two decimals, and a half goes up.
 
 ## Digits

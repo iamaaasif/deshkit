@@ -44,6 +44,15 @@
     {"id":"search-key-23","fn":"search_key","args":{"value":"!!!"},"expect":""},
     {"id":"search-key-24","fn":"search_key","args":{"value":""},"expect":""},
     {"id":"search-key-25","fn":"search_key","args":{"value":"Привет"},"expect":""},
-    {"id":"search-key-26","fn":"search_key","args":{"value":"Pabna-7"},"expect":"pabna7"}
+    {"id":"search-key-26","fn":"search_key","args":{"value":"Pabna-7"},"expect":"pabna7"},
+    {"id":"to-bangla-digits-number-1","fn":"to_bangla_digits","args":{"value":150000},"expect":"১৫০০০০"},
+    {"id":"to-bangla-digits-number-2","fn":"to_bangla_digits","args":{"value":-2.5},"expect":"-২.৫"},
+    {"id":"to-bangla-digits-number-3","fn":"to_bangla_digits","args":{"value":1e15},"expect":"১০০০০০০০০০০০০০০০"},
+    {"id":"to-bangla-digits-number-4","fn":"to_bangla_digits","args":{"value":1234567.891234567},"expect":"১২৩৪৫৬৭.৮৯১২৩৪৫৬৭"},
+    {"id":"to-bangla-digits-number-5","fn":"to_bangla_digits","args":{"value":1e21},"expect":"১০০০০০০০০০০০০০০০০০০০০০"},
+    {"id":"to-bangla-digits-number-6","fn":"to_bangla_digits","args":{"value":1.5e-7},"expect":"০.০০০০০০১৫"},
+    {"id":"to-bangla-digits-number-7","fn":"to_bangla_digits","args":{"value":-0.0},"expect":"০"},
+    {"id":"to-latin-digits-number-1","fn":"to_latin_digits","args":{"value":123456789012345.67},"expect":"123456789012345.67"},
+    {"id":"to-latin-digits-number-2","fn":"to_latin_digits","args":{"value":150000.0},"expect":"150000"}
   ]
 }

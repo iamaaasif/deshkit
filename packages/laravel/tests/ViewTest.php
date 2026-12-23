@@ -30,5 +30,9 @@ final class ViewTest extends TestCase
         self::assertSame('৳১,৫০,০০০.০০', taka(150000));
         self::assertSame('৳1,50,000.00', taka(150000, lang: 'en'));
         self::assertSame('পাঁচশত টাকা মাত্র', taka(500, 'words'));
+        app()->setLocale('bn_BD');
+        self::assertSame('৳১.০০', taka(1));
+        app()->setLocale('bnt');
+        self::assertSame('৳1.00', taka(1));
     }
 }

@@ -14,6 +14,7 @@ from typing import Any
 import deshkit as d
 
 from ._export import TABLES, export_text, to_json, write_new, write_sqlite
+from ._options import one_of
 
 HELP = """\
 Bangladesh reference data and helpers.
@@ -207,6 +208,7 @@ def _holidays(year: int, options: Options) -> _Output:
 
 def _money(amount: str, options: Options) -> _Output:
     lang, style = options.get("lang", "en"), options.get("style", "symbol")
+    one_of("style", style, ("symbol", "tk", "code", "words"))
     if style == "words":
         text = d.amount_to_words(amount, lang=lang)
     else:

@@ -41,6 +41,9 @@ Mistakes raise a `DeshkitError` with a `kind`, such as `not_found` or `year_not_
 `validate_nid` and the others) never raise: they return `valid` and a `reason`. They check only the form of a number, not whether
 it exists.
 
+A date is a calendar day without a time zone. For today in Bangladesh on a server that runs on another time, give
+`datetime.now(ZoneInfo("Asia/Dhaka"))`.
+
 The package also has the `deshkit` command: `deshkit --help`.
 
 Code: MIT. Data: CC BY 4.0, so show the text of `attribution()` somewhere.

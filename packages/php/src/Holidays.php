@@ -119,7 +119,7 @@ final class Holidays
         return false;
     }
 
-    /** The district a region is in. The id of every other place starts with its district's code. */
+    /** The district a region is in. The id of a place inside one starts with its code; the rest is not looked up. */
     private static function districtOf(?string $regionId): ?string
     {
         if ($regionId === null) {
@@ -128,7 +128,7 @@ final class Holidays
         /** @var array{districts: list<string>, uncoded: array<string, string>} $data */
         $data = Data::load('holidays');
         $id = strtolower(Text::clean($regionId));
-        $coded = preg_match('/\A(?:ds|up|cc|un)-([0-9]{4})/', $id, $m) === 1;
+        $coded = preg_match('/\A(?|ds-([0-9]{4})|(?:up|cc|un)-([0-9]{4})[0-9]{4})\z/', $id, $m) === 1;
         $district = $coded ? "ds-{$m[1]}" : $data['uncoded'][$id] ?? null;
         if (in_array($district, $data['districts'], true)) {
             return $district;

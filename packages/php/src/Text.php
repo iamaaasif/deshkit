@@ -24,16 +24,27 @@ final class Text
         "\u{0985}\u{09be}" => "\u{0986}",
     ];
 
+    /** A number with all its digits: 1e21 is 1 and 21 zeros. */
+    private static function written(string|int|float $value): string
+    {
+        if (is_string($value)) {
+            return $value;
+        }
+        $number = Decimal::of($value);
+
+        return ($number->negative ? '-' : '') . $number->whole . ($number->fraction === '' ? '' : ".{$number->fraction}");
+    }
+
     /** Change Bangla digits to 0-9. Everything else stays. */
     public static function toLatinDigits(string|int|float $value): string
     {
-        return str_replace(self::BANGLA, self::LATIN, (string) $value);
+        return str_replace(self::BANGLA, self::LATIN, self::written($value));
     }
 
     /** Change 0-9 to Bangla digits. Everything else stays. */
     public static function toBanglaDigits(string|int|float $value): string
     {
-        return str_replace(self::LATIN, self::BANGLA, (string) $value);
+        return str_replace(self::LATIN, self::BANGLA, self::written($value));
     }
 
     /**
