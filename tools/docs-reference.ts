@@ -7,7 +7,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { routes } from '../api/server/src/routes.ts';
 import { REPOSITORY } from '../docs/site/repository.ts';
-import * as deshkit from '../packages/js/dist/index.mjs';
+import * as deshkit from '../packages/js/src/index.ts';
 
 const root = new URL('..', import.meta.url).pathname;
 const read = (path: string): string => readFileSync(join(root, path), 'utf8');

@@ -24,7 +24,7 @@ It works offline. The libraries have no dependencies, need no key and send nothi
 
 ## Use it
 
-**JavaScript and TypeScript**, Node.js 22 or later and browsers: `npm install deshkit`
+**JavaScript and TypeScript**, Node.js 22 or later, Bun, Deno and browsers: `npm install deshkit`
 
 ```js
 import * as deshkit from 'deshkit';
