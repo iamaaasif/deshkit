@@ -48,7 +48,7 @@ echo $first->place->nameEn; // Cumilla
 echo Deshkit::lookupPostcode('১২০৭')->postOffices[0]->thana; // Mohammadpur
 ```
 
-For Laravel there is [a package of its own](/guides/laravel/).
+For Laravel there is [a package of its own](../guides/laravel/).
 
 ## Command line
 

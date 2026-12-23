@@ -4,5 +4,6 @@ packages:
   - packages/shared
   - packages/mcp
   - api/server
+  - docs/site
 minimumReleaseAgeExclude:
   - hono@5.0.5

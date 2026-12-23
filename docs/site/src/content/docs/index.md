@@ -10,17 +10,17 @@ dates, taka with lakh and crore commas, and checks for phone numbers and IDs.
 - **Every value has a source.** Gazettes, the Bureau of Statistics, Bangladesh Bank, GeoNames. What is uncertain says so.
 - **It works offline.** No key, no account, nothing is sent anywhere. The libraries have no dependencies.
 
-[Start here](/start/), or go straight to what you need:
+[Start here](start/), or go straight to what you need:
 
 | You want | Look at |
 | --- | --- |
-| District and upazila lists for a form | [Places](/places/) |
-| To skip holidays and weekends | [Holidays](/holidays/) |
-| ১ বৈশাখ ১৪৩৩ | [Bangla calendar](/calendar/) |
-| ৳12,34,567.50, or an amount in words | [Money and numbers](/money/) |
-| To check a phone number or an NID | [Checks](/checks/) |
-| The data in your own database | [Datasets](/reference/data/) or [Laravel](/guides/laravel/) |
-| An AI assistant that knows Bangladesh | [MCP](/guides/mcp/) |
+| District and upazila lists for a form | [Places](places/) |
+| To skip holidays and weekends | [Holidays](holidays/) |
+| ১ বৈশাখ ১৪৩৩ | [Bangla calendar](calendar/) |
+| ৳12,34,567.50, or an amount in words | [Money and numbers](money/) |
+| To check a phone number or an NID | [Checks](checks/) |
+| The data in your own database | [Datasets](reference/data/) or [Laravel](guides/laravel/) |
+| An AI assistant that knows Bangladesh | [MCP](guides/mcp/) |
 
 The code is under the MIT licence and the data under CC BY 4.0. You can use both for anything. For the data, show the text that
 `attribution()` gives, for example on an "about" page.

@@ -2,7 +2,12 @@ import starlight from '@astrojs/starlight';
 import { defineConfig } from 'astro/config';
 import { REPOSITORY } from './repository.ts';
 
+// Set by the workflow that publishes the site, because the address depends on where the repository is.
+const { SITE_URL: site, SITE_BASE: base = '/' } = process.env;
+
 export default defineConfig({
+  site,
+  base,
   integrations: [
     starlight({
       title: 'Deshkit',

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Run every check, 4 at a time (JOBS=8 for more), and print only what failed. Exit 1 if anything did.
-# With --full also build the packages, install them in empty folders, and check the size and speed limits.
+# With --full also build the packages, install them in empty folders, check the size and speed limits, and check
+# the documentation.
 set -uo pipefail
 cd "$(dirname "$0")/.."
 logs=$(mktemp -d)
@@ -38,6 +39,6 @@ for name in "${!pids[@]}"; do
 done
 if [ "${1:-}" = --full ] && [ $status = 0 ]; then
   pnpm -s build >"$logs/build" 2>&1 || { tail -40 "$logs/build"; exit 1; }
-  tools/package-test.sh js python php 2>&1 | grep -v -i 'tini\|zombie' && node tools/budgets.mjs || status=1
+  tools/package-test.sh js python php 2>&1 | grep -v -i 'tini\|zombie' && node tools/budgets.mjs && tools/docs-check.sh || status=1
 fi
 exit $status

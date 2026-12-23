@@ -5,9 +5,10 @@
 // In a js, python or php block, `// text` or `# text` after a line that prints is what it must print.
 // In a console block, the lines after `$ deshkit ...` are what the command must print, up to a line with only `...`.
 // A block with `<!-- not run: reason -->` on the line before it is skipped, and its reason is listed.
-import { execFileSync } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { promisify } from 'node:util';
 
 const root = new URL('..', import.meta.url).pathname.replace(/\/$/, '');
 const withPhp = process.argv.includes('--php');
@@ -29,28 +30,29 @@ const PRINTS = {
   python: /print\(.*\)\s+# (.*)$/,
   php: /echo .*;\s+\/\/ (.*)$/,
 };
+const execute = promisify(execFile);
+const run = async (command, args, cwd = root) => (await execute(command, args, { cwd, encoding: 'utf8' })).stdout;
+let saved = 0;
+/** Each example gets a file of its own, because several run at the same time. */
+function save(extension, text) {
+  const name = `example-${++saved}.${extension}`;
+  writeFileSync(join(dir, name), text);
+  return name;
+}
 const RUN = {
-  js(code) {
-    writeFileSync(join(dir, 'example.mjs'), code);
-    return execFileSync('node', [join(dir, 'example.mjs')], { cwd: dir, encoding: 'utf8' });
-  },
-  python(code) {
-    return execFileSync('uv', ['run', '-q', '--project', 'packages/python', 'python', '-c', code], {
-      cwd: root,
-      encoding: 'utf8',
-    });
-  },
+  js: (code) => run('node', [save('mjs', code)], dir),
+  python: (code) => run('uv', ['run', '-q', '--project', 'packages/python', 'python', '-c', code]),
   php(code) {
     // Each echo gets a line of its own, so that the output can be compared line by line.
     const lines = code.replace(/^<\?php\s*/, '').replace(/^(echo .*);(\s+\/\/ .*)$/gm, '$1, "\\n";$2');
-    writeFileSync(join(dir, 'example.php'), `<?php require '/repo/packages/php/vendor/autoload.php';\n${lines}`);
-    const args = [relative(root, dir), 'php', 'example.php'];
-    return execFileSync('tools/php.sh', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    const name = save('php', `<?php require '/repo/packages/php/vendor/autoload.php';\n${lines}`);
+    return run('tools/php.sh', [relative(root, dir), 'php', name]);
   },
 };
 
 const problems = [];
 const skipped = [];
+const examples = [];
 let ran = 0;
 function compare(where, printed, wanted) {
   ran++;
@@ -82,28 +84,35 @@ for (const file of files) {
       skipped.push(`${where}: php, run with --php`);
       continue;
     }
+    examples.push({ where, lang, code });
+  }
+}
+
+async function check({ where, lang, code }) {
+  if (lang === 'console') {
+    for (const part of code.split(/^\$ /m).slice(1)) {
+      const [command, ...wanted] = part.trimEnd().split('\n');
+      if (!command.startsWith('deshkit ')) throw new Error(`not a deshkit command: ${command}`);
+      const args = [...command.slice(8).matchAll(/"([^"]*)"|(\S+)/g)].map((m) => m[1] ?? m[2]);
+      compare(`${where} ${command}`, await run('node', ['packages/js/dist/bin.mjs', ...args]), wanted);
+    }
+    return;
+  }
+  const wanted = code.split('\n').flatMap((l) => PRINTS[lang].exec(l)?.[1] ?? []);
+  if (!wanted.length) throw new Error('the example prints nothing that can be checked');
+  compare(where, await RUN[lang](code), wanted);
+}
+async function worker() {
+  for (let example = examples.shift(); example; example = examples.shift()) {
     try {
-      if (lang === 'console') {
-        for (const part of code.split(/^\$ /m).slice(1)) {
-          const [command, ...wanted] = part.trimEnd().split('\n');
-          if (!command.startsWith('deshkit ')) throw new Error(`not a deshkit command: ${command}`);
-          const args = [...command.slice(8).matchAll(/"([^"]*)"|(\S+)/g)].map((m) => m[1] ?? m[2]);
-          compare(
-            `${where} ${command}`,
-            execFileSync('node', ['packages/js/dist/bin.mjs', ...args], { cwd: root, encoding: 'utf8' }),
-            wanted,
-          );
-        }
-      } else {
-        const wanted = code.split('\n').flatMap((l) => PRINTS[lang].exec(l)?.[1] ?? []);
-        if (!wanted.length) throw new Error('the example prints nothing that can be checked');
-        compare(where, RUN[lang](code), wanted);
-      }
+      await check(example);
     } catch (error) {
-      problems.push(`${where}: ${[error.stderr, error.stdout].join(' ').trim().slice(0, 600) || error.message}`);
+      const output = [error.stderr, error.stdout].join(' ').trim().slice(0, 600);
+      problems.push(`${example.where}: ${output || error.message}`);
     }
   }
 }
+await Promise.all([1, 2, 3, 4].map(worker));
 rmSync(dir, { recursive: true });
 for (const line of skipped) console.log(`skipped  ${line}`);
 for (const line of problems) console.log(`WRONG    ${line}`);

@@ -44,7 +44,7 @@ A union that a city takes over keeps its record, with `replacedBy`. Lists leave 
 ## A point on the map
 
 `nearestPlace` gives the place whose centre is nearest. Close to a border that can be the neighbour. For the place that a point is
-really in, use [the boundaries](/guides/boundaries/).
+really in, use [the boundaries](../guides/boundaries/).
 
 ## Postcodes
 
