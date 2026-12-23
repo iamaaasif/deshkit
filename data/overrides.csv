@@ -97,3 +97,5 @@ geo/unions,bbs/20514395,name_en,North Joypur,The source name is the website slug
 geo/unions,bbs/20224540,name_en,Dakshin Dhurung,The source name is the website slug (Dakshi Dhurung); the Bangla name says Dakshin,https://github.com/nuhil/bangladesh-geocode
 geo/unions,bbs/20120445,name_en,Rupushdi West,The Bangla name says West,https://github.com/nuhil/bangladesh-geocode
 geo/unions,bbs/20120477,name_en,Ujanchar East,The Bangla name says East,https://github.com/nuhil/bangladesh-geocode
+geo/upazilas,nuhil/upazilas/496,name_bn,রুহিয়া,Reports of the decision and the union of the same name have ু,https://www.ittefaq.com.bd/787760
+geo/upazilas,bbs/20220024,name_en,Cox's Bazar Sadar,The district has an apostrophe; the source leaves it out here,https://github.com/nuhil/bangladesh-geocode

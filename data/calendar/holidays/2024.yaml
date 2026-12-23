@@ -88,4 +88,4 @@ special:
 - {date: 2024-08-05, key: general_holiday_order, closes: [government, bank], documents: [bank-2024-08-04]}
 - {date: 2024-08-06, key: general_holiday_order, closes: [government, bank], status: cancelled, verified: false, documents: [bank-2024-08-04, news-2024-08-05]}
 - {date: 2024-08-07, key: general_holiday_order, closes: [government, bank], status: cancelled, verified: false, documents: [bank-2024-08-04, news-2024-08-05]}
-- {date: 2024-10-10, key: durga_puja_holiday, closes: [government, bank], documents: [gazette-2024-10-08]}
+- {date: 2024-10-10, key: durga_puja_holiday, closes: [government, bank], documents: [gazette-2024-10-08, news-2024-10-09]}

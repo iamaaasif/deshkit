@@ -51,7 +51,7 @@
     },
     "answer_has": [["9", "nine"]],
     "error": false,
-    "text": "Cox's Bazar District (কক্সবাজার), Chattogram Division has 9: Chakaria, Coxs Bazar Sadar, Eidgaon, Kutubdia, Maheshkhali, Pekua, Ramu, Teknaf, Ukhia."
+    "text": "Cox's Bazar District (কক্সবাজার), Chattogram Division has 9: Chakaria, Cox's Bazar Sadar, Eidgaon, Kutubdia, Maheshkhali, Pekua, Ramu, Teknaf, Ukhia."
   },
   {
     "question": "List the districts of Sylhet division.",
@@ -94,7 +94,7 @@
     },
     "answer_has": ["Cox", "Sadar"],
     "error": false,
-    "text": "The point is in Coxs Bazar Sadar Upazila (কক্সবাজার সদর), Cox's Bazar District."
+    "text": "The point is in Cox's Bazar Sadar Upazila (কক্সবাজার সদর), Cox's Bazar District."
   },
   {
     "question": "Which district is the point 24.8949, 91.8687 in?",
@@ -126,7 +126,7 @@
     },
     "answer_has": ["Cox"],
     "error": false,
-    "text": "4700 is Coxs Bazar Sadar, Coxs Bazar Sadar, in Coxs Bazar Sadar Upazila (কক্সবাজার সদর), Cox's Bazar District."
+    "text": "4700 is Coxs Bazar Sadar, Coxs Bazar Sadar, in Cox's Bazar Sadar Upazila (কক্সবাজার সদর), Cox's Bazar District."
   },
   {
     "question": "What is the postcode of Srimangal?",
@@ -309,7 +309,7 @@
     },
     "answer_has": [["Chattogram", "Chittagong"]],
     "error": false,
-    "text": "+880 31-2000000 has the form of a landline number of Chattogram. This does not say that it is in use."
+    "text": "+880 31-2000000 has the form of a landline number of Chattogram, by its old area code. This does not say that it is in use."
   },
   {
     "question": "What are the holidays of Bangladesh in 2035?",
