@@ -4,6 +4,7 @@
   "type": "library",
   "license": "MIT",
   "authors": [{ "name": "Abdullah Al Asif" }],
+  "support": { "issues": "https://github.com/deshkit/deshkit/issues", "source": "https://github.com/deshkit/deshkit" },
   "require": {
     "php": ">=8.2",
     "deshkit/deshkit": "^1.0",

@@ -1,6 +1,6 @@
 {
   "name": "@deshkit/shared",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Schemas and answers that the API and the MCP server share. Bundled into both, never published.",
   "license": "MIT",

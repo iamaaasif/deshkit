@@ -20,7 +20,7 @@ RUN pnpm --filter deshkit --filter @deshkit/boundaries --filter @deshkit/api-ser
 FROM alpine:3.23
 RUN apk add --no-cache nodejs && adduser -D -H -u 10001 deshkit
 COPY --from=build /repo/api/server/dist/main.mjs /app/main.mjs
-COPY LICENSE LICENSE-DATA packages/js/ATTRIBUTION.md /app/
+COPY LICENSE LICENSE-DATA THIRD_PARTY_NOTICES.md packages/js/ATTRIBUTION.md /app/
 USER 10001
 ENV NODE_ENV=production PORT=8080
 EXPOSE 8080

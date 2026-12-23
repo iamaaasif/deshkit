@@ -1,10 +1,16 @@
 {
   "name": "@deshkit/mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "MCP server with Bangladesh reference data: places, postcodes, holidays, the Bangla calendar, taka, phone and ID formats",
   "mcpName": "io.github.deshkit/deshkit",
   "license": "(MIT AND CC-BY-4.0)",
   "author": "Abdullah Al Asif",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deshkit/deshkit.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": "https://github.com/deshkit/deshkit/issues",
   "type": "module",
   "keywords": [
     "mcp",

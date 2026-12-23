@@ -1,9 +1,15 @@
 {
   "name": "deshkit",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Bangladesh reference data and helpers: places, postcodes, holidays, Bangla calendar, taka, phone and ID formats",
   "license": "(MIT AND CC-BY-4.0)",
   "author": "Abdullah Al Asif",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deshkit/deshkit.git",
+    "directory": "packages/js"
+  },
+  "bugs": "https://github.com/deshkit/deshkit/issues",
   "type": "module",
   "sideEffects": false,
   "keywords": [

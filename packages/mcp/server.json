@@ -3,13 +3,18 @@
   "name": "io.github.deshkit/deshkit",
   "title": "Deshkit",
   "description": "Bangladesh places, postcodes, holidays, Bangla dates, taka, and phone and ID formats. Works offline.",
-  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/deshkit/deshkit",
+    "source": "github",
+    "subfolder": "packages/mcp"
+  },
+  "version": "1.0.0",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@deshkit/mcp",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "transport": {
         "type": "stdio"
       }

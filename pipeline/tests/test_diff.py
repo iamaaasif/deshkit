@@ -117,7 +117,10 @@ def test_a_new_version_gets_an_entry_in_the_list_of_changes(data: Path, before: 
         "- {date: 2027-03-10, key: eid_ul_fitr, status: confirmed}",
     )
     found = diff.compare(before, diff.snapshot(data))
+    citation = data.parent / "CITATION.cff"
+    citation.write_text("title: x\nversion: 2026.12.0\ndate-released: 2026-12-23\n")
     assert diff.bump(found, data, dt.date(2027, 3, 9)) == "2027.03.0"
+    assert citation.read_text() == "title: x\nversion: 2027.03.0\ndate-released: 2027-03-09\n"
     assert (data / "VERSION").read_text(encoding="utf-8") == "2027.03.0\n"
     text = (data / "CHANGES.md").read_text(encoding="utf-8")
     assert text.index("## 2027.03.0") < text.index("status scheduled → confirmed") < text.index("## 2026.12.0")

@@ -177,6 +177,11 @@ def bump(diff: Diff, data: Path, today: dt.date) -> str:
     head, first, rest = path.read_text(encoding="utf-8").partition("## ")
     path.write_text(f"{head}## {version}\n\n{summary(diff)}\n\n{first}{rest}", encoding="utf-8")
     (data / "VERSION").write_text(f"{version}\n", encoding="utf-8")
+    citation = data.parent / "CITATION.cff"
+    if citation.exists():
+        text = re.sub(r"(?m)^version: .*$", f"version: {version}", citation.read_text(encoding="utf-8"))
+        text = re.sub(r"(?m)^date-released: .*$", f"date-released: {today}", text)
+        citation.write_text(text, encoding="utf-8")
     return version
 
 
