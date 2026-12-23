@@ -48,6 +48,8 @@ nuhil's latitude and longitude for districts come from Google Maps. Deshkit does
   holiday. The data has no way to leave districts out, so both rows appear there.
 - **Bogura City Corporation** has been reported as the 13th. No source has its code or boundary, so it is not in the data.
 - **15 unions** taken over by the Gazipur, Rangpur and Mymensingh city corporations have no end date.
+- **Post offices.** 132 of 1,349 are linked to an upazila or a city only by their point (`link_method` is `coordinates`). About 7 in 10 of
+  such links are right. For 84 only the district is known (decision 0012).
 - **Bangla names** come from nuhil, and those of holidays and banks were typed from the gazettes and Wikipedia. A native
   reader has not checked them yet.
 

@@ -4,7 +4,7 @@ import pytest
 from shapely.geometry import Polygon
 
 from deshkit_pipeline.build import boundaries, holidays
-from deshkit_pipeline.build.geo import Overrides
+from deshkit_pipeline.build.geo import Overrides, upazila_of_office
 from deshkit_pipeline.build.ids import Registry
 from deshkit_pipeline.dataset import Dataset, load
 from deshkit_pipeline.text import clean, fold
@@ -63,6 +63,37 @@ def test_clean(raw: str, expected: str) -> None:
 
 def test_fold_ignores_case_spaces_and_marks() -> None:
     assert fold("Cox's Bazar") == fold("coxs  bazar")
+
+
+NAMES = {"kaliganj": {"up-1"}, "comillasadar": {"up-2"}, "sadar": {"up-3", "up-4"}}
+
+
+@pytest.mark.parametrize(
+    ("thana", "method", "vague", "expected"),
+    [
+        ("Kaliganj UPO", "coordinates", False, ("up-1", "thana_name")),  # the name is better than the point
+        ("Kaliganj U.P.O", "coordinates", True, ("up-1", "thana_name")),
+        ("Comilla Sadar", "coordinates", True, ("up-2", "thana_name")),
+        ("Gorakghat", "coordinates", False, ("up-9", "coordinates")),
+        ("Gorakghat", "coordinates", True, ("", "district")),  # an estimated point that several thanas share
+        ("Sadar", "coordinates", True, ("", "district")),  # a name of two upazilas decides nothing
+        ("Gorakghat", "thana_name", True, ("up-9", "thana_name")),
+        ("Kaliganj", "manual", True, ("up-9", "manual")),
+    ],
+)
+def test_upazila_of_a_post_office(thana: str, method: str, vague: bool, expected: tuple[str, str]) -> None:
+    assert upazila_of_office(thana, "up-9", method, NAMES, vague) == expected
+
+
+def test_an_office_in_a_city_has_no_upazila() -> None:
+    assert upazila_of_office("Kaliganj", "", "coordinates", NAMES, True) == ("", "coordinates")
+
+
+def test_no_upazila_rests_on_an_estimated_point_that_several_thanas_share(real: Dataset) -> None:
+    offices = {row["postcode"]: row for row in real.tables["postal/post_offices"]}
+    assert (offices["3500"]["upazila_id"], offices["3500"]["link_method"]) == ("up-20190067", "thana_name")
+    assert (offices["9440"]["upazila_id"], offices["9440"]["link_method"]) == ("up-40870047", "thana_name")
+    assert (offices["4710"]["upazila_id"], offices["4710"]["link_method"]) == ("", "district")
 
 
 def test_neighbours_still_share_a_border_after_simplifying() -> None:

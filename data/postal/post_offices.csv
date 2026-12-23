@@ -61,12 +61,12 @@ po-1413,1413,BIDS,Bandar,ds-3067,up-30670006,,thana_name,23.6106,90.5234,geoname
 po-1414,1414,Madanganj,Bandar,ds-3067,up-30670006,,thana_name,23.5858,90.5220,geonames-postal;nuhil-geocode
 po-1420,1420,Fatullah,Fatullah,ds-3067,up-30670058,,coordinates,23.6500,90.4900,geonames-postal;nuhil-geocode
 po-1421,1421,Fatulla Bazar,Fatullah,ds-3067,up-30670058,,coordinates,23.6500,90.4900,geonames-postal;nuhil-geocode
-po-1430,1430,Siddirganj,Siddirganj,ds-3067,up-30670004,,coordinates,23.7197,90.5634,geonames-postal;nuhil-geocode
-po-1431,1431,Adamjeenagar,Siddirganj,ds-3067,up-30670004,,coordinates,23.7197,90.5634,geonames-postal;nuhil-geocode
-po-1432,1432,LN Mills,Siddirganj,ds-3067,up-30670004,,coordinates,23.7197,90.5634,geonames-postal;nuhil-geocode
-po-1440,1440,Baidder Bazar,Baidder Bazar,ds-3067,up-30670004,,coordinates,23.7197,90.5634,geonames-postal;nuhil-geocode
-po-1441,1441,Bara Nagar,Baidder Bazar,ds-3067,up-30670004,,coordinates,23.7197,90.5634,geonames-postal;nuhil-geocode
-po-1442,1442,Barodi,Baidder Bazar,ds-3067,up-30670004,,coordinates,23.7197,90.5634,geonames-postal;nuhil-geocode
+po-1430,1430,Siddirganj,Siddirganj,ds-3067,,,district,23.7197,90.5634,geonames-postal;nuhil-geocode
+po-1431,1431,Adamjeenagar,Siddirganj,ds-3067,,,district,23.7197,90.5634,geonames-postal;nuhil-geocode
+po-1432,1432,LN Mills,Siddirganj,ds-3067,,,district,23.7197,90.5634,geonames-postal;nuhil-geocode
+po-1440,1440,Baidder Bazar,Baidder Bazar,ds-3067,,,district,23.7197,90.5634,geonames-postal;nuhil-geocode
+po-1441,1441,Bara Nagar,Baidder Bazar,ds-3067,,,district,23.7197,90.5634,geonames-postal;nuhil-geocode
+po-1442,1442,Barodi,Baidder Bazar,ds-3067,,,district,23.7197,90.5634,geonames-postal;nuhil-geocode
 po-1450,1450,Araihazar,Araihazar,ds-3067,up-30670002,,thana_name,23.7941,90.6575,geonames-postal;nuhil-geocode
 po-1451,1451,Gopaldi,Araihazar,ds-3067,up-30670002,,thana_name,23.8057,90.7103,geonames-postal;nuhil-geocode
 po-1460,1460,Rupganj,Rupganj,ds-3067,up-30670068,,thana_name,23.7986,90.5475,geonames-postal;nuhil-geocode
@@ -132,9 +132,9 @@ po-1701,1701,B.R.R,Gazipur Sadar,ds-3033,up-30330030,,thana_name,23.9874,90.4052
 po-1702,1702,Chandna,Gazipur Sadar,ds-3033,up-30330030,,thana_name,23.9874,90.4052,geonames-postal;nuhil-geocode
 po-1703,1703,B.O.F,Gazipur Sadar,ds-3033,up-30330030,,thana_name,23.9874,90.4052,geonames-postal;nuhil-geocode
 po-1704,1704,National University,Gazipur Sadar,ds-3033,up-30330030,,thana_name,23.9874,90.4052,geonames-postal;nuhil-geocode
-po-1710,1710,Monnunagar,Monnunagar,ds-3033,up-30330086,,coordinates,24.0942,90.4858,geonames-postal;nuhil-geocode
-po-1711,1711,Nishat Nagar,Monnunagar,ds-3033,up-30330086,,coordinates,24.0942,90.4858,geonames-postal;nuhil-geocode
-po-1712,1712,Ershad Nagar,Monnunagar,ds-3033,up-30330086,,coordinates,24.0942,90.4858,geonames-postal;nuhil-geocode
+po-1710,1710,Monnunagar,Monnunagar,ds-3033,,,district,24.0942,90.4858,geonames-postal;nuhil-geocode
+po-1711,1711,Nishat Nagar,Monnunagar,ds-3033,,,district,24.0942,90.4858,geonames-postal;nuhil-geocode
+po-1712,1712,Ershad Nagar,Monnunagar,ds-3033,,,district,24.0942,90.4858,geonames-postal;nuhil-geocode
 po-1720,1720,Kaliganj,Kaliganj,ds-3033,up-30330034,,thana_name,23.9230,90.5655,geonames-postal;nuhil-geocode
 po-1721,1721,Pubail,Kaliganj,ds-3033,up-30330034,,thana_name,23.9387,90.4744,geonames-postal;nuhil-geocode
 po-1722,1722,Santanpara,Kaliganj,ds-3033,up-30330034,,thana_name,23.9193,90.6112,geonames-postal;nuhil-geocode
@@ -160,8 +160,8 @@ po-1811,1811,Baliati,Saturia,ds-3056,up-30560070,,thana_name,23.9939,90.0404,geo
 po-1820,1820,Singair,Singari,ds-3056,up-30560082,,thana_name,23.8129,90.1428,geonames-postal;nuhil-geocode
 po-1821,1821,Baira,Singari,ds-3056,up-30560082,,thana_name,23.8206,90.0727,geonames-postal;nuhil-geocode
 po-1822,1822,joymantop,Singari,ds-3056,up-30560082,,thana_name,23.8167,90.1078,geonames-postal;nuhil-geocode
-po-1830,1830,Lechhraganj,Lechhraganj,ds-3056,up-30560022,,coordinates,23.8609,89.9366,geonames-postal;nuhil-geocode
-po-1831,1831,Jhitka,Lechhraganj,ds-3056,up-30560022,,coordinates,23.8609,89.9366,geonames-postal;nuhil-geocode
+po-1830,1830,Lechhraganj,Lechhraganj,ds-3056,,,district,23.8609,89.9366,geonames-postal;nuhil-geocode
+po-1831,1831,Jhitka,Lechhraganj,ds-3056,,,district,23.8609,89.9366,geonames-postal;nuhil-geocode
 po-1840,1840,Gheor,Gheor,ds-3056,up-30560022,,thana_name,23.8609,89.9366,geonames-postal;nuhil-geocode
 po-1850,1850,Shibaloy,Shibloya,ds-3056,up-30560078,,thana_name,23.8178,89.7866,geonames-postal;nuhil-geocode
 po-1851,1851,Aricha,Shibloya,ds-3056,up-30560078,,thana_name,23.8178,89.7866,geonames-postal;nuhil-geocode
@@ -180,7 +180,7 @@ po-1913,1913,Elasin,Delduar,ds-3093,up-30930023,,thana_name,24.0039,89.9928,geon
 po-1914,1914,Hinga Nagar,Delduar,ds-3093,up-30930023,,thana_name,24.0039,89.9928,geonames-postal;nuhil-geocode
 po-1915,1915,Lowhati,Delduar,ds-3093,up-30930023,,thana_name,24.0039,89.9928,geonames-postal;nuhil-geocode
 po-1920,1920,Basail,Basail,ds-3093,up-30930009,,thana_name,24.2857,90.0003,geonames-postal;nuhil-geocode
-po-1930,1930,Kashkawlia,Kashkaolia,ds-3093,up-30930076,,coordinates,24.0578,89.8770,geonames-postal;nuhil-geocode
+po-1930,1930,Kashkawlia,Kashkaolia,ds-3093,,,district,24.0578,89.8770,geonames-postal;nuhil-geocode
 po-1936,1936,Nagarpur,Nagarpur,ds-3093,up-30930076,,thana_name,24.0578,89.8770,geonames-postal;nuhil-geocode
 po-1937,1937,Dhuburia,Nagarpur,ds-3093,up-30930076,,thana_name,24.0578,89.8770,geonames-postal;nuhil-geocode
 po-1938,1938,Salimabad,Nagarpur,ds-3093,up-30930076,,thana_name,24.0578,89.8770,geonames-postal;nuhil-geocode
@@ -231,12 +231,12 @@ po-2052,2052,Bausee,Shorishabari,ds-4539,up-45390085,,thana_name,24.7199,89.7987
 po-2053,2053,Jagannath Ghat,Shorishabari,ds-4539,up-45390085,,thana_name,24.7199,89.7987,geonames-postal;nuhil-geocode
 po-2054,2054,Pingna,Shorishabari,ds-4539,up-45390085,,thana_name,24.6151,89.8080,geonames-postal;nuhil-geocode
 po-2055,2055,Jamuna Sar Karkhana,Shorishabari,ds-4539,up-45390085,,thana_name,24.7199,89.7987,geonames-postal;nuhil-geocode
-po-2100,2100,Sherpur Shadar,Sherpur Shadar,ds-4589,up-45890037,,coordinates,25.0929,90.0827,geonames-postal;nuhil-geocode
+po-2100,2100,Sherpur Shadar,Sherpur Shadar,ds-4589,,,district,25.0929,90.0827,geonames-postal;nuhil-geocode
 po-2110,2110,Nalitabari,Nalitabari,ds-4589,up-45890070,,thana_name,25.0833,90.0195,geonames-postal;nuhil-geocode
 po-2111,2111,Hatibandha,Nalitabari,ds-4589,up-45890070,,thana_name,25.1311,90.0666,geonames-postal;nuhil-geocode
 po-2120,2120,Jhinaigati,Jhinaigati,ds-4589,up-45890037,,thana_name,25.1856,90.0668,geonames-postal;nuhil-geocode
 po-2130,2130,Shribardi,Shribardi,ds-4589,up-45890090,,thana_name,25.0929,90.0827,geonames-postal;nuhil-geocode
-po-2140,2140,Bakshigonj,Bakshigonj,ds-4589,up-45890037,,coordinates,25.0929,90.0827,geonames-postal;nuhil-geocode
+po-2140,2140,Bakshigonj,Bakshigonj,ds-4589,,,district,25.0929,90.0827,geonames-postal;nuhil-geocode
 po-2150,2150,Nakla,Nakla,ds-4589,up-45890067,,thana_name,24.9714,90.1778,geonames-postal;nuhil-geocode
 po-2151,2151,Gonopaddi,Nakla,ds-4589,up-45890067,,thana_name,24.9714,90.1778,geonames-postal;nuhil-geocode
 po-2200,2200,Mymensingh Sadar,Mymensingh Sadar,ds-4561,up-45610052,,thana_name,24.7192,90.6501,geonames-postal;nuhil-geocode
@@ -298,12 +298,12 @@ po-2411,2411,Shamgonj,Purbadhola,ds-4572,up-45720083,,thana_name,25.0867,90.5119
 po-2412,2412,Jaria Jhanjhail,Purbadhola,ds-4572,up-45720083,,thana_name,25.0867,90.5119,geonames-postal;nuhil-geocode
 po-2416,2416,Dhobaura,Dhobaura,ds-4572,,,district,25.0867,90.5119,geonames-postal;nuhil-geocode
 po-2417,2417,Sakoai,Dhobaura,ds-4572,,,district,25.0867,90.5119,geonames-postal;nuhil-geocode
-po-2420,2420,Susnng Durgapur,Susung Durgapur,ds-4572,up-45720009,,coordinates,24.8644,90.8339,geonames-postal;nuhil-geocode
+po-2420,2420,Susnng Durgapur,Susung Durgapur,ds-4572,,,district,24.8644,90.8339,geonames-postal;nuhil-geocode
 po-2430,2430,Kalmakanda,Kalmakanda,ds-4572,up-45720040,,thana_name,25.0011,90.8077,geonames-postal;nuhil-geocode
 po-2440,2440,Barhatta,Barhatta,ds-4572,up-45720009,,thana_name,24.8984,90.8865,geonames-postal;nuhil-geocode
 po-2446,2446,Mohanganj,Mohanganj,ds-4572,up-45720063,,thana_name,24.8756,90.9777,geonames-postal;nuhil-geocode
-po-2450,2450,Dharampasha,Dharmapasha,ds-4572,up-45720009,,coordinates,24.8644,90.8339,geonames-postal;nuhil-geocode
-po-2456,2456,Moddoynagar,Moddhynagar,ds-4572,up-45720009,,coordinates,24.8644,90.8339,geonames-postal;nuhil-geocode
+po-2450,2450,Dharampasha,Dharmapasha,ds-4572,,,district,24.8644,90.8339,geonames-postal;nuhil-geocode
+po-2456,2456,Moddoynagar,Moddhynagar,ds-4572,,,district,24.8644,90.8339,geonames-postal;nuhil-geocode
 po-2460,2460,Khaliajhri,Khaliajuri,ds-4572,up-45720038,,thana_name,24.8644,90.8339,geonames-postal;nuhil-geocode
 po-2462,2462,Shaldigha,Khaliajuri,ds-4572,up-45720038,,thana_name,24.8644,90.8339,geonames-postal;nuhil-geocode
 po-2470,2470,Atpara,Atpara,ds-4572,up-45720004,,thana_name,24.8112,90.8616,geonames-postal;nuhil-geocode
@@ -315,9 +315,9 @@ po-3002,3002,Patharia,Sunamganj Sadar,ds-6090,up-60900089,,thana_name,24.9212,91
 po-3010,3010,Bishamsapur,Bishamsarpur,ds-6090,up-60900018,,thana_name,24.9086,91.5303,geonames-postal;nuhil-geocode
 po-3020,3020,Sachna,Sachna,ds-6090,up-60900050,,coordinates,25.0097,91.2356,geonames-postal;nuhil-geocode
 po-3030,3030,Tahirpur,Tahirpur,ds-6090,up-60900092,,thana_name,24.9086,91.5303,geonames-postal;nuhil-geocode
-po-3040,3040,Dhirai Chandpur,Dhirai Chandpur,ds-6090,up-60900023,,coordinates,24.9086,91.5303,geonames-postal;nuhil-geocode
-po-3041,3041,Jagdal,Dhirai Chandpur,ds-6090,up-60900023,,coordinates,24.9086,91.5303,geonames-postal;nuhil-geocode
-po-3050,3050,Ghungiar,Ghungiar,ds-6090,up-60900023,,coordinates,24.9086,91.5303,geonames-postal;nuhil-geocode
+po-3040,3040,Dhirai Chandpur,Dhirai Chandpur,ds-6090,,,district,24.9086,91.5303,geonames-postal;nuhil-geocode
+po-3041,3041,Jagdal,Dhirai Chandpur,ds-6090,,,district,24.9086,91.5303,geonames-postal;nuhil-geocode
+po-3050,3050,Ghungiar,Ghungiar,ds-6090,,,district,24.9086,91.5303,geonames-postal;nuhil-geocode
 po-3060,3060,Jagnnathpur,Jagnnathpur,ds-6090,up-60900047,,thana_name,24.9086,91.5303,geonames-postal;nuhil-geocode
 po-3061,3061,Syedpur,Jagnnathpur,ds-6090,up-60900047,,thana_name,24.9086,91.5303,geonames-postal;nuhil-geocode
 po-3062,3062,Atuajan,Jagnnathpur,ds-6090,up-60900047,,thana_name,24.9086,91.5303,geonames-postal;nuhil-geocode
@@ -370,12 +370,12 @@ po-3150,3150,Goainhat,Goainhat,ds-6091,up-60910041,,thana_name,24.7809,91.8772,g
 po-3151,3151,Jaflong,Goainhat,ds-6091,up-60910041,,thana_name,24.7809,91.8772,geonames-postal;nuhil-geocode
 po-3152,3152,Chiknagul,Goainhat,ds-6091,up-60910041,,thana_name,24.7809,91.8772,geonames-postal;nuhil-geocode
 po-3156,3156,Jainthapur,Jaintapur,ds-6091,up-60910053,,thana_name,24.7809,91.8772,geonames-postal;nuhil-geocode
-po-3160,3160,Gopalgannj,Gopalganj,ds-6091,up-60910031,,coordinates,24.7809,91.8772,geonames-postal;nuhil-geocode
-po-3161,3161,Dhaka Dakkhin,Gopalganj,ds-6091,up-60910031,,coordinates,24.7809,91.8772,geonames-postal;nuhil-geocode
-po-3162,3162,Dakkhin Bhadashore,Gopalganj,ds-6091,up-60910031,,coordinates,24.7809,91.8772,geonames-postal;nuhil-geocode
-po-3163,3163,Ranaping,Gopalganj,ds-6091,up-60910031,,coordinates,24.7809,91.8772,geonames-postal;nuhil-geocode
-po-3164,3164,banigram,Gopalganj,ds-6091,up-60910031,,coordinates,24.7809,91.8772,geonames-postal;nuhil-geocode
-po-3165,3165,Chandanpur,Gopalganj,ds-6091,up-60910031,,coordinates,24.7809,91.8772,geonames-postal;nuhil-geocode
+po-3160,3160,Gopalgannj,Gopalganj,ds-6091,,,district,24.7809,91.8772,geonames-postal;nuhil-geocode
+po-3161,3161,Dhaka Dakkhin,Gopalganj,ds-6091,,,district,24.7809,91.8772,geonames-postal;nuhil-geocode
+po-3162,3162,Dakkhin Bhadashore,Gopalganj,ds-6091,,,district,24.7809,91.8772,geonames-postal;nuhil-geocode
+po-3163,3163,Ranaping,Gopalganj,ds-6091,,,district,24.7809,91.8772,geonames-postal;nuhil-geocode
+po-3164,3164,banigram,Gopalganj,ds-6091,,,district,24.7809,91.8772,geonames-postal;nuhil-geocode
+po-3165,3165,Chandanpur,Gopalganj,ds-6091,,,district,24.7809,91.8772,geonames-postal;nuhil-geocode
 po-3170,3170,Bianibazar,Bianibazar,ds-6091,up-60910017,,thana_name,24.8333,92.1083,geonames-postal;nuhil-geocode
 po-3171,3171,jaldup,Bianibazar,ds-6091,up-60910017,,thana_name,24.8333,92.1083,geonames-postal;nuhil-geocode
 po-3172,3172,Mathiura,Bianibazar,ds-6091,up-60910017,,thana_name,24.8167,92.1167,geonames-postal;nuhil-geocode
@@ -425,8 +425,8 @@ po-3330,3330,Madhabpur,Madhabpur,ds-6036,up-60360071,,thana_name,24.1004,91.2951
 po-3331,3331,Itakhola,Madhabpur,ds-6036,up-60360071,,thana_name,24.1500,91.3667,geonames-postal;nuhil-geocode
 po-3332,3332,Shahajibazar,Madhabpur,ds-6036,up-60360071,,thana_name,24.1252,91.3309,geonames-postal;nuhil-geocode
 po-3333,3333,Saihamnagar,Madhabpur,ds-6036,up-60360071,,thana_name,24.1252,91.3309,geonames-postal;nuhil-geocode
-po-3340,3340,Kalauk,Kalauk,ds-6036,up-60360044,,coordinates,24.3613,91.4365,geonames-postal;nuhil-geocode
-po-3341,3341,Lakhai,Kalauk,ds-6036,up-60360044,,coordinates,24.3613,91.4365,geonames-postal;nuhil-geocode
+po-3340,3340,Kalauk,Kalauk,ds-6036,,,district,24.3613,91.4365,geonames-postal;nuhil-geocode
+po-3341,3341,Lakhai,Kalauk,ds-6036,,,district,24.3613,91.4365,geonames-postal;nuhil-geocode
 po-3350,3350,Baniachang,Baniachang,ds-6036,up-60360011,,thana_name,24.5186,91.3579,geonames-postal;nuhil-geocode
 po-3351,3351,Jatrapasha,Baniachang,ds-6036,up-60360011,,thana_name,24.5186,91.3579,geonames-postal;nuhil-geocode
 po-3352,3352,Kadirganj,Baniachang,ds-6036,up-60360011,,thana_name,24.5186,91.3579,geonames-postal;nuhil-geocode
@@ -464,11 +464,11 @@ po-3461,3461,Kuti,Kasba,ds-2012,up-20120063,,thana_name,23.7950,91.1158,geonames
 po-3462,3462,Chandidar,Kasba,ds-2012,up-20120063,,thana_name,23.8014,91.1468,geonames-postal;nuhil-geocode
 po-3463,3463,Chargachh,Kasba,ds-2012,up-20120063,,thana_name,23.8014,91.1468,geonames-postal;nuhil-geocode
 po-3464,3464,Gopinathpur,Kasba,ds-2012,up-20120063,,thana_name,23.7943,91.1830,geonames-postal;nuhil-geocode
-po-3500,3500,Comilla Sadar,Comilla Sadar,ds-2019,up-20190009,,coordinates,23.3484,91.0583,geonames-postal;nuhil-geocode
-po-3501,3501,Comilla Contoment,Comilla Sadar,ds-2019,up-20190009,,coordinates,23.3484,91.0583,geonames-postal;nuhil-geocode
-po-3502,3502,Halimanagar,Comilla Sadar,ds-2019,up-20190009,,coordinates,23.3484,91.0583,geonames-postal;nuhil-geocode
-po-3503,3503,Courtbari,Comilla Sadar,ds-2019,up-20190009,,coordinates,23.3484,91.0583,geonames-postal;nuhil-geocode
-po-3504,3504,Suaganj,Comilla Sadar,ds-2019,up-20190009,,coordinates,23.3484,91.0583,geonames-postal;nuhil-geocode
+po-3500,3500,Comilla Sadar,Comilla Sadar,ds-2019,up-20190067,,thana_name,23.3484,91.0583,geonames-postal;nuhil-geocode
+po-3501,3501,Comilla Contoment,Comilla Sadar,ds-2019,up-20190067,,thana_name,23.3484,91.0583,geonames-postal;nuhil-geocode
+po-3502,3502,Halimanagar,Comilla Sadar,ds-2019,up-20190067,,thana_name,23.3484,91.0583,geonames-postal;nuhil-geocode
+po-3503,3503,Courtbari,Comilla Sadar,ds-2019,up-20190067,,thana_name,23.3484,91.0583,geonames-postal;nuhil-geocode
+po-3504,3504,Suaganj,Comilla Sadar,ds-2019,up-20190067,,thana_name,23.3484,91.0583,geonames-postal;nuhil-geocode
 po-3510,3510,Chandia,Chandina,ds-2019,up-20190027,,thana_name,23.5390,90.7511,geonames-postal;nuhil-geocode
 po-3511,3511,Madhaiabazar,Chandina,ds-2019,up-20190027,,thana_name,23.5390,90.7511,geonames-postal;nuhil-geocode
 po-3516,3516,Daudkandi,Daudkandi,ds-2019,up-20190036,,thana_name,23.5355,90.7126,geonames-postal;nuhil-geocode
@@ -587,8 +587,8 @@ po-3844,3844,Joyag,Begumganj,ds-2075,up-20750007,,thana_name,23.0802,91.0050,geo
 po-3845,3845,Thanar Hat,Begumganj,ds-2075,up-20750007,,thana_name,23.0114,91.0878,geonames-postal;nuhil-geocode
 po-3847,3847,Amisha Para,Begumganj,ds-2075,up-20750007,,thana_name,23.0114,91.0878,geonames-postal;nuhil-geocode
 po-3848,3848,Durgapur,Begumganj,ds-2075,up-20750007,,thana_name,22.9425,91.1706,geonames-postal;nuhil-geocode
-po-3850,3850,Basur Hat,Basurhat,ds-2075,up-20750083,,coordinates,22.9907,91.1283,geonames-postal;nuhil-geocode
-po-3851,3851,Charhajari,Basurhat,ds-2075,up-20750083,,coordinates,22.9907,91.1283,geonames-postal;nuhil-geocode
+po-3850,3850,Basur Hat,Basurhat,ds-2075,,,district,22.9907,91.1283,geonames-postal;nuhil-geocode
+po-3851,3851,Charhajari,Basurhat,ds-2075,,,district,22.9907,91.1283,geonames-postal;nuhil-geocode
 po-3860,3860,Senbag,Senbag,ds-2075,up-20750080,,thana_name,22.9910,91.2334,geonames-postal;nuhil-geocode
 po-3861,3861,Kallyandi,Senbag,ds-2075,up-20750080,,thana_name,22.9910,91.2334,geonames-postal;nuhil-geocode
 po-3862,3862,Beezbag,Senbag,ds-2075,up-20750080,,thana_name,22.9910,91.2334,geonames-postal;nuhil-geocode
@@ -716,15 +716,15 @@ po-4371,4371,Budhpara,Patiya,ds-2015,up-20150061,,thana_name,22.2737,91.9145,geo
 po-4376,4376,Anowara,Anawara,ds-2015,up-20150004,,thana_name,22.2433,91.8800,geonames-postal;nuhil-geocode
 po-4377,4377,Paroikora,Anawara,ds-2015,up-20150004,,thana_name,22.2451,91.8821,geonames-postal;nuhil-geocode
 po-4378,4378,Battali,Anawara,ds-2015,up-20150004,,thana_name,22.2183,91.8517,geonames-postal;nuhil-geocode
-po-4380,4380,East Joara,East Joara,ds-2015,up-20150082,,coordinates,22.1201,92.0614,geonames-postal;nuhil-geocode
-po-4381,4381,Gachbaria,East Joara,ds-2015,up-20150082,,coordinates,22.1201,92.0614,geonames-postal;nuhil-geocode
+po-4380,4380,East Joara,East Joara,ds-2015,,,district,22.1201,92.0614,geonames-postal;nuhil-geocode
+po-4381,4381,Gachbaria,East Joara,ds-2015,,,district,22.1201,92.0614,geonames-postal;nuhil-geocode
 po-4382,4382,Dohazari,East Joara,ds-2015,up-20150018,,coordinates,22.1639,92.0733,geonames-postal;nuhil-geocode
-po-4383,4383,Barma,East Joara,ds-2015,up-20150082,,coordinates,22.1201,92.0614,geonames-postal;nuhil-geocode
+po-4383,4383,Barma,East Joara,ds-2015,,,district,22.1201,92.0614,geonames-postal;nuhil-geocode
 po-4386,4386,Satkania,Satkania,ds-2015,up-20150082,,thana_name,22.0764,92.0496,geonames-postal;nuhil-geocode
 po-4387,4387,Baitul Ijjat,Satkania,ds-2015,up-20150082,,thana_name,22.1201,92.0614,geonames-postal;nuhil-geocode
 po-4388,4388,Bazalia,Satkania,ds-2015,up-20150082,,thana_name,22.1201,92.0614,geonames-postal;nuhil-geocode
 po-4390,4390,Jaldi,Jaldi,ds-2015,up-20150008,,coordinates,22.0086,91.9869,geonames-postal;nuhil-geocode
-po-4391,4391,Khan Bahadur,Jaldi,ds-2015,up-20150082,,coordinates,22.0580,92.0091,geonames-postal;nuhil-geocode
+po-4391,4391,Khan Bahadur,Jaldi,ds-2015,,,district,22.0580,92.0091,geonames-postal;nuhil-geocode
 po-4392,4392,Gunagari,Jaldi,ds-2015,up-20150008,,coordinates,22.0915,91.9246,geonames-postal;nuhil-geocode
 po-4393,4393,Banigram,Jaldi,ds-2015,up-20150008,,coordinates,22.1251,91.9179,geonames-postal;nuhil-geocode
 po-4396,4396,Lohagara,Lohagara,ds-2015,up-20150047,,thana_name,22.0112,92.1009,geonames-postal;nuhil-geocode
@@ -734,13 +734,13 @@ po-4400,4400,Khagrachari Sadar,Khagrachari Sadar,ds-2046,up-20460049,,thana_name
 po-4410,4410,Panchhari,Panchhari,ds-2046,up-20460077,,thana_name,23.0222,91.9808,geonames-postal;nuhil-geocode
 po-4420,4420,Diginala,Diginala,ds-2046,up-20460043,,thana_name,23.0222,91.9808,geonames-postal;nuhil-geocode
 po-4430,4430,Mahalchhari,Mahalchhari,ds-2046,up-20460065,,thana_name,22.9352,92.0486,geonames-postal;nuhil-geocode
-po-4440,4440,Ramghar Head Office,Ramghar Head Office,ds-2046,up-20460047,,coordinates,23.0222,91.9808,geonames-postal;nuhil-geocode
+po-4440,4440,Ramghar Head Office,Ramghar Head Office,ds-2046,,,district,23.0222,91.9808,geonames-postal;nuhil-geocode
 po-4450,4450,Matiranga,Matiranga,ds-2046,up-20460070,,thana_name,23.1219,91.8767,geonames-postal;nuhil-geocode
 po-4460,4460,Manikchhari,Manikchhari,ds-2046,up-20460067,,thana_name,23.0093,92.0172,geonames-postal;nuhil-geocode
-po-4470,4470,Laxmichhari,Laxmichhari,ds-2046,up-20460047,,coordinates,23.0222,91.9808,geonames-postal;nuhil-geocode
+po-4470,4470,Laxmichhari,Laxmichhari,ds-2046,,,district,23.0222,91.9808,geonames-postal;nuhil-geocode
 po-4500,4500,Rangamati Sadar,Rangamati Sadar,ds-2084,up-20840087,,thana_name,22.4934,92.2359,geonames-postal;nuhil-geocode
-po-4510,4510,Kalampati,Kalampati,ds-2084,up-20840036,,coordinates,22.4934,92.2359,geonames-postal;nuhil-geocode
-po-4511,4511,Betbunia,Kalampati,ds-2084,up-20840036,,coordinates,22.4934,92.2359,geonames-postal;nuhil-geocode
+po-4510,4510,Kalampati,Kalampati,ds-2084,,,district,22.4934,92.2359,geonames-postal;nuhil-geocode
+po-4511,4511,Betbunia,Kalampati,ds-2084,,,district,22.4934,92.2359,geonames-postal;nuhil-geocode
 po-4520,4520,Nanichhar,Naniachhar,ds-2084,up-20840075,,thana_name,22.4934,92.2359,geonames-postal;nuhil-geocode
 po-4530,4530,Kaptai,kaptai,ds-2084,up-20840036,,thana_name,22.4942,92.2209,geonames-postal;nuhil-geocode
 po-4531,4531,Chandraghona,kaptai,ds-2084,up-20840036,,thana_name,22.4752,92.1417,geonames-postal;nuhil-geocode
@@ -750,25 +750,25 @@ po-4540,4540,Rajsthali,Rajsthali,ds-2084,up-20840078,,thana_name,22.4934,92.2359
 po-4550,4550,Bilaichhari,Bilaichhari,ds-2084,up-20840029,,thana_name,22.5108,92.3452,geonames-postal;nuhil-geocode
 po-4560,4560,Jarachhari,Jarachhari,ds-2084,up-20840047,,thana_name,22.4934,92.2359,geonames-postal;nuhil-geocode
 po-4570,4570,Barakal,Barakal,ds-2084,up-20840021,,thana_name,22.4934,92.2359,geonames-postal;nuhil-geocode
-po-4580,4580,Longachh,Longachh,ds-2084,up-20840036,,coordinates,22.4934,92.2359,geonames-postal;nuhil-geocode
-po-4590,4590,Marishya,Marishya,ds-2084,up-20840036,,coordinates,22.4934,92.2359,geonames-postal;nuhil-geocode
+po-4580,4580,Longachh,Longachh,ds-2084,,,district,22.4934,92.2359,geonames-postal;nuhil-geocode
+po-4590,4590,Marishya,Marishya,ds-2084,,,district,22.4934,92.2359,geonames-postal;nuhil-geocode
 po-4600,4600,Bandarban Sadar,Bandarban Sadar,ds-2003,up-20030014,,thana_name,21.8390,92.3415,geonames-postal;nuhil-geocode
 po-4610,4610,Roanchhari,Roanchhari,ds-2003,up-20030089,,thana_name,21.8390,92.3415,geonames-postal;nuhil-geocode
 po-4620,4620,Ruma,Ruma,ds-2003,up-20030091,,thana_name,22.0492,92.4093,geonames-postal;nuhil-geocode
 po-4630,4630,Thanchi,Thanchi,ds-2003,up-20030095,,thana_name,21.8390,92.3415,geonames-postal;nuhil-geocode
 po-4641,4641,Lama,Thanchi,ds-2003,up-20030095,,thana_name,21.7744,92.2191,geonames-postal;nuhil-geocode
 po-4650,4650,Alikadam,Alikadam,ds-2003,up-20030004,,thana_name,21.6934,92.3963,geonames-postal;nuhil-geocode
-po-4660,4660,Naikhong,Naikhong,ds-2003,up-20030051,,coordinates,21.8390,92.3415,geonames-postal;nuhil-geocode
+po-4660,4660,Naikhong,Naikhong,ds-2003,,,district,21.8390,92.3415,geonames-postal;nuhil-geocode
 po-4700,4700,Coxs Bazar Sadar,Coxs Bazar Sadar,ds-2022,up-20220024,,thana_name,21.4397,92.0096,geonames-postal;nuhil-geocode
 po-4701,4701,Zhilanja,Coxs Bazar Sadar,ds-2022,up-20220024,,thana_name,21.4397,92.0096,geonames-postal;nuhil-geocode
 po-4702,4702,Eidga,Coxs Bazar Sadar,ds-2022,up-20220024,,thana_name,21.4397,92.0096,geonames-postal;nuhil-geocode
-po-4710,4710,Gorakghat,Gorakghat,ds-2022,up-20220066,,coordinates,21.3576,92.0807,geonames-postal;nuhil-geocode
+po-4710,4710,Gorakghat,Gorakghat,ds-2022,,,district,21.3576,92.0807,geonames-postal;nuhil-geocode
 po-4720,4720,Kutubdia,Kutubdia,ds-2022,up-20220045,,thana_name,21.8160,91.8523,geonames-postal;nuhil-geocode
 po-4730,4730,Ramu,Ramu,ds-2022,up-20220066,,thana_name,21.4290,92.1062,geonames-postal;nuhil-geocode
-po-4740,4740,Chiringga,Chiringga,ds-2022,up-20220066,,coordinates,21.3576,92.0807,geonames-postal;nuhil-geocode
-po-4741,4741,Chiringga S.O,Chiringga,ds-2022,up-20220066,,coordinates,21.3576,92.0807,geonames-postal;nuhil-geocode
-po-4742,4742,Badarkali,Chiringga,ds-2022,up-20220066,,coordinates,21.3576,92.0807,geonames-postal;nuhil-geocode
-po-4743,4743,Malumghat,Chiringga,ds-2022,up-20220066,,coordinates,21.3576,92.0807,geonames-postal;nuhil-geocode
+po-4740,4740,Chiringga,Chiringga,ds-2022,,,district,21.3576,92.0807,geonames-postal;nuhil-geocode
+po-4741,4741,Chiringga S.O,Chiringga,ds-2022,,,district,21.3576,92.0807,geonames-postal;nuhil-geocode
+po-4742,4742,Badarkali,Chiringga,ds-2022,,,district,21.3576,92.0807,geonames-postal;nuhil-geocode
+po-4743,4743,Malumghat,Chiringga,ds-2022,,,district,21.3576,92.0807,geonames-postal;nuhil-geocode
 po-4750,4750,Ukhia,Ukhia,ds-2022,up-20220094,,thana_name,21.2450,92.1375,geonames-postal;nuhil-geocode
 po-4760,4760,Teknaf,Teknaf,ds-2022,up-20220090,,thana_name,20.8583,92.2977,geonames-postal;nuhil-geocode
 po-4761,4761,Hnila,Teknaf,ds-2022,up-20220090,,thana_name,20.8583,92.2977,geonames-postal;nuhil-geocode
@@ -802,7 +802,7 @@ po-5241,5241,Ranirbandar,Chrirbandar,ds-5527,up-55270030,,thana_name,25.5223,88.
 po-5250,5250,Parbatipur,Parbatipur,ds-5527,up-55270077,,thana_name,25.6637,88.9309,geonames-postal;nuhil-geocode
 po-5260,5260,Phulbari,Phulbari,ds-5527,up-55270038,,thana_name,25.4998,88.9543,geonames-postal;nuhil-geocode
 po-5266,5266,Birampur,Birampur,ds-5527,up-55270010,,thana_name,25.3891,88.9933,geonames-postal;nuhil-geocode
-po-5270,5270,Bangla Hili,Bangla Hili,ds-5527,up-55270038,,coordinates,25.5223,88.9504,geonames-postal;nuhil-geocode
+po-5270,5270,Bangla Hili,Bangla Hili,ds-5527,,,district,25.5223,88.9504,geonames-postal;nuhil-geocode
 po-5280,5280,Nababganj,Nababganj,ds-5527,up-55270069,,thana_name,25.3824,89.0797,geonames-postal;nuhil-geocode
 po-5281,5281,Daudpur,Nababganj,ds-5527,up-55270069,,thana_name,25.4020,89.1115,geonames-postal;nuhil-geocode
 po-5282,5282,Gopalpur,Nababganj,ds-5527,up-55270069,,thana_name,25.3627,89.0479,geonames-postal;nuhil-geocode
@@ -863,8 +863,8 @@ po-5721,5721,Bamandanga,Sundarganj,ds-5532,up-55320091,,thana_name,25.5350,89.44
 po-5730,5730,Palashbari,Palashbari,ds-5532,up-55320067,,thana_name,25.2821,89.3530,geonames-postal;nuhil-geocode
 po-5740,5740,Gobindhaganj,Gobindaganj,ds-5532,up-55320030,,thana_name,25.4323,89.4875,geonames-postal;nuhil-geocode
 po-5741,5741,Mahimaganj,Gobindaganj,ds-5532,up-55320030,,thana_name,25.4323,89.4875,geonames-postal;nuhil-geocode
-po-5750,5750,Bonarpara,Bonarpara,ds-5532,up-55320082,,coordinates,25.4323,89.4875,geonames-postal;nuhil-geocode
-po-5751,5751,saghata,Bonarpara,ds-5532,up-55320082,,coordinates,25.4323,89.4875,geonames-postal;nuhil-geocode
+po-5750,5750,Bonarpara,Bonarpara,ds-5532,,,district,25.4323,89.4875,geonames-postal;nuhil-geocode
+po-5751,5751,saghata,Bonarpara,ds-5532,,,district,25.4323,89.4875,geonames-postal;nuhil-geocode
 po-5760,5760,Phulchhari,Phulchhari,ds-5532,up-55320021,,thana_name,25.1721,89.5866,geonames-postal;nuhil-geocode
 po-5761,5761,Bharatkhali,Phulchhari,ds-5532,up-55320021,,thana_name,25.1721,89.5866,geonames-postal;nuhil-geocode
 po-5800,5800,Bogra Sadar,Bogra Sadar,ds-5010,up-50100020,,thana_name,24.8060,89.3138,geonames-postal;nuhil-geocode
@@ -905,7 +905,7 @@ po-6206,6206,Binodpur Bazar,Rajshahi Sadar,ds-5081,,,district,24.7514,88.3819,ge
 po-6210,6210,Lalitganj,Lalitganj,ds-5081,,,district,24.4067,89.1145,geonames-postal;nuhil-geocode
 po-6211,6211,Rajshahi Sugar Mills,Lalitganj,ds-5081,,,district,24.4067,89.1145,geonames-postal;nuhil-geocode
 po-6212,6212,Shyampur,Lalitganj,ds-5081,,,district,24.4067,89.1145,geonames-postal;nuhil-geocode
-po-6220,6220,Khodmohanpur,Khod Mohanpur,ds-5081,up-50810031,,coordinates,24.4461,88.7166,geonames-postal;nuhil-geocode
+po-6220,6220,Khodmohanpur,Khod Mohanpur,ds-5081,,,district,24.4461,88.7166,geonames-postal;nuhil-geocode
 po-6230,6230,Tanor,Tanor,ds-5081,up-50810094,,thana_name,24.5909,88.5778,geonames-postal;nuhil-geocode
 po-6240,6240,Durgapur,Durgapur,ds-5081,up-50810031,,thana_name,24.4466,88.7636,geonames-postal;nuhil-geocode
 po-6250,6250,Bhabaniganj,Bhabaniganj,ds-5081,up-50810012,,coordinates,24.5837,88.8216,geonames-postal;nuhil-geocode
@@ -923,17 +923,17 @@ po-6302,6302,Ramchandrapur,Chapinawabganj Sadar,ds-5070,up-50700066,,thana_name,
 po-6303,6303,Amnura,Chapinawabganj Sadar,ds-5070,up-50700066,,thana_name,24.6194,88.4030,geonames-postal;nuhil-geocode
 po-6310,6310,Nachol,Nachol,ds-5070,up-50700056,,thana_name,24.7303,88.4203,geonames-postal;nuhil-geocode
 po-6311,6311,Mandumala,Nachol,ds-5070,up-50700056,,thana_name,24.7303,88.4203,geonames-postal;nuhil-geocode
-po-6320,6320,Rohanpur,Rohanpur,ds-5070,up-50700066,,coordinates,24.6962,88.2995,geonames-postal;nuhil-geocode
-po-6321,6321,Gomashtapur,Rohanpur,ds-5070,up-50700066,,coordinates,24.6962,88.2995,geonames-postal;nuhil-geocode
+po-6320,6320,Rohanpur,Rohanpur,ds-5070,,,district,24.6962,88.2995,geonames-postal;nuhil-geocode
+po-6321,6321,Gomashtapur,Rohanpur,ds-5070,,,district,24.6962,88.2995,geonames-postal;nuhil-geocode
 po-6330,6330,Bholahat,Bholahat,ds-5070,up-50700018,,thana_name,24.9530,88.1957,geonames-postal;nuhil-geocode
-po-6340,6340,Shibganj U.P.O,Shibganj U.P.O,ds-5070,up-50700066,,coordinates,24.6962,88.2995,geonames-postal;nuhil-geocode
-po-6341,6341,Kansart,Shibganj U.P.O,ds-5070,up-50700066,,coordinates,24.6962,88.2995,geonames-postal;nuhil-geocode
-po-6342,6342,Manaksha,Shibganj U.P.O,ds-5070,up-50700066,,coordinates,24.6962,88.2995,geonames-postal;nuhil-geocode
+po-6340,6340,Shibganj U.P.O,Shibganj U.P.O,ds-5070,up-50700088,,thana_name,24.6962,88.2995,geonames-postal;nuhil-geocode
+po-6341,6341,Kansart,Shibganj U.P.O,ds-5070,up-50700088,,thana_name,24.6962,88.2995,geonames-postal;nuhil-geocode
+po-6342,6342,Manaksha,Shibganj U.P.O,ds-5070,up-50700088,,thana_name,24.6962,88.2995,geonames-postal;nuhil-geocode
 po-6400,6400,Natore Sadar,Natore Sadar,ds-5069,up-50690063,,thana_name,24.3519,89.0462,geonames-postal;nuhil-geocode
 po-6401,6401,Digapatia,Natore Sadar,ds-5069,up-50690063,,thana_name,24.3519,89.0462,geonames-postal;nuhil-geocode
 po-6402,6402,Baiddyabal Gharia,Natore Sadar,ds-5069,up-50690063,,thana_name,24.3519,89.0462,geonames-postal;nuhil-geocode
 po-6403,6403,Madhnagar,Natore Sadar,ds-5069,up-50690063,,thana_name,24.3519,89.0462,geonames-postal;nuhil-geocode
-po-6410,6410,Laxman,Laxman,ds-5069,up-50690063,,coordinates,24.3519,89.0462,geonames-postal;nuhil-geocode
+po-6410,6410,Laxman,Laxman,ds-5069,,,district,24.3519,89.0462,geonames-postal;nuhil-geocode
 po-6420,6420,Gopalpur U.P.O,Gopalpur UPO,ds-5069,up-50690044,,coordinates,24.2581,88.9859,geonames-postal;nuhil-geocode
 po-6421,6421,Lalpur S.O,Gopalpur UPO,ds-5069,up-50690044,,coordinates,24.2581,88.9859,geonames-postal;nuhil-geocode
 po-6422,6422,Abdulpur,Gopalpur UPO,ds-5069,up-50690044,,coordinates,24.2581,88.9859,geonames-postal;nuhil-geocode
@@ -958,19 +958,19 @@ po-6570,6570,Badalgachhi,Badalgachhi,ds-5064,up-50640006,,thana_name,24.9678,88.
 po-6580,6580,Dhamuirhat,Dhamuirhat,ds-5064,up-50640028,,thana_name,24.9317,88.6882,geonames-postal;nuhil-geocode
 po-6590,6590,Raninagar,Raninagar,ds-5064,up-50640085,,thana_name,24.7398,88.9639,geonames-postal;nuhil-geocode
 po-6591,6591,Kashimpur,Raninagar,ds-5064,up-50640085,,thana_name,24.7398,88.9639,geonames-postal;nuhil-geocode
-po-6596,6596,Ahsanganj,Ahsanganj,ds-5064,up-50640085,,coordinates,24.7398,88.9639,geonames-postal;nuhil-geocode
-po-6597,6597,Bandai,Ahsanganj,ds-5064,up-50640085,,coordinates,24.7398,88.9639,geonames-postal;nuhil-geocode
+po-6596,6596,Ahsanganj,Ahsanganj,ds-5064,,,district,24.7398,88.9639,geonames-postal;nuhil-geocode
+po-6597,6597,Bandai,Ahsanganj,ds-5064,,,district,24.7398,88.9639,geonames-postal;nuhil-geocode
 po-6600,6600,Pabna Sadar,Pabna Sadar,ds-5076,up-50760055,,thana_name,24.0034,89.2493,geonames-postal;nuhil-geocode
 po-6601,6601,Kaliko Cotton Mills,Pabna Sadar,ds-5076,up-50760055,,thana_name,24.0034,89.2493,geonames-postal;nuhil-geocode
 po-6602,6602,Hamayetpur,Pabna Sadar,ds-5076,up-50760055,,thana_name,24.0034,89.2493,geonames-postal;nuhil-geocode
-po-6610,6610,Debottar,Debottar,ds-5076,up-50760072,,coordinates,24.0793,89.4358,geonames-postal;nuhil-geocode
+po-6610,6610,Debottar,Debottar,ds-5076,,,district,24.0793,89.4358,geonames-postal;nuhil-geocode
 po-6620,6620,Ishwardi,Ishwardi,ds-5076,up-50760039,,thana_name,24.3930,89.0088,geonames-postal;nuhil-geocode
 po-6621,6621,Dhapari,Ishwardi,ds-5076,up-50760039,,thana_name,24.3930,89.0088,geonames-postal;nuhil-geocode
 po-6622,6622,Pakshi,Ishwardi,ds-5076,up-50760039,,thana_name,24.3930,89.0088,geonames-postal;nuhil-geocode
 po-6623,6623,Rajapur,Ishwardi,ds-5076,up-50760039,,thana_name,24.3930,89.0088,geonames-postal;nuhil-geocode
 po-6630,6630,Chatmohar,Chatmohar,ds-5076,up-50760022,,thana_name,24.2296,89.2911,geonames-postal;nuhil-geocode
 po-6640,6640,Bhangura,Bhangura,ds-5076,up-50760019,,thana_name,24.0793,89.4358,geonames-postal;nuhil-geocode
-po-6650,6650,Banwarinagar,Banwarinagar,ds-5076,up-50760072,,coordinates,24.0793,89.4358,geonames-postal;nuhil-geocode
+po-6650,6650,Banwarinagar,Banwarinagar,ds-5076,,,district,24.0793,89.4358,geonames-postal;nuhil-geocode
 po-6660,6660,Sujanagar,Sujanagar,ds-5076,up-50760083,,thana_name,23.8505,89.5954,geonames-postal;nuhil-geocode
 po-6661,6661,Sagarkandi,Sujanagar,ds-5076,up-50760083,,thana_name,23.8505,89.5954,geonames-postal;nuhil-geocode
 po-6670,6670,Sathia,Sathia,ds-5076,up-50760072,,thana_name,24.0793,89.4358,geonames-postal;nuhil-geocode
@@ -984,9 +984,9 @@ po-6702,6702,Rashidabad,Sirajganj Sadar,ds-5088,up-50880078,,thana_name,24.6494,
 po-6710,6710,Kazipur,Kazipur,ds-5088,up-50880050,,thana_name,24.6115,89.6328,geonames-postal;nuhil-geocode
 po-6711,6711,Shuvgachha,Kazipur,ds-5088,up-50880050,,thana_name,24.6115,89.6328,geonames-postal;nuhil-geocode
 po-6712,6712,Gandail,Kazipur,ds-5088,up-50880050,,thana_name,24.6115,89.6328,geonames-postal;nuhil-geocode
-po-6720,6720,Dhangora,Dhangora,ds-5088,up-50880094,,coordinates,24.4083,89.5358,geonames-postal;nuhil-geocode
-po-6721,6721,Malonga,Dhangora,ds-5088,up-50880094,,coordinates,24.4083,89.5358,geonames-postal;nuhil-geocode
-po-6730,6730,Baiddya Jam Toil,Baiddya Jam Toil,ds-5088,up-50880094,,coordinates,24.4083,89.5358,geonames-postal;nuhil-geocode
+po-6720,6720,Dhangora,Dhangora,ds-5088,,,district,24.4083,89.5358,geonames-postal;nuhil-geocode
+po-6721,6721,Malonga,Dhangora,ds-5088,,,district,24.4083,89.5358,geonames-postal;nuhil-geocode
+po-6730,6730,Baiddya Jam Toil,Baiddya Jam Toil,ds-5088,,,district,24.4083,89.5358,geonames-postal;nuhil-geocode
 po-6740,6740,Belkuchi,Belkuchi,ds-5088,up-50880011,,thana_name,24.2981,89.7041,geonames-postal;nuhil-geocode
 po-6741,6741,Sohagpur,Belkuchi,ds-5088,up-50880011,,thana_name,24.3238,89.7050,geonames-postal;nuhil-geocode
 po-6742,6742,Rajapur,Belkuchi,ds-5088,up-50880011,,thana_name,24.3496,89.7059,geonames-postal;nuhil-geocode
@@ -1091,7 +1091,7 @@ po-7800,7800,Faridpursadar,Faridpur Sadar,ds-3029,up-30290047,,thana_name,23.550
 po-7801,7801,Kanaipur,Faridpur Sadar,ds-3029,up-30290047,,thana_name,23.5500,89.7833,geonames-postal;nuhil-geocode
 po-7802,7802,Ambikapur,Faridpur Sadar,ds-3029,up-30290047,,thana_name,23.5500,89.7833,geonames-postal;nuhil-geocode
 po-7803,7803,Baitulaman Politecni,Faridpur Sadar,ds-3029,up-30290047,,thana_name,23.5500,89.7833,geonames-postal;nuhil-geocode
-po-7804,7804,Shriangan,Shriangan,ds-3029,up-30290047,,coordinates,23.5500,89.7833,geonames-postal;nuhil-geocode
+po-7804,7804,Shriangan,Shriangan,ds-3029,,,district,23.5500,89.7833,geonames-postal;nuhil-geocode
 po-7810,7810,Charbadrashan,Charbhadrasan,ds-3029,up-30290021,,thana_name,23.4224,89.8067,geonames-postal;nuhil-geocode
 po-7820,7820,Sadarpur,Sadarpur,ds-3029,up-30290084,,thana_name,23.4224,89.8067,geonames-postal;nuhil-geocode
 po-7821,7821,Hat Krishapur,Sadarpur,ds-3029,up-30290084,,thana_name,23.4224,89.8067,geonames-postal;nuhil-geocode
@@ -1172,8 +1172,8 @@ po-8242,8242,Paisarhat,Agailzhara,ds-1006,up-10060002,,thana_name,22.9551,90.184
 po-8250,8250,Muladi,Muladi,ds-1006,up-10060069,,thana_name,22.8225,90.3484,geonames-postal;nuhil-geocode
 po-8251,8251,Kazirchar,Muladi,ds-1006,up-10060069,,thana_name,22.8225,90.3484,geonames-postal;nuhil-geocode
 po-8252,8252,Charkalekhan,Muladi,ds-1006,up-10060069,,thana_name,22.8225,90.3484,geonames-postal;nuhil-geocode
-po-8260,8260,Barajalia,Barajalia,ds-1006,up-10060003,,coordinates,22.8225,90.3484,geonames-postal;nuhil-geocode
-po-8261,8261,Osman Manjil,Barajalia,ds-1006,up-10060003,,coordinates,22.8225,90.3484,geonames-postal;nuhil-geocode
+po-8260,8260,Barajalia,Barajalia,ds-1006,,,district,22.8225,90.3484,geonames-postal;nuhil-geocode
+po-8261,8261,Osman Manjil,Barajalia,ds-1006,,,district,22.8225,90.3484,geonames-postal;nuhil-geocode
 po-8270,8270,Mahendiganj,Mahendiganj,ds-1006,up-10060062,,thana_name,22.9264,90.4643,geonames-postal;nuhil-geocode
 po-8271,8271,Laskarpur,Mahendiganj,ds-1006,up-10060062,,thana_name,23.0555,90.1409,geonames-postal;nuhil-geocode
 po-8272,8272,Ulania,Mahendiganj,ds-1006,up-10060062,,thana_name,22.8570,90.6019,geonames-postal;nuhil-geocode
@@ -1190,14 +1190,14 @@ po-8310,8310,Doulatkhan,Doulatkhan,ds-1009,up-10090029,,thana_name,21.9330,90.64
 po-8311,8311,Hajipur,Doulatkhan,ds-1009,up-10090029,,thana_name,21.9330,90.6460,geonames-postal;nuhil-geocode
 po-8320,8320,Borhanuddin UPO,Borhanuddin UPO,ds-1009,up-10090021,,thana_name,22.4833,90.8000,geonames-postal;nuhil-geocode
 po-8321,8321,Mirzakalu,Borhanuddin UPO,ds-1009,up-10090021,,thana_name,22.4833,90.8000,geonames-postal;nuhil-geocode
-po-8330,8330,Lalmohan UPO,Lalmohan UPO,ds-1009,up-10090054,,coordinates,22.2868,90.7342,geonames-postal;nuhil-geocode
-po-8331,8331,Daurihat,Lalmohan UPO,ds-1009,up-10090054,,coordinates,22.2868,90.7342,geonames-postal;nuhil-geocode
-po-8332,8332,Gazaria,Lalmohan UPO,ds-1009,up-10090054,,coordinates,22.2868,90.7342,geonames-postal;nuhil-geocode
+po-8330,8330,Lalmohan UPO,Lalmohan UPO,ds-1009,up-10090054,,thana_name,22.2868,90.7342,geonames-postal;nuhil-geocode
+po-8331,8331,Daurihat,Lalmohan UPO,ds-1009,up-10090054,,thana_name,22.2868,90.7342,geonames-postal;nuhil-geocode
+po-8332,8332,Gazaria,Lalmohan UPO,ds-1009,up-10090054,,thana_name,22.2868,90.7342,geonames-postal;nuhil-geocode
 po-8340,8340,Charfashion,Charfashion,ds-1009,up-10090025,,thana_name,22.3183,90.7172,geonames-postal;nuhil-geocode
 po-8341,8341,Dularhat,Charfashion,ds-1009,up-10090025,,thana_name,22.3183,90.7172,geonames-postal;nuhil-geocode
 po-8342,8342,Keramatganj,Charfashion,ds-1009,up-10090025,,thana_name,22.3183,90.7172,geonames-postal;nuhil-geocode
-po-8350,8350,Hatshoshiganj,Hatshoshiganj,ds-1009,up-10090054,,coordinates,22.3183,90.7172,geonames-postal;nuhil-geocode
-po-8360,8360,Hajirhat,Hajirhat,ds-1009,up-10090054,,coordinates,22.3183,90.7172,geonames-postal;nuhil-geocode
+po-8350,8350,Hatshoshiganj,Hatshoshiganj,ds-1009,,,district,22.3183,90.7172,geonames-postal;nuhil-geocode
+po-8360,8360,Hajirhat,Hajirhat,ds-1009,,,district,22.3183,90.7172,geonames-postal;nuhil-geocode
 po-8400,8400,Jhalokathi Sadar,Jhalokathi Sadar,ds-1042,up-10420040,,thana_name,22.7200,90.2048,geonames-postal;nuhil-geocode
 po-8401,8401,Nabagram,Jhalokathi Sadar,ds-1042,up-10420040,,thana_name,22.7200,90.2048,geonames-postal;nuhil-geocode
 po-8402,8402,Baukathi,Jhalokathi Sadar,ds-1042,up-10420040,,thana_name,22.7200,90.2048,geonames-postal;nuhil-geocode
@@ -1300,8 +1300,8 @@ po-9291,9291,Amadee,Madinabad,ds-4047,up-40470053,,coordinates,22.3570,89.2810,g
 po-9300,9300,Bagerhat Sadar,Bagerhat Sadar,ds-4001,up-40010008,,thana_name,22.6953,89.7194,geonames-postal;nuhil-geocode
 po-9301,9301,P.C College,Bagerhat Sadar,ds-4001,up-40010008,,thana_name,22.6953,89.7194,geonames-postal;nuhil-geocode
 po-9302,9302,Rangdia,Bagerhat Sadar,ds-4001,up-40010008,,thana_name,22.6953,89.7194,geonames-postal;nuhil-geocode
-po-9310,9310,Kachua,Kachua UPO,ds-4001,up-40010038,,coordinates,22.6526,89.8856,geonames-postal;nuhil-geocode
-po-9311,9311,Sonarkola,Kachua UPO,ds-4001,up-40010038,,coordinates,22.6526,89.8856,geonames-postal;nuhil-geocode
+po-9310,9310,Kachua,Kachua UPO,ds-4001,up-40010038,,thana_name,22.6526,89.8856,geonames-postal;nuhil-geocode
+po-9311,9311,Sonarkola,Kachua UPO,ds-4001,up-40010038,,thana_name,22.6526,89.8856,geonames-postal;nuhil-geocode
 po-9320,9320,Morelganj,Morelganj,ds-4001,up-40010060,,thana_name,22.6953,89.7194,geonames-postal;nuhil-geocode
 po-9321,9321,Sannasi Bazar,Morelganj,ds-4001,up-40010060,,thana_name,22.6953,89.7194,geonames-postal;nuhil-geocode
 po-9322,9322,Telisatee,Morelganj,ds-4001,up-40010060,,thana_name,22.6953,89.7194,geonames-postal;nuhil-geocode
@@ -1337,9 +1337,9 @@ po-9420,9420,Taala,Taala,ds-4087,up-40870090,,thana_name,22.7733,89.1605,geoname
 po-9421,9421,Patkelghata,Taala,ds-4087,up-40870090,,thana_name,22.7733,89.1605,geonames-postal;nuhil-geocode
 po-9430,9430,Debbhata,Debbhata,ds-4087,up-40870025,,thana_name,22.6297,89.1474,geonames-postal;nuhil-geocode
 po-9431,9431,Gurugram,Debbhata,ds-4087,up-40870025,,thana_name,22.6297,89.1474,geonames-postal;nuhil-geocode
-po-9440,9440,Kaliganj UPO,Kaliganj UPO,ds-4087,up-40870004,,coordinates,22.6297,89.1474,geonames-postal;nuhil-geocode
-po-9441,9441,Nalta Mubaroknagar,Kaliganj UPO,ds-4087,up-40870004,,coordinates,22.6297,89.1474,geonames-postal;nuhil-geocode
-po-9442,9442,Ratanpur,Kaliganj UPO,ds-4087,up-40870004,,coordinates,22.6297,89.1474,geonames-postal;nuhil-geocode
+po-9440,9440,Kaliganj UPO,Kaliganj UPO,ds-4087,up-40870047,,thana_name,22.6297,89.1474,geonames-postal;nuhil-geocode
+po-9441,9441,Nalta Mubaroknagar,Kaliganj UPO,ds-4087,up-40870047,,thana_name,22.6297,89.1474,geonames-postal;nuhil-geocode
+po-9442,9442,Ratanpur,Kaliganj UPO,ds-4087,up-40870047,,thana_name,22.6297,89.1474,geonames-postal;nuhil-geocode
 po-9450,9450,Nakipur,Nakipur,ds-4087,up-40870086,,coordinates,22.3314,89.1191,geonames-postal;nuhil-geocode
 po-9451,9451,Noornagar,Nakipur,ds-4087,up-40870086,,coordinates,22.3081,89.1964,geonames-postal;nuhil-geocode
 po-9452,9452,Naobeki,Nakipur,ds-4087,up-40870086,,coordinates,22.3081,89.1964,geonames-postal;nuhil-geocode
