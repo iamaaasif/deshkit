@@ -23,7 +23,7 @@ packages:
 log: { type: stdout, level: warn }
 YAML
   docker run -d --name "$name" --memory 512m --cpus 1 -p 127.0.0.1::4873 \
-    -v "$dir/verdaccio.yaml:/verdaccio/conf/config.yaml:ro" verdaccio/verdaccio:6 >/dev/null
+    -v "$dir/verdaccio.yaml:/verdaccio/conf/config.yaml:ro" verdaccio/verdaccio:6@sha256:f403915a0c8b3e943cb81ca590c265baf6b5ca016d8e83233b7f53a66a99423b >/dev/null
   local address
   address=http://$(docker port "$name" 4873/tcp | head -1)
   for _ in $(seq 60); do curl -sf "$address/-/ping" >/dev/null && break || sleep 0.5; done

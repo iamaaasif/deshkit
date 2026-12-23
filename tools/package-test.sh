@@ -38,8 +38,10 @@ python() {
   for file in "$dir"/dist/*.whl "$dir"/dist/*.tar.gz; do
     uv venv -q --clear "$dir/venv"
     uv pip install -q --python "$dir/venv" "$file"
-    [ "$("$dir/venv/bin/deshkit" words 5)" = Five ]
-    "$dir/venv/bin/python" -c "import deshkit; assert deshkit.search_places('ctg')[0].place.id == 'dv-20'"
+    local bin=$dir/venv/bin
+    [ -d "$bin" ] || bin=$dir/venv/Scripts # on Windows, which also ends its lines with \r
+    [ "$("$bin/deshkit" words 5 | tr -d '\r')" = Five ]
+    "$bin/python" -c "import deshkit; assert deshkit.search_places('ctg')[0].place.id == 'dv-20'"
   done
   printf 'import deshkit\nx: str = deshkit.get_place("2019").name_en\n' >"$dir/typed.py"
   uvx -q --with "$(ls "$dir"/dist/*.whl)" mypy --strict "$dir/typed.py"

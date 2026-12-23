@@ -1,7 +1,7 @@
 name: Release
 # Builds and checks everything, and then publishes the one thing that was chosen, or nothing. It only runs when a maintainer
-# starts it by hand: a new tag publishes nothing. Each destination has an environment with the same name. Give every environment
-# a required reviewer BEFORE the first release, because GitHub makes a missing environment without any protection.
+# starts it by hand: a new tag publishes nothing. Each destination has an environment with the same name, and the job `gate`
+# stops when that environment does not ask a person first. A version such as 1.2.3-rc.1 is published as a pre-release.
 # RUNBOOK.md, "Release", has the steps.
 on:
   workflow_dispatch:
@@ -27,7 +27,7 @@ jobs:
       version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { persist-credentials: false }
+        with: { persist-credentials: false, fetch-depth: 0 } # with all tags, to compare the data with the last release
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with: { version: 12 }
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -50,9 +50,26 @@ jobs:
           cd build/release && sha256sum sbom.cdx.json >> SHA256SUMS
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: { name: release, path: build/release, if-no-files-found: error }
+  gate:
+    if: inputs.publish != 'nothing'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    steps:
+      - name: Stop unless a person has to approve this destination
+        run: |
+          rules=$(gh api "repos/$GITHUB_REPOSITORY/environments/$ENVIRONMENT" --jq '[.protection_rules[].type] | join(" ")')
+          case " $rules " in
+            *' required_reviewers '*) ;;
+            *) echo "::error::The environment $ENVIRONMENT has no required reviewer. See RUNBOOK.md, Release."; exit 1 ;;
+          esac
+        env:
+          ENVIRONMENT: ${{ inputs.publish == 'docs' && 'github-pages' || inputs.publish }}
+          GH_TOKEN: ${{ github.token }}
   npm:
     if: inputs.publish == 'npm'
-    needs: build
+    needs: [build, gate]
     runs-on: ubuntu-latest
     environment: npm
     permissions:
@@ -65,13 +82,21 @@ jobs:
         with: { name: release, path: release }
       - run: cd release && sha256sum -c SHA256SUMS
       - run: |
-          for package in deshkit deshkit-boundaries deshkit-mcp; do
-            npm publish "release/npm/$package-$VERSION.tgz" --access public
+          case $VERSION in *-*) tag=next ;; *) tag=latest ;; esac
+          for file in deshkit deshkit-boundaries deshkit-mcp; do
+            file=release/npm/$file-$VERSION.tgz
+            name=$(tar -xzOf "$file" package/package.json | jq -r .name)
+            # So that a run that stopped halfway can be started again.
+            if [ "$(npm view "$name@$VERSION" version 2>/dev/null)" = "$VERSION" ]; then
+              echo "$name $VERSION is there already"
+            else
+              npm publish "$file" --access public --tag "$tag"
+            fi
           done
         env: { VERSION: '${{ needs.build.outputs.version }}' }
   pypi:
     if: inputs.publish == 'pypi'
-    needs: build
+    needs: [build, gate]
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
@@ -85,7 +110,7 @@ jobs:
         with: { packages-dir: release/python }
   docker:
     if: inputs.publish == 'docker'
-    needs: build
+    needs: [build, gate]
     runs-on: ubuntu-latest
     environment: docker
     permissions:
@@ -99,7 +124,12 @@ jobs:
       - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with: { registry: ghcr.io, username: '${{ github.actor }}', password: '${{ github.token }}' }
       - id: name
-        run: echo "image=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/deshkit-api" >> "$GITHUB_OUTPUT"
+        run: |
+          image=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/deshkit-api
+          tags=$image:$VERSION
+          case $VERSION in *-*) ;; *) tags=$tags,$image:latest ;; esac
+          echo "tags=$tags" >> "$GITHUB_OUTPUT"
+        env: { VERSION: '${{ needs.build.outputs.version }}' }
       - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           context: .
@@ -108,12 +138,10 @@ jobs:
           push: true
           sbom: true
           provenance: mode=max
-          tags: |
-            ${{ steps.name.outputs.image }}:${{ needs.build.outputs.version }}
-            ${{ steps.name.outputs.image }}:latest
+          tags: ${{ steps.name.outputs.tags }}
   github-release:
     if: inputs.publish == 'github-release'
-    needs: build
+    needs: [build, gate]
     runs-on: ubuntu-latest
     environment: github-release
     permissions:
@@ -127,13 +155,14 @@ jobs:
       - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with: { subject-checksums: release/SHA256SUMS }
       - run: |
-          gh release create "$GITHUB_REF_NAME" --verify-tag --title "Deshkit $GITHUB_REF_NAME" \
+          case $GITHUB_REF_NAME in *-*) kind=--prerelease ;; *) kind=--latest ;; esac
+          gh release create "$GITHUB_REF_NAME" --verify-tag "$kind" --title "Deshkit $GITHUB_REF_NAME" \
             --notes 'What changed: CHANGELOG.md for the packages, and data/CHANGES.md for the data.' \
             release/npm/* release/python/* release/data/* release/sbom.cdx.json release/SHA256SUMS
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
   docs:
     if: inputs.publish == 'docs'
-    needs: build
+    needs: [build, gate]
     runs-on: ubuntu-latest
     environment: github-pages
     permissions:
@@ -157,7 +186,7 @@ jobs:
       - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
   php:
     if: inputs.publish == 'php'
-    needs: build
+    needs: [build, gate]
     runs-on: ubuntu-latest
     environment: php
     permissions:
@@ -175,7 +204,7 @@ jobs:
         env: { GH_TOKEN: '${{ secrets.PHP_REPOSITORIES_TOKEN }}' }
   mcp-registry:
     if: inputs.publish == 'mcp-registry'
-    needs: build
+    needs: [build, gate]
     runs-on: ubuntu-latest
     environment: mcp-registry
     permissions:

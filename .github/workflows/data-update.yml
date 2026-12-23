@@ -1,5 +1,6 @@
 name: data-update
 # Once a month: download every source, rebuild, and open a pull request if anything changed. It merges nothing.
+# Two jobs, so that the one that reads downloaded files cannot write to the repository.
 on:
   schedule:
     - cron: '20 3 1 * *'
@@ -8,6 +9,33 @@ permissions: {}
 concurrency: data-update
 jobs:
   update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      outcome: ${{ steps.update.outcome }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with: { python-version: '3.13' }
+      - run: uv sync --locked
+        working-directory: pipeline
+      - id: update
+        run: uv run deshkit-pipeline update
+        working-directory: pipeline
+        continue-on-error: true
+      - run: |
+          mkdir -p reports
+          [ -f reports/update.md ] || echo 'The update stopped before it wrote a report.' > reports/update.md
+          cat reports/update.md >> "$GITHUB_STEP_SUMMARY"
+          git add data sources packages
+          git diff --cached --binary > reports/changes.patch
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: update, path: reports, if-no-files-found: error }
+  propose:
+    needs: update
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     permissions:
       actions: write # to start the checks on the new branch
@@ -20,23 +48,15 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: true } # it pushes a branch below
-      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
-        with: { python-version: '3.13' }
-      - run: uv sync --locked
-        working-directory: pipeline
-      - id: update
-        run: uv run deshkit-pipeline update
-        working-directory: pipeline
-        continue-on-error: true
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: update, path: reports }
       - name: Open a pull request
         run: |
-          test -f reports/update.md
-          cat reports/update.md >> "$GITHUB_STEP_SUMMARY"
-          if [ -z "$(git status --porcelain)" ]; then echo 'Nothing changed.'; exit 0; fi
+          if [ ! -s reports/changes.patch ]; then echo 'Nothing changed.'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git switch -c "$BRANCH"
-          git add data sources packages
+          git apply --index --include='data/*' --include='sources/*' --include='packages/*' reports/changes.patch
           git commit -s -m 'data: monthly update'
           git push origin "$BRANCH"
           head -c 60000 reports/update.md > reports/body.md
@@ -44,9 +64,10 @@ jobs:
           # A branch pushed by a workflow starts no other workflow, so the checks are started here.
           gh workflow run ci.yml --ref "$BRANCH"
       - name: Say that something failed
-        if: steps.update.outcome == 'failure' || failure()
+        if: ${{ failure() || needs.update.result != 'success' || needs.update.outputs.outcome != 'success' }}
         run: |
-          [ -f reports/update.md ] || { mkdir -p reports; echo 'The update stopped before it wrote a report.' > reports/update.md; }
+          mkdir -p reports
+          [ -f reports/update.md ] || echo 'The update stopped before it wrote a report.' > reports/update.md
           { head -c 60000 reports/update.md; echo; echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } > reports/issue.md
           gh issue create --title "The data update of $(date +%F) needs a look" --body-file reports/issue.md
           exit 1

@@ -13,7 +13,7 @@ services:
       TRUSTED_PROXIES: 1
       RATE_LIMIT: 300
   caddy:
-    image: caddy:2-alpine
+    image: caddy:2.11.8-alpine@sha256:f6228111e5fafa1a5238258d0858e103f10599b8d1659a146e7726681a002bb9
     restart: unless-stopped
     ports: ["80:80", "443:443"]
     command: caddy reverse-proxy --from ${DOMAIN:?set DOMAIN} --to api:8080

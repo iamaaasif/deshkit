@@ -37,6 +37,12 @@ updates:
     cooldown: { default-days: 7 }
     groups:
       all: { patterns: ['*'] }
+  - package-ecosystem: docker-compose
+    directory: /api/server
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      all: { patterns: ['*'] }
   - package-ecosystem: docker
     directory: /api/server
     schedule: { interval: monthly }

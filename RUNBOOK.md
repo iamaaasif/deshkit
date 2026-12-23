@@ -104,23 +104,26 @@ changed and approves each destination by itself. Nobody else publishes.
 
 1. Choose the GitHub name. Run `node tools/set-repository.mjs owner/name` and `node tools/docs-reference.ts`, and commit.
 2. On GitHub, make the environments `npm`, `pypi`, `docker`, `github-release`, `github-pages`, `php` and `mcp-registry`. **Give each one a
-   required reviewer.** GitHub makes a missing environment by itself, without any protection.
-3. npm: make the organisation `deshkit`. npm only knows a trusted publisher for a package that exists, so the owner publishes the first
-   version from their own computer: `npm publish <file>` for the three files that `tools/release-build.sh` puts into
-   `build/release/npm`, `deshkit` first and `mcp` last. Then add this repository, `release.yml` and the environment `npm` as the trusted
-   publisher of each package, and allow `npm publish`.
-4. PyPI: add a pending publisher for `deshkit` with this repository, `release.yml` and the environment `pypi`. It does not keep the name for
+   required reviewer.** On a free plan that only works in a public repository. The workflow stops when an environment has none.
+3. In the settings of the repository, under Actions, allow GitHub Actions to create pull requests: the monthly data update opens one.
+   Under Security, turn on private vulnerability reporting, because `SECURITY.md` sends people there.
+4. npm: make the organisation `deshkit`. npm only knows a trusted publisher for a package that exists, so the owner publishes a
+   pre-release from their own computer. Set the version to `1.0.0-rc.1`, run `tools/release-build.sh`, and give the three files in
+   `build/release/npm` to `npm publish <file> --access public --tag next`, `deshkit` first and `mcp` last. Then add this repository,
+   `release.yml` and the environment `npm` as the trusted publisher of each package, and allow `npm publish`.
+5. PyPI: add a pending publisher for `deshkit` with this repository, `release.yml` and the environment `pypi`. It does not keep the name for
    us until the first release.
-5. Packagist reads the root of a repository, so make `deshkit-php` and `deshkit-laravel`, empty. Put a token that can write to only these two
+6. Packagist reads the root of a repository, so make `deshkit-php` and `deshkit-laravel`, empty. Put a token that can write to only these two
    into the environment `php` as `PHP_REPOSITORIES_TOKEN`. After the first `php` release, submit both to Packagist.
-6. Pages: choose "GitHub Actions" as the source.
+7. Pages: choose "GitHub Actions" as the source.
 
 ### Every release
 
 1. `node tools/version.mjs 1.2.3`, and write what changed in `CHANGELOG.md`.
 2. Every check passes in a fresh clone: `tools/check.sh --full`.
-3. `tools/release-build.sh --from <last tag>` builds everything into `build/release`, and `tools/release-test.sh` publishes it to a registry on this
+3. `tools/release-build.sh` builds everything into `build/release`, and `tools/release-test.sh` publishes it to a registry on this
    computer and installs it from there. Read `diff.json` in the data file.
 4. Commit, and tag it `v1.2.3`. The tag publishes nothing.
 5. Start the workflow `release` on the tag with `nothing`. When it passes, start it again for each destination: `npm`, `pypi`, `docker`,
-   `github-release`, `docs`, `php`, and `mcp-registry` last, because it looks for the package on npm.
+   `github-release`, `docs`, `php`, and `mcp-registry` last, because it looks for the package on npm. GitHub asks you to approve
+   each one. If one stops halfway, start it again: `npm` leaves out what is there already.

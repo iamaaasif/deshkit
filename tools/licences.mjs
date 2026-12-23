@@ -51,6 +51,9 @@ in the ATTRIBUTION.md of each package.
 The Docker image and the file \`main.mjs\` of the API server contain the packages below. The libraries for JavaScript, Python
 and PHP contain no code of others.
 
+The Docker image also has Alpine Linux with its packages, among them Node.js (MIT and the licences of what it includes). \`apk info -L
+nodejs\` and \`apk list -I\` in the image list them with their licences, and each release has a bill of materials.
+
 ${[...texts]
   .map(
     ([text, packages]) =>
