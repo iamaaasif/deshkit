@@ -161,7 +161,10 @@ function inYear(year: string, regionId: string | null): d.Holiday[] {
 function doubts(date: string, next: string | null, kind: d.OfficeKind, regionId: string | null): string[] {
   const years = [...new Set([date, next ?? date].map((day) => day.slice(0, 4)))];
   const closing = years.flatMap((year) => inYear(year, regionId)).filter((h) => h.closes.includes(kind));
-  const moon = closing.filter((h) => h.lunar && h.status === 'scheduled' && (near(h.date, date) || near(h.date, next)));
+  // Jumatul Bida is always a Friday, so it does not move by a day.
+  const moon = closing
+    .filter((h) => h.lunar && h.status === 'scheduled' && h.key !== 'jumatul_bida')
+    .filter((h) => near(h.date, date) || near(h.date, next));
   const local = regionId === null ? closing.filter((h) => h.regions.length && h.date === date) : [];
   return [
     ...(moon.length

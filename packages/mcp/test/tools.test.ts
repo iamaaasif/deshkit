@@ -143,6 +143,7 @@ describe('what the tools say', () => {
       expect(ask(date).text, date).toContain('depends on the moon: Ashura on 2027-06-16');
     }
     expect(ask('2027-06-21').doubts).toEqual([]);
+    expect(ask('2027-03-04').doubts).toEqual([]); // the day after is Jumatul Bida, which is always a Friday
     // Holidays that have passed are settled.
     expect(ask('2025-07-07').doubts).toEqual([]);
     expect(ask('2026-04-13').doubts).toEqual(['Closed in Bandarban, Khagrachhari, Rangamati for Chaitra Sankranti.']);
