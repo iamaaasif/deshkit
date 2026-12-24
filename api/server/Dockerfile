@@ -1,5 +1,5 @@
 # Build from the root of the repository: docker build -f api/server/Dockerfile -t deshkit-api .
-FROM node:24-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 AS build
+FROM node:25-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370 AS build
 WORKDIR /repo
 RUN npm install --global pnpm@12.21.0
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
@@ -17,7 +17,7 @@ COPY api/server api/server
 RUN pnpm --filter deshkit --filter @deshkit/boundaries --filter @deshkit/api-server build
 
 # Alpine's own Node.js is less than half the size of the official image. The server is one file without packages.
-FROM alpine:3.23@sha256:469c9ea410b9215eaee7976ba6c0639039b444be8e5d638f7abbada189971eb2
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 RUN apk add --no-cache nodejs && adduser -D -H -u 10001 deshkit
 COPY --from=build /repo/api/server/dist/main.mjs /app/main.mjs
 COPY LICENSE LICENSE-DATA THIRD_PARTY_NOTICES.md packages/js/ATTRIBUTION.md /app/
