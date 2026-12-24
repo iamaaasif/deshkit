@@ -167,6 +167,34 @@ describe('what the tools say', () => {
     );
   });
 
+  it('does not make a short name sound like a university that does not exist', () => {
+    const ask = (input: object): { text: string; total: number } => {
+      const { data, text } = run('search_facilities', { kind: 'university', ...input });
+      return { text, total: (data as { total: number }).total };
+    };
+    expect(ask({ query: 'BUET' })).toMatchObject({ total: 0, text: expect.stringContaining('full name') });
+    expect(ask({ query: '?!' }).total).toBe(0);
+    expect(ask({ query: 'engineering bangladesh' }).text).toContain('Bangladesh University of Engineering');
+    expect(ask({ query: 'ঢাকা বিশ্ববিদ্যালয়' }).text).toContain('University of Dhaka');
+    expect(ask({}).total).toBe(175);
+    const find = (kind: string, query: string): string[] =>
+      (run('search_facilities', { kind, query }).data as { matches: { id: string }[] }).matches.map((m) => m.id);
+    expect(find('railway_station', 'Chapai Nawabganj')).toEqual(['rs-chapainawabganj']);
+    expect(find('metro_station', 'mirpur 10')).toEqual(['rs-mirpur-10']);
+    expect(find('airport', 'vghs')).toEqual(['ap-vghs']);
+    expect(find('airport', 'DAC')).toEqual(['ap-vghs']);
+    expect(find('railway_station', 'mirpur 10')).toEqual([]);
+    expect(() => ask({ district_id: 'dv-30' })).toThrow('must be a district');
+  });
+
+  it('says which places have no figure of the census', () => {
+    expect(() => run('get_population', { id: 'un-30333023' })).toThrow('no figures for unions; ask for its upazila');
+    expect(() => run('get_population', {})).toThrow('give id, level, or both');
+    const inside = run('get_population', { id: 'dv-30', level: 'district' });
+    expect((inside.data as { places: { id: string }[] }).places[0]?.id).toBe('ds-3026');
+    expect(inside.text).toContain('and 3 more');
+  });
+
   it('refuses a number that JSON could not carry exactly', () => {
     expect(() => run('number_to_words', { number: Number('9007199254740993') })).toThrow('give it as text');
     expect(run('number_to_words', { number: '9007199254740993' }).text).toMatch(/Ninety-Three$/);

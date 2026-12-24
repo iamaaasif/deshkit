@@ -171,11 +171,19 @@ function facilities(kind: Facility['kind']): Facility[] {
   return d.railwayStations().flatMap((x) => (x.type === type ? [located(x)] : []));
 }
 
-/** Whether every word that was asked for is in one of the names or codes. */
+/** Whether one of the names has every word that was asked for, in any order, or the same letters without spaces. */
 function hasWords(x: Facility, query: string): boolean {
-  const words = d.searchKey(query).split(' ').filter(Boolean);
-  const names = [x.name_en, x.name_bn, x.iata ?? '', x.icao ?? ''].map((n) => ` ${d.searchKey(n)}`);
-  return names.some((n) => words.every((w) => n.includes(w)));
+  const split = (text: string): string[] =>
+    text
+      .split(/[\s-]+/)
+      .map(d.searchKey)
+      .filter(Boolean);
+  const asked = split(query);
+  return [x.name_en, x.name_bn].some((name) => {
+    const words = split(name);
+    const inOrder = words.join('').includes(asked.join(''));
+    return asked.length > 0 && (inOrder || asked.every((a) => words.some((w) => w.startsWith(a))));
+  });
 }
 
 function facilityText(x: Facility): string {
@@ -684,6 +692,9 @@ export const tools: Tool[] = [
         throw new d.DeshkitError('invalid_argument', 'give id, level, or both');
       }
       const one = id === undefined ? null : d.getPlace(id);
+      if (one?.level === 'union') {
+        throw new d.DeshkitError('invalid_argument', 'there are no figures for unions; ask for its upazila');
+      }
       const places = level ? (one ? d.children(one.id, { level }) : d.listPlaces(level)) : one ? [one] : [];
       const all = places
         .map((place) => ({ place, count: d.population(place.id) }))
@@ -735,9 +746,10 @@ export const tools: Tool[] = [
       if (district && district.level !== 'district') {
         throw new d.DeshkitError('invalid_argument', 'district_id must be a district');
       }
-      const all = facilities(kind).filter(
-        (x) => (!district || x.district?.id === district.id) && (query === undefined || hasWords(x, query)),
-      );
+      const code = query?.trim().toUpperCase();
+      const near = facilities(kind).filter((x) => !district || x.district?.id === district.id);
+      const byCode = near.filter((x) => code && (x.iata === code || x.icao === code));
+      const all = query === undefined ? near : byCode.length ? byCode : near.filter((x) => hasWords(x, query));
       const { rows, next } = page(all, cursor);
       const [one, many] = KINDS[kind];
       const where = district ? ` in ${describe(district)}` : '';
@@ -745,7 +757,7 @@ export const tools: Tool[] = [
         data: { total: all.length, matches: rows, next_cursor: next },
         text: all.length
           ? `${all.length} ${all.length === 1 ? one : many}${where}: ${few(rows.map(facilityText), 10)}.`
-          : `The data has no ${one}${where}${query === undefined ? '' : ` with the name "${query}"`}.`,
+          : `No ${one}${where} was found${query === undefined ? '' : ` with the name "${query}"`}.${query !== undefined && kind === 'university' ? ' Short names such as BUET are not in the data, so try words of the full name.' : ''}`,
       };
     },
   }),

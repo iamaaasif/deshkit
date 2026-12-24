@@ -1,6 +1,7 @@
 """Every quality check must pass on the real data and fail on data broken on purpose."""
 
 import copy
+import dataclasses
 import datetime as dt
 from collections.abc import Callable
 
@@ -65,11 +66,11 @@ def drop_bank_day(ds: Dataset) -> None:
 
 
 def block_source(ds: Dataset) -> None:
-    ds.sources["geonames-postal"] = copy.replace(ds.sources["geonames-postal"], redistribute=False)
+    ds.sources["geonames-postal"] = dataclasses.replace(ds.sources["geonames-postal"], redistribute=False)
 
 
 def strange_licence(ds: Dataset) -> None:
-    ds.sources["cldr"] = copy.replace(ds.sources["cldr"], licence="ODbL-1.0")
+    ds.sources["cldr"] = dataclasses.replace(ds.sources["cldr"], licence="ODbL-1.0")
 
 
 def repeat_word(ds: Dataset) -> None:
