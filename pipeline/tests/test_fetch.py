@@ -5,23 +5,16 @@ import io
 import json
 import tarfile
 import urllib.error
-import zipfile
 
 import pytest
+from files import workbook, zipped
 
 from deshkit_pipeline import fetch as f
-from deshkit_pipeline.fetch import base, bb_banks, documents, hdx, nuhil
+from deshkit_pipeline.fetch import base, bb_banks, documents, hdx, hdx_census, nuhil, ourairports
+from deshkit_pipeline.fetch.xlsx import read_sheet
 from deshkit_pipeline.sources import ALLOWED_LICENCES, load_sources
 
 DAY1, DAY2 = dt.date(2026, 12, 1), dt.date(2027, 1, 1)
-
-
-def zipped(files):
-    out = io.BytesIO()
-    with zipfile.ZipFile(out, "w") as archive:
-        for name, body in files.items():
-            archive.writestr(name, body)
-    return out.getvalue()
 
 
 def tarred(files):
@@ -186,3 +179,85 @@ def test_http_get_retries_a_dropped_connection(monkeypatch):
     monkeypatch.setattr(base.urllib.request, "urlopen", urlopen)
     monkeypatch.setattr(base.time, "sleep", lambda s: None)
     assert base.http_get("https://example.org") == b"ok"
+
+
+def census_site(licence="other-pd-nr", sheet=hdx_census.SHEET, districts=64, columns=tuple(hdx_census.COLUMNS)):
+    link = f"https://data.humdata.org/some-id/download/{hdx_census.FILE}"
+    package = {
+        "metadata_modified": "2025-04-15T16:09:53",
+        "license_id": licence,
+        "resources": [{"download_url": "https://data.humdata.org/x/indicators.xlsx"}, {"download_url": link}],
+    }
+    rows = [list(columns), *([f"District {n}", 10, 4, 5, 1][: len(columns)] for n in range(districts))]
+    return {hdx_census.API: json.dumps({"success": True, "result": package}).encode(), link: workbook(sheet, rows)}
+
+
+def test_an_excel_sheet_is_read_by_its_headings():
+    body = workbook("People", [["District", "Total"], ["Cumilla", 6212216], ["Feni ", 1648896]])
+    assert read_sheet(body, "People") == [
+        {"District": "Cumilla", "Total": "6212216"},
+        {"District": "Feni", "Total": "1648896"},
+    ]
+    with pytest.raises(KeyError):
+        read_sheet(body, "Houses")
+
+
+def test_the_census_file_is_found_through_the_api(tmp_path):
+    manifest, _ = f.fetch("hdx-census-2022", census_site().__getitem__, tmp_path, DAY1)
+    assert manifest.version == "2025-04-15"
+    assert [file.path for file in manifest.files] == ["census.xlsx"]
+
+
+@pytest.mark.parametrize(
+    "site",
+    [
+        census_site(licence="cc-by-nc"),
+        census_site(sheet="Merged"),
+        census_site(districts=63),
+        census_site(columns=("District",)),
+    ],
+    ids=["licence", "sheet", "districts", "columns"],
+)
+def test_a_changed_census_file_is_reported(tmp_path, site):
+    with pytest.raises(f.SourceFormatChanged):
+        f.fetch("hdx-census-2022", site.__getitem__, tmp_path, DAY1)
+
+
+def airports(country="BD", columns=ourairports.COLUMNS):
+    rows = [
+        dict.fromkeys(columns, "x") | {"iso_country": c, "name": n} for c, n in ((country, "Dhaka"), ("IN", "Delhi"))
+    ]
+    lines = [",".join(columns), *(",".join(r.get(c, "") for c in columns) for r in rows)]
+    return lambda url: "\n".join(lines).encode()
+
+
+def test_only_the_airports_of_bangladesh_are_kept(tmp_path):
+    f.fetch("ourairports", airports(), tmp_path, DAY1)
+    text = (f.raw_dir("ourairports", tmp_path) / "airports.csv").read_text()
+    assert "Dhaka" in text
+    assert "Delhi" not in text
+
+
+@pytest.mark.parametrize("get", [airports(country="NP"), airports(columns=ourairports.COLUMNS[:-1])])
+def test_a_changed_airport_file_is_reported(tmp_path, get):
+    with pytest.raises(f.SourceFormatChanged):
+        f.fetch("ourairports", get, tmp_path, DAY1)
+
+
+def wikidata_site(rows=600, reverse=False):
+    items = [
+        {"item": {"value": f"http://www.wikidata.org/entity/Q{n}"}, "icao": {"value": "VGHS"}} for n in range(rows)
+    ]
+    return lambda url: json.dumps({"results": {"bindings": items[::-1] if reverse else items}}).encode()
+
+
+def test_wikidata_in_another_order_is_not_a_change(tmp_path):
+    assert f.fetch("wikidata", wikidata_site(), tmp_path, DAY1)[1] is True
+    assert f.fetch("wikidata", wikidata_site(reverse=True), tmp_path, DAY2)[1] is False
+    rows = json.loads((f.raw_dir("wikidata", tmp_path) / "stations.json").read_text())
+    assert rows[0] == {"icao": "VGHS", "item": "Q0"}
+
+
+def test_a_cut_answer_of_wikidata_is_reported(tmp_path):
+    with pytest.raises(f.SourceFormatChanged, match="only 20 rows"):
+        f.fetch("wikidata", wikidata_site(rows=20), tmp_path, DAY1)

@@ -44,6 +44,7 @@ def run(data: Path, monkeypatch: pytest.MonkeyPatch, change: object = None, **re
 
     monkeypatch.setattr(geo, "build", lambda *_: geo.keep_vanished(geography(data, change), data))
     monkeypatch.setattr(update, "newer_versions", lambda *_: [])
+    monkeypatch.setattr(update, "rebuild_more", lambda *_: [])
     return update.run(fetch, data, SOURCES, TODAY, shapes=False)
 
 

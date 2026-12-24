@@ -44,9 +44,10 @@ def _geography() -> int:
         print(f"{name}: {len(rows)}")
     codes = {r["bbs_code"]: r["id"] for t in ("geo/upazilas", "geo/city_corporations") for r in geography.tables[t]}
     boundaries.write(boundaries.build(codes))
-    for note in geography.notes:
+    notes = geography.notes + update.rebuild_more(DATA, SOURCES, dt.date.today())
+    for note in notes:
         print(note, file=sys.stderr)
-    return 1 if geography.notes else 0
+    return 1 if notes else 0
 
 
 def _write_packages() -> None:
@@ -142,7 +143,9 @@ def main(argv: list[str] | None = None) -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     step = commands.add_parser("fetch", help="download sources and store dated copies")
     step.add_argument("source", nargs="*", help="source ids; all when left out")
-    commands.add_parser("geography", help="rebuild the geography and post office tables from the local copies")
+    commands.add_parser(
+        "geography", help="rebuild places, post offices, population, stations and airports from the local copies"
+    )
     commands.add_parser("verify-holidays", help="compare the holiday files with the official documents")
     commands.add_parser("build", help="write dist/ and the data inside the libraries")
     commands.add_parser("check", help="run the quality checks on data/")

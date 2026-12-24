@@ -36,6 +36,41 @@
       "checked_at": "2026-12-22"
     },
     {
+      "name": "Bangladesh: Population and Housing Census Dataset",
+      "url": "https://data.humdata.org/dataset/populationa-and-housing-census-dataset",
+      "licence": "public-domain",
+      "used_for": "population of divisions and districts in the 2022 census",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0-1.0",
+      "used_for": "railway stations, Bangla names of universities and airports, and the 2022 census population of upazilas and city corporations",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "name": "OurAirports",
+      "url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "licence": "public-domain",
+      "used_for": "airports, their codes and positions, and whether airlines fly there on a schedule",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "name": "Lists of public, private and international universities",
+      "url": "http://www.ugc-universities.gov.bd/",
+      "licence": "facts",
+      "used_for": "which universities are approved, their English names, type, year, website and the district of their address",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "name": "Bogura University Act, 2026",
+      "url": "https://bdlaws.minlaw.gov.bd/act-1732.html",
+      "licence": "facts",
+      "used_for": "the Bangla name of the University of Bogura",
+      "checked_at": "2026-12-24"
+    },
+    {
       "name": "Holiday gazettes and bank circulars",
       "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_month_wise/2026",
       "licence": "facts",

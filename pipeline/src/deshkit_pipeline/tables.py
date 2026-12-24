@@ -23,6 +23,17 @@ COLUMNS = {
     "telecom/mobile_prefixes": ["prefix", "operator", "brand", "status", "note", "sources"],
     "telecom/area_codes": ["code", "type", "name", "district_ids", "upazila_id", "status", "sources"],
     "finance/banks": ["id", "name_en", "name_bn", "short_name", "type", "website", "status", "note", "sources"],
+    "census/population": [
+        "place_id", "population", "male", "female", "hijra", "census_year", "wikidata", "sources",
+    ],
+    "education/universities": ["id", "name_en", "name_bn", "type", "district_id", "established", "website", "sources"],
+    "transport/railway_stations": [
+        "id", "name_en", "name_bn", "type", "district_id", "upazila_id", "city_corporation_id", "lat", "lon", "sources",
+    ],
+    "transport/airports": [
+        "id", "iata", "icao", "name_en", "name_bn", "scheduled_service", "district_id", "upazila_id",
+        "city_corporation_id", "lat", "lon", "sources",
+    ],
     "ids": ["id", "source_key", "name_en", "added"],
     "overrides": ["table", "source_key", "field", "value", "reason", "evidence"],
 }  # fmt: skip

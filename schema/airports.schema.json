@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:airports:1",
+  "title": "Airports with an ICAO code",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "iata",
+      "icao",
+      "name_en",
+      "name_bn",
+      "scheduled_service",
+      "district_id",
+      "upazila_id",
+      "city_corporation_id",
+      "lat",
+      "lon",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^ap-[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "iata": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "icao": {
+        "type": "string",
+        "pattern": "^VG[A-Z]{2}$"
+      },
+      "name_en": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+      },
+      "name_bn": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+      },
+      "scheduled_service": {
+        "type": "boolean"
+      },
+      "district_id": {
+        "type": "string",
+        "pattern": "^ds-[a-z0-9]+$"
+      },
+      "upazila_id": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^up-[a-z0-9]+$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "city_corporation_id": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^cc-[a-z0-9]+$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "lat": {
+        "type": "number",
+        "minimum": 20.5,
+        "maximum": 26.7
+      },
+      "lon": {
+        "type": "number",
+        "minimum": 88,
+        "maximum": 92.7
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}

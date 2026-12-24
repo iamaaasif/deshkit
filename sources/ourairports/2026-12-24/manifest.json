@@ -1,0 +1,13 @@
+{
+  "source_id": "ourairports",
+  "retrieved_at": "2026-12-24",
+  "version": null,
+  "files": [
+    {
+      "path": "airports.csv",
+      "url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "sha256": "ff426ab2281aa329d578e661db559a31059a9c50e6f89782b75e079787d1c47c",
+      "bytes": 3765
+    }
+  ]
+}

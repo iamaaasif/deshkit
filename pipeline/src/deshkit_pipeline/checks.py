@@ -27,7 +27,11 @@ PREFIXES = {table: prefix for table, (prefix, _) in UNITS.items()} | {
     "geo/metro_thanas": "mt",
     "postal/post_offices": "po",
     "finance/banks": "bk",
+    "education/universities": "uv",
+    "transport/railway_stations": "rs",
+    "transport/airports": "ap",
 }
+LOCATED = ("postal/post_offices", "transport/railway_stations", "transport/airports")
 BOX = (88.0, 20.5, 92.7, 26.7)  # west, south, east, north
 NEAR = 0.02  # degrees, about 2 km: the centre points of unions are not exact
 BANGLA = re.compile(r"[\u0980-\u09ff ().,/&-]+")
@@ -86,14 +90,20 @@ def references(ds: Dataset) -> list[str]:
         if row["replaced_by"]:
             need(row["id"], row["replaced_by"], *UNITS)
     districts = {r["id"]: r["district_id"] for t in ("geo/upazilas", "geo/city_corporations") for r in ds.tables[t]}
-    for row in ds.tables["postal/post_offices"]:
+    for row in ds.tables["education/universities"]:
+        if row["district_id"]:
+            need(row["id"], row["district_id"], "geo/districts")
+    for row in (r for table in LOCATED for r in ds.tables[table]):
         need(row["id"], row["district_id"], "geo/districts")
         for column, table in (("upazila_id", "geo/upazilas"), ("city_corporation_id", "geo/city_corporations")):
             if row[column]:
                 need(row["id"], row[column], table)
                 if districts.get(row[column]) != row["district_id"]:
                     out.append(f"{row['id']}: {row[column]} is in another district than {row['district_id']}")
-        if (row["link_method"] == "district") != (not row["upazila_id"] and not row["city_corporation_id"]):
+        if "link_method" not in row:
+            if bool(row["upazila_id"]) == bool(row["city_corporation_id"]):
+                out.append(f"{row['id']}: needs an upazila or a city corporation, and not both")
+        elif (row["link_method"] == "district") != (not row["upazila_id"] and not row["city_corporation_id"]):
             out.append(f"{row['id']}: link method {row['link_method']} does not fit its links")
     postcodes = {r["postcode"] for r in ds.tables["postal/post_offices"]}
     for row in ds.tables["geo/metro_thanas"]:
@@ -156,6 +166,11 @@ def unique(ds: Dataset) -> list[str]:
         ("telecom/mobile_prefixes", "prefix"),
         ("telecom/area_codes", "code"),
         ("finance/banks", "name_en"),
+        ("education/universities", "name_en"),
+        ("transport/railway_stations", "name_en"),
+        ("transport/airports", "icao"),
+        ("transport/airports", "iata"),
+        ("census/population", "place_id"),
     ):
         out += [f"{table}: {v} appears twice" for v in _repeated([r[column] for r in ds.tables[table]])]
     out += [
@@ -196,6 +211,9 @@ def text(ds: Dataset) -> list[str]:
         out += [f"{row['id']}: {row[k]} has a digit" for k in ("name_en", "name_bn") if re.search(r"\d", row[k])]
         if row.get("website") and not WEBSITE.fullmatch(row["website"]):
             out.append(f"{row['id']}: {row['website']} is not the address of a website")
+    for row in ds.tables["education/universities"]:
+        if row["website"] and not WEBSITE.fullmatch(row["website"]):
+            out.append(f"{row['id']}: {row['website']} is not the address of a website")
     for row in ds.tables["geo/aliases"]:
         look(f"alias of {row['id']}", row["name"], ENGLISH if row["lang"] == "en" else BANGLA)
     for key, name in ds.holiday_names.items():
@@ -230,7 +248,7 @@ def places(ds: Dataset, shapes: Shapes) -> list[str]:
             whole[row["district_id"]].append(shapes[row["id"]])
     far = set(ds.expectations.get("far_from_upazila", []))
     west, south, east, north = BOX
-    located = [r for t in (*UNITS, "postal/post_offices") for r in ds.tables[t]]
+    located = [r for t in (*UNITS, *LOCATED) for r in ds.tables[t]]
     for row in located:
         if not row["lat"] and not row["lon"]:
             if row.get("bbs_code"):
@@ -247,6 +265,10 @@ def places(ds: Dataset, shapes: Shapes) -> list[str]:
                 out.append(f"{row['id']} ({row['name_en']}): its centre point is not where {upazila} is")
         elif row["id"] in shapes and shapes[row["id"]].distance(point) > NEAR:
             out.append(f"{row['id']}: its centre point is outside its own boundary")
+        elif row["id"].startswith(("rs-", "ap-")):
+            place = row["upazila_id"] or row["city_corporation_id"]
+            if place in shapes and shapes[place].distance(point) > NEAR:
+                out.append(f"{row['id']} ({row['name_en']}): its point is not in {place}")
     return out
 
 
@@ -298,6 +320,43 @@ def holidays(ds: Dataset) -> list[str]:
     return out
 
 
+def census(ds: Dataset) -> list[str]:
+    """Whether the parts add up: sexes to people, upazilas and cities to districts, districts to the country."""
+    out = []
+    expected = ds.expectations["census"]
+    people = {r["place_id"]: int(r["population"]) for r in ds.tables["census/population"] if r["population"].isdigit()}
+    units = {row["id"]: row for table, row in _units(ds) if table != "geo/unions"}
+    out += [f"population: {i} is not a place above a union" for i in sorted(set(people) - set(units))]
+    missing = {i for i, row in units.items() if current(row)} - set(people)
+    for place in sorted(missing ^ set(expected["no_figure"])):
+        out.append(
+            f"population: {place} {'has no figure' if place in missing else 'has a figure now; update no_figure'}"
+        )
+    for row in ds.tables["census/population"]:
+        parts = [row[c] for c in ("male", "female", "hijra")]
+        if any(parts) and sum(int(p or 0) for p in parts) != people.get(row["place_id"]):
+            out.append(f"population: {row['place_id']}: male, female and hijra are not its population")
+    country = sum(people.get(r["id"], 0) for r in ds.tables["geo/districts"])
+    if country != expected["country"]:
+        out.append(f"population: the districts have {country} people, the census {expected['country']}")
+    inside: dict[str, int] = defaultdict(int)
+    cities: dict[str, int] = defaultdict(int)
+    for table, sums in (("geo/upazilas", inside), ("geo/city_corporations", cities)):
+        for row in ds.tables[table]:
+            sums[row["district_id"]] += people.get(row["id"], 0)
+    for row in ds.tables["geo/districts"]:
+        inside[row["division_id"]] += people.get(row["id"], 0)
+        # In four districts the city is made of metropolitan thanas; in the others it is part of its upazilas.
+        apart = cities[row["id"]] if row["id"] in expected["city_apart"] else 0
+        gap = people.get(row["id"], 0) - inside[row["id"]] - apart
+        if gap != expected["gaps"].get(row["id"], 0):
+            out.append(f"population: {row['id']} ({row['name_en']}) and its parts differ by {gap}")
+    for row in ds.tables["geo/divisions"]:
+        if inside[row["id"]] != people.get(row["id"]):
+            out.append(f"population: {row['id']} is not the sum of its districts")
+    return out
+
+
 def telecom(ds: Dataset) -> list[str]:
     prefixes = [r["prefix"] for r in ds.tables["telecom/mobile_prefixes"]]
     out = [] if prefixes == [f"01{n}" for n in range(10)] else ["mobile prefixes must be 010 to 019, in order"]
@@ -323,6 +382,7 @@ CHECKS: dict[str, Callable[[Dataset, Shapes], list[str]]] = {
     "places": places,
     "holidays": lambda ds, _: holidays(ds),
     "telecom": lambda ds, _: telecom(ds),
+    "census": lambda ds, _: census(ds),
 }
 
 

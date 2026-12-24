@@ -1,4 +1,19 @@
 id,source_key,name_en,added
+ap-vgbg,icao/VGBG,Bogra Airport,2026-12-24
+ap-vgbr,icao/VGBR,Barisal Airport,2026-12-24
+ap-vgcb,icao/VGCB,Cox's Bazar Airport,2026-12-24
+ap-vgcm,icao/VGCM,Comilla Airport,2026-12-24
+ap-vgeg,icao/VGEG,Shah Amanat International Airport,2026-12-24
+ap-vghs,icao/VGHS,Hazrat Shahjalal International Airport,2026-12-24
+ap-vgis,icao/VGIS,Ishurdi Airport,2026-12-24
+ap-vgjr,icao/VGJR,Jessore Airport,2026-12-24
+ap-vglm,icao/VGLM,Lalmonirhat Airport,2026-12-24
+ap-vgrj,icao/VGRJ,Shah Makhdum Airport,2026-12-24
+ap-vgsd,icao/VGSD,Saidpur Airport,2026-12-24
+ap-vgsg,icao/VGSG,Thakurgaon Airport,2026-12-24
+ap-vgsh,icao/VGSH,Shamshernagar Airport,2026-12-24
+ap-vgsy,icao/VGSY,Osmany International Airport,2026-12-24
+ap-vgtj,icao/VGTJ,Tejgaon Airport,2026-12-24
 bk-ab-bank,bank/ab-bank,AB Bank,2026-12-22
 bk-agrani-bank,bank/agrani-bank,Agrani Bank,2026-12-22
 bk-al-arafah-islami-bank,bank/al-arafah-islami-bank,Al-Arafah Islami Bank,2026-12-22
@@ -1517,6 +1532,517 @@ po-9454,post/9454,Gabura,2026-12-22
 po-9455,post/9455,Habinagar,2026-12-22
 po-9460,post/9460,Ashashuni,2026-12-22
 po-9461,post/9461,Baradal,2026-12-22
+rs-abdulpur,wikidata/Q4666171,Abdulpur,2026-12-24
+rs-adamdighi,wikidata/Q60473958,Adamdighi,2026-12-24
+rs-aditmari,wikidata/Q60433153,Aditmari,2026-12-24
+rs-afzalabad,wikidata/Q60454829,Afzalabad,2026-12-24
+rs-agargaon,wikidata/Q86799951,Agargaon,2026-12-24
+rs-agricultural-university,wikidata/Q25588015,Agricultural University,2026-12-24
+rs-ahammadbari,wikidata/Q63184069,Ahammadbari,2026-12-24
+rs-ahsanganj,wikidata/Q16250226,Ahsanganj,2026-12-24
+rs-airport,wikidata/Q4698879,Airport,2026-12-24
+rs-ajampur,wikidata/Q60433062,Ajampur,2026-12-24
+rs-akhanagar,wikidata/Q60473942,Akhanagar,2026-12-24
+rs-akhaura,wikidata/Q60433061,Akhaura,2026-12-24
+rs-akkelpur,wikidata/Q16868896,Akkelpur,2026-12-24
+rs-alamdanga,wikidata/Q60433112,Alamdanga,2026-12-24
+rs-alauddinnagar,wikidata/Q85351776,Alauddinnagar,2026-12-24
+rs-alishwar,wikidata/Q60474037,Alishwar,2026-12-24
+rs-altafnagar,wikidata/Q60473957,Altafnagar,2026-12-24
+rs-amanura,wikidata/Q60433097,Amanura,2026-12-24
+rs-ambikapur,wikidata/Q60433148,Ambikapur,2026-12-24
+rs-amirabad,wikidata/Q60433147,Amirabad,2026-12-24
+rs-amirganj,wikidata/Q60474005,Amirganj,2026-12-24
+rs-amnura-bypass,wikidata/Q86143171,Amnura bypass,2026-12-24
+rs-annadanagar,wikidata/Q60473950,Annadanagar,2026-12-24
+rs-ansarbaria,wikidata/Q60454760,Ansarbaria,2026-12-24
+rs-arani,wikidata/Q60433100,Arani,2026-12-24
+rs-arikhola,wikidata/Q63197857,Arikhola,2026-12-24
+rs-arkandi,wikidata/Q87723098,Arkandi,2026-12-24
+rs-ashuganj,wikidata/Q60433056,Ashuganj,2026-12-24
+rs-atharabari,wikidata/Q60454815,Atharabari,2026-12-24
+rs-atitpur,wikidata/Q90936565,Atitpur,2026-12-24
+rs-atrai,wikidata/Q85353726,Atrai,2026-12-24
+rs-auliyanagar,wikidata/Q25587994,Auliyanagar,2026-12-24
+rs-awliaganj,wikidata/Q85350903,Awliaganj,2026-12-24
+rs-azimnagar,wikidata/Q60433124,Azimnagar,2026-12-24
+rs-badarganj,wikidata/Q60433155,Badarganj,2026-12-24
+rs-badher-hat,wikidata/Q87151680,Badher hat,2026-12-24
+rs-badiakhali-road,wikidata/Q60473955,Badiakhali Road,2026-12-24
+rs-bagjana,wikidata/Q16252784,Bagjana,2026-12-24
+rs-baharpur,wikidata/Q60433138,Baharpur,2026-12-24
+rs-baiganbari,wikidata/Q63185495,Baiganbari,2026-12-24
+rs-bajitpur,wikidata/Q60433054,Bajitpur,2026-12-24
+rs-bajnahar,wikidata/Q60473935,Bajnahar,2026-12-24
+rs-bakhunda,wikidata/Q60473921,Bakhunda,2026-12-24
+rs-balabari,wikidata/Q60473969,Balabari,2026-12-24
+rs-balakhal,wikidata/Q60474067,Balakhal,2026-12-24
+rs-bamandanga,wikidata/Q60433118,Bamandanga,2026-12-24
+rs-banani,wikidata/Q60473899,Banani,2026-12-24
+rs-bangla,wikidata/Q63199449,Bangla,2026-12-24
+rs-bangladesh-secretariat,wikidata/Q118702863,Bangladesh Secretariat,2026-12-24
+rs-barabkunda,wikidata/Q60474088,Barabkunda,2026-12-24
+rs-barakhata,wikidata/Q60473963,Barakhata,2026-12-24
+rs-baral-bridge,wikidata/Q60433103,Baral Bridge,2026-12-24
+rs-baramchal,wikidata/Q60454827,Baramchal,2026-12-24
+rs-barhatta,wikidata/Q63199451,Barhatta,2026-12-24
+rs-barobazar,wikidata/Q60473891,Barobazar,2026-12-24
+rs-baroiyadhala,wikidata/Q89855832,Baroiyadhala,2026-12-24
+rs-bartakia,wikidata/Q89856400,Bartakia,2026-12-24
+rs-basantapur,wikidata/Q60433146,Basantapur,2026-12-24
+rs-bashpur-halt,wikidata/Q60473912,Bashpur Halt,2026-12-24
+rs-basudebpur,wikidata/Q60454772,Basudebpur,2026-12-24
+rs-baura,wikidata/Q60473964,Baura,2026-12-24
+rs-bausi,wikidata/Q60454795,Bausi,2026-12-24
+rs-bejerdanga,wikidata/Q60473903,Bejerdanga,2026-12-24
+rs-belaichandi,wikidata/Q60454781,Belaichandi,2026-12-24
+rs-belgachhi,wikidata/Q60473915,Belgachhi,2026-12-24
+rs-belpukur,wikidata/Q84593896,Belpukur,2026-12-24
+rs-benapole,wikidata/Q60354831,Benapole,2026-12-24
+rs-bengura,wikidata/Q60474096,Bengura,2026-12-24
+rs-bhairab-bazar-junction,wikidata/Q60433052,Bhairab Bazar Junction,2026-12-24
+rs-bhanga,wikidata/Q60473925,Bhanga,2026-12-24
+rs-bhanga-junction,wikidata/Q111909070,Bhanga Junction,2026-12-24
+rs-bhangura,wikidata/Q63283643,Bhangura,2026-12-24
+rs-bhanugach,wikidata/Q60433081,Bhanugach,2026-12-24
+rs-bhatera,wikidata/Q60474023,Bhatera,2026-12-24
+rs-bhatiapara,wikidata/Q60433142,Bhatiapara,2026-12-24
+rs-bhatshala,wikidata/Q60474010,Bhatshala,2026-12-24
+rs-bhawal-gazipur,wikidata/Q60454801,Bhawal Gazipur,2026-12-24
+rs-bheramara,wikidata/Q25587736,Bheramara,2026-12-24
+rs-bhomradaha,wikidata/Q60454777,Bhomradaha,2026-12-24
+rs-bhotemari,wikidata/Q60473961,Bhotemari,2026-12-24
+rs-bhowanipur,wikidata/Q60454776,Bhowanipur,2026-12-24
+rs-bhuiyapur,wikidata/Q60433082,Bhuiyapur,2026-12-24
+rs-bidyaganj,wikidata/Q63185496,Bidyaganj,2026-12-24
+rs-bijoy-sarani,wikidata/Q115951628,Bijoy Sarani,2026-12-24
+rs-bipulashar,wikidata/Q60474072,Bipulashar,2026-12-24
+rs-biral,wikidata/Q15199362,Biral,2026-12-24
+rs-birampur,wikidata/Q60433129,Birampur,2026-12-24
+rs-birkutsha,wikidata/Q63312572,Birkutsha,2026-12-24
+rs-biska,wikidata/Q63199446,Biska,2026-12-24
+rs-boalmari-bazar,wikidata/Q60433140,Boalmari bazar,2026-12-24
+rs-bogra,wikidata/Q60433122,Bogra,2026-12-24
+rs-boira,wikidata/Q60473982,Boira,2026-12-24
+rs-bokainagar,wikidata/Q90937382,Bokainagar,2026-12-24
+rs-bonarpara,wikidata/Q60433120,Bonarpara,2026-12-24
+rs-bonomalipur,wikidata/Q60473910,Bonomalipur,2026-12-24
+rs-bozra,wikidata/Q89857635,Bozra,2026-12-24
+rs-brahmanbaria,wikidata/Q60433059,Brahmanbaria,2026-12-24
+rs-burimari,wikidata/Q4998862,Burimari,2026-12-24
+rs-chakrasala,wikidata/Q97251504,Chakrasala,2026-12-24
+rs-challisha,wikidata/Q60473996,Challisha,2026-12-24
+rs-chandpur,wikidata/Q60433093,Chandpur,2026-12-24
+rs-chandpur-court,wikidata/Q60454836,Chandpur Court,2026-12-24
+rs-chandradighlia,wikidata/Q87722582,Chandradighlia,2026-12-24
+rs-chapai-nawabganj,wikidata/Q60433096,Chapai Nawabganj,2026-12-24
+rs-chapainawabganj,wikidata/Q131753598,Chapainawabganj,2026-12-24
+rs-chapta,wikidata/Q87722595,Chapta,2026-12-24
+rs-charia-madrasa,wikidata/Q60474093,Charia Madrasa,2026-12-24
+rs-chashara,wikidata/Q60473894,Chashara,2026-12-24
+rs-chatiyangram,wikidata/Q60473934,Chatiyangram,2026-12-24
+rs-chatmahar,wikidata/Q60433102,Chatmahar,2026-12-24
+rs-chattogram,wikidata/Q54317615,Chattogram,2026-12-24
+rs-chattogram-junction,wikidata/Q88029682,Chattogram Junction,2026-12-24
+rs-chattogram-polytechnic,wikidata/Q89853452,Chattogram Polytechnic,2026-12-24
+rs-chattogram-university,wikidata/Q25587828,Chattogram University,2026-12-24
+rs-chengutia,wikidata/Q60473901,Chengutia,2026-12-24
+rs-chhatak-bazar,wikidata/Q60454831,Chhatak Bazar,2026-12-24
+rs-chhatian,wikidata/Q85646715,Chhatian,2026-12-24
+rs-chhoto-bahirabagh,wikidata/Q87722589,Chhoto Bahirabagh,2026-12-24
+rs-chhoysuti,wikidata/Q90938645,Chhoysuti,2026-12-24
+rs-chilahati,wikidata/Q5097566,Chilahati,2026-12-24
+rs-chinki-astana,wikidata/Q60454844,Chinki Astana,2026-12-24
+rs-chirirbandar,wikidata/Q25587761,Chirirbandar,2026-12-24
+rs-chitoshi-road,wikidata/Q60433092,Chitoshi Road,2026-12-24
+rs-chittagong-cantonment,wikidata/Q60474090,Chittagong Cantonment,2026-12-24
+rs-chobbishnogor,wikidata/Q84599858,Chobbishnogor,2026-12-24
+rs-chokapon,wikidata/Q60474022,Chokapon,2026-12-24
+rs-choraikal,wikidata/Q60454767,Choraikal,2026-12-24
+rs-chowdhurani,wikidata/Q60473951,Chowdhurani,2026-12-24
+rs-chowdhury-hat,wikidata/Q97251533,Chowdhury Hat,2026-12-24
+rs-chowmuhani,wikidata/Q60454840,Chowmuhani,2026-12-24
+rs-chuadanga,wikidata/Q60433111,Chuadanga,2026-12-24
+rs-coxs-bazar,wikidata/Q102536875,Cox's Bazar,2026-12-24
+rs-cricket-stadium,wikidata/Q123485819,Cricket Stadium,2026-12-24
+rs-cumilla,wikidata/Q60354780,Cumilla,2026-12-24
+rs-dangapara,wikidata/Q85353007,Dangapara,2026-12-24
+rs-darshana,wikidata/Q5225536,Darshana,2026-12-24
+rs-darshana-halt,wikidata/Q60473887,Darshana Halt,2026-12-24
+rs-darshana-junction,wikidata/Q85371554,Darshana Junction,2026-12-24
+rs-darwani,wikidata/Q63314379,Darwani,2026-12-24
+rs-dashuria,wikidata/Q60473970,Dashuria,2026-12-24
+rs-daulatganj,wikidata/Q60454838,Daulatganj,2026-12-24
+rs-daulatkandi,wikidata/Q60474001,Daulatkandi,2026-12-24
+rs-daulatpur,wikidata/Q60433108,Daulatpur,2026-12-24
+rs-daulatpur-college,wikidata/Q60454758,Daulatpur College,2026-12-24
+rs-dewanganj,wikidata/Q60433077,Dewanganj,2026-12-24
+rs-dhaka-cantonment,wikidata/Q43401161,Dhaka Cantonment,2026-12-24
+rs-dhaka-university,wikidata/Q118235254,Dhaka University,2026-12-24
+rs-dhala,wikidata/Q25588001,Dhala,2026-12-24
+rs-dhalarchar,wikidata/Q85354628,Dhalarchar,2026-12-24
+rs-dhalghat,wikidata/Q60474097,Dhalghat,2026-12-24
+rs-dhirashram,wikidata/Q60473989,Dhirashram,2026-12-24
+rs-dilpashar,wikidata/Q60473977,Dilpashar,2026-12-24
+rs-dinajpur,wikidata/Q25587774,Dinajpur,2026-12-24
+rs-dohazari,wikidata/Q60454856,Dohazari,2026-12-24
+rs-domar,wikidata/Q60433125,Domar,2026-12-24
+rs-dublia,wikidata/Q87152194,Dublia,2026-12-24
+rs-durmut,wikidata/Q60473985,Durmut,2026-12-24
+rs-faridpur,wikidata/Q60433149,Faridpur,2026-12-24
+rs-faridpur-college,wikidata/Q60473920,Faridpur College,2026-12-24
+rs-farmgate,wikidata/Q115951774,Farmgate,2026-12-24
+rs-fatemanagar,wikidata/Q25588018,Fatemanagar,2026-12-24
+rs-fateyabad-junction,wikidata/Q60454850,Fateyabad Junction,2026-12-24
+rs-fatulla,wikidata/Q60473895,Fatulla,2026-12-24
+rs-fazilpur,wikidata/Q60474087,Fazilpur,2026-12-24
+rs-fenchuganj,wikidata/Q60454826,Fenchuganj,2026-12-24
+rs-feni,wikidata/Q60433085,Feni,2026-12-24
+rs-fouzdarhat,wikidata/Q27989498,Fouzdarhat,2026-12-24
+rs-gabtali,wikidata/Q60454788,Gabtali,2026-12-24
+rs-gachihata,wikidata/Q60433058,Gachihata,2026-12-24
+rs-gafargaon,wikidata/Q25587988,Gafargaon,2026-12-24
+rs-gafurabad,wikidata/Q60473974,Gafurabad,2026-12-24
+rs-gaibandha,wikidata/Q60433119,Gaibandha,2026-12-24
+rs-gandaria,wikidata/Q60473897,Gandaria,2026-12-24
+rs-gangasagar,wikidata/Q60474029,Gangasagar,2026-12-24
+rs-gauripur,wikidata/Q60454805,Gauripur,2026-12-24
+rs-ghorakhali,wikidata/Q87723094,Ghorakhali,2026-12-24
+rs-ghorashal,wikidata/Q60474006,Ghorashal,2026-12-24
+rs-ghorashal-flag,wikidata/Q63213703,Ghorashal Flag,2026-12-24
+rs-goalanda-bazar,wikidata/Q60473918,Goalanda Bazar,2026-12-24
+rs-goalanda-ghat,wikidata/Q60433143,Goalanda Ghat,2026-12-24
+rs-gobra,wikidata/Q60473913,Gobra,2026-12-24
+rs-golabari,wikidata/Q86142884,Golabari,2026-12-24
+rs-gomdondi,wikidata/Q60474095,Gomdondi,2026-12-24
+rs-gopalganj,wikidata/Q60473914,Gopalganj,2026-12-24
+rs-guakhara,wikidata/Q60473975,Guakhara,2026-12-24
+rs-gunabati,wikidata/Q25586275,Gunabati,2026-12-24
+rs-halimpur-maksud,wikidata/Q60473999,Halimpur-Maksud,2026-12-24
+rs-halishahar,wikidata/Q105939407,Halishahar,2026-12-24
+rs-halsa,wikidata/Q60454763,Halsa,2026-12-24
+rs-harashpur,wikidata/Q60433066,Harashpur,2026-12-24
+rs-harian,wikidata/Q60454769,Harian,2026-12-24
+rs-harinarayanpur,wikidata/Q60474075,Harinarayanpur,2026-12-24
+rs-hasanganj,wikidata/Q85357419,Hasanganj,2026-12-24
+rs-hasanpur,wikidata/Q60433080,Hasanpur,2026-12-24
+rs-hashimpur,wikidata/Q105939405,Hashimpur,2026-12-24
+rs-hathazari,wikidata/Q60454851,Hathazari,2026-12-24
+rs-hatibandha,wikidata/Q60433151,Hatibandha,2026-12-24
+rs-hatubhanga,wikidata/Q60474004,Hatubhanga,2026-12-24
+rs-haziganj,wikidata/Q60433094,Haziganj,2026-12-24
+rs-helaliar-hat,wikidata/Q63313197,Helaliar Hat,2026-12-24
+rs-hemnagar,wikidata/Q60454792,Hemnagar,2026-12-24
+rs-hili,wikidata/Q5761868,Hili,2026-12-24
+rs-hironpur,wikidata/Q60473995,Hironpur,2026-12-24
+rs-ibrahimabad,wikidata/Q60433083,Ibrahimabad,2026-12-24
+rs-ijjotpur,wikidata/Q63183607,Ijjotpur,2026-12-24
+rs-imambari,wikidata/Q60474030,Imambari,2026-12-24
+rs-ishwardi-bypass,wikidata/Q60433101,Ishwardi Bypass,2026-12-24
+rs-ishwarganj,wikidata/Q60454813,Ishwarganj,2026-12-24
+rs-islampurbazar,wikidata/Q60433075,Islampurbazar,2026-12-24
+rs-iswardi,wikidata/Q6089548,Iswardi,2026-12-24
+rs-itakhola,wikidata/Q60474015,Itakhola,2026-12-24
+rs-jafarpur,wikidata/Q16953323,Jafarpur,2026-12-24
+rs-jafarshahi,wikidata/Q87151193,Jafarshahi,2026-12-24
+rs-jagannathganj-bazar,wikidata/Q60454793,Jagannathganj bazar,2026-12-24
+rs-jagati,wikidata/Q60473906,Jagati,2026-12-24
+rs-jalsuka,wikidata/Q60473993,Jalsuka,2026-12-24
+rs-jamalganj,wikidata/Q16956696,Jamalganj,2026-12-24
+rs-jamalpur,wikidata/Q60433069,Jamalpur,2026-12-24
+rs-jamalpur-court,wikidata/Q60454796,Jamalpur Court,2026-12-24
+rs-jamdia,wikidata/Q111928435,Jamdia,2026-12-24
+rs-jamtail,wikidata/Q60433105,Jamtail,2026-12-24
+rs-janalihat,wikidata/Q60454854,Janalihat,2026-12-24
+rs-jaria-jhanjail,wikidata/Q60454808,Jaria Jhanjail,2026-12-24
+rs-jashore-cantonment,wikidata/Q60473893,Jashore Cantonment,2026-12-24
+rs-jashore-junction,wikidata/Q29467789,Jashore Junction,2026-12-24
+rs-jhautala,wikidata/Q60474089,Jhautala,2026-12-24
+rs-jhikargacha,wikidata/Q60433160,Jhikargacha,2026-12-24
+rs-jinardi,wikidata/Q60454821,Jinardi,2026-12-24
+rs-jobra,wikidata/Q60474092,Jobra,2026-12-24
+rs-joydebpur-junction,wikidata/Q15229798,Joydebpur Junction,2026-12-24
+rs-joypurhat,wikidata/Q16969201,Joypurhat,2026-12-24
+rs-joyrampur,wikidata/Q60473904,Joyrampur,2026-12-24
+rs-kahalu,wikidata/Q60454789,Kahalu,2026-12-24
+rs-kaibalyadham,wikidata/Q89854272,Kaibalyadham,2026-12-24
+rs-kakina,wikidata/Q60473959,Kakina,2026-12-24
+rs-kakon-haat,wikidata/Q60433098,Kakon Haat,2026-12-24
+rs-kaliakair-hi-tech-city,wikidata/Q83850894,Kaliakair Hi-Tech City,2026-12-24
+rs-kalidaha,wikidata/Q60474086,Kalidaha,2026-12-24
+rs-kalikaprasad,wikidata/Q90939119,Kalikaprasad,2026-12-24
+rs-kalukhali-junction,wikidata/Q60433137,Kalukhali Junction,2026-12-24
+rs-kamalapur,wikidata/Q6355669,Kamalapur,2026-12-24
+rs-kamarpara,wikidata/Q60473952,Kamarpara,2026-12-24
+rs-kanchan-junction,wikidata/Q25587778,Kanchan Junction,2026-12-24
+rs-kanchannagar,wikidata/Q105939403,Kanchannagar,2026-12-24
+rs-kaoraid,wikidata/Q60454798,Kaoraid,2026-12-24
+rs-karwan-bazar,wikidata/Q118707324,Karwan Bazar,2026-12-24
+rs-kasba,wikidata/Q60433065,Kasba,2026-12-24
+rs-kashiani-junction,wikidata/Q60433141,Kashiani Junction,2026-12-24
+rs-kashimnagar,wikidata/Q63228689,Kashimnagar,2026-12-24
+rs-kashinathapur,wikidata/Q87151681,Kashinathapur,2026-12-24
+rs-katagorh,wikidata/Q87722706,Katagorh,2026-12-24
+rs-katirhat,wikidata/Q89850134,Katirhat,2026-12-24
+rs-kaugao,wikidata/Q25587779,Kaugao,2026-12-24
+rs-kaunia-junction,wikidata/Q60433116,Kaunia Junction,2026-12-24
+rs-kazanche-gow,wikidata/Q60474025,Kazanche Gow,2026-12-24
+rs-kazipara,wikidata/Q113968521,Kazipara,2026-12-24
+rs-kendua-bazar,wikidata/Q60473984,Kendua Bazar,2026-12-24
+rs-keraniganj,wikidata/Q111909064,Keraniganj,2026-12-24
+rs-khanabari,wikidata/Q60454820,Khanabari,2026-12-24
+rs-khanhat,wikidata/Q105939404,Khanhat,2026-12-24
+rs-khankhanapur,wikidata/Q60433145,Khankhanapur,2026-12-24
+rs-khanmohona,wikidata/Q89849635,Khanmohona,2026-12-24
+rs-kharana,wikidata/Q97251477,Kharana,2026-12-24
+rs-khatra,wikidata/Q87722564,Khatra,2026-12-24
+rs-khayratnagar,wikidata/Q85352602,Khayratnagar,2026-12-24
+rs-khila,wikidata/Q60474070,Khila,2026-12-24
+rs-khoksa,wikidata/Q60433136,Khoksa,2026-12-24
+rs-kholahati,wikidata/Q60433154,Kholahati,2026-12-24
+rs-khulna,wikidata/Q29467787,Khulna,2026-12-24
+rs-kishoreganj,wikidata/Q60433060,Kishoreganj,2026-12-24
+rs-korotia,wikidata/Q60473992,Korotia,2026-12-24
+rs-kotchandpur,wikidata/Q60433110,Kotchandpur,2026-12-24
+rs-kulaura-junction,wikidata/Q60433089,Kulaura Junction,2026-12-24
+rs-kuliarchar,wikidata/Q60433053,Kuliarchar,2026-12-24
+rs-kumarkhali,wikidata/Q60433135,Kumarkhali,2026-12-24
+rs-kumira,wikidata/Q60454847,Kumira,2026-12-24
+rs-kuptala,wikidata/Q60473953,Kuptala,2026-12-24
+rs-kurigram,wikidata/Q60454782,Kurigram,2026-12-24
+rs-kushtia,wikidata/Q60454764,Kushtia,2026-12-24
+rs-kushtia-court,wikidata/Q25587723,Kushtia Court,2026-12-24
+rs-lahiri-mohanpur,wikidata/Q60473978,Lahiri Mohanpur,2026-12-24
+rs-laksam-junction,wikidata/Q18344863,Laksam Junction,2026-12-24
+rs-lalitnagar,wikidata/Q60473927,Lalitnagar,2026-12-24
+rs-lalmai,wikidata/Q60454835,Lalmai,2026-12-24
+rs-lalmonirhat,wikidata/Q6480542,Lalmonirhat,2026-12-24
+rs-langla,wikidata/Q60474021,Langla,2026-12-24
+rs-laskarpur,wikidata/Q85646772,Laskarpur,2026-12-24
+rs-lokmanpur,wikidata/Q60433164,Lokmanpur,2026-12-24
+rs-machpara,wikidata/Q60473907,Machpara,2026-12-24
+rs-madhnagar,wikidata/Q60433133,Madhnagar,2026-12-24
+rs-madhukhali,wikidata/Q60433139,Madhukhali,2026-12-24
+rs-mahendranagar,wikidata/Q60433165,Mahendranagar,2026-12-24
+rs-maheshpur,wikidata/Q131696650,Maheshpur,2026-12-24
+rs-mahimaganj,wikidata/Q60433156,Mahimaganj,2026-12-24
+rs-maijdee,wikidata/Q60474073,Maijdee,2026-12-24
+rs-maijdi-court,wikidata/Q60454841,Maijdi Court,2026-12-24
+rs-maijgaon,wikidata/Q60433090,Maijgaon,2026-12-24
+rs-mainamati,wikidata/Q60474036,Mainamati,2026-12-24
+rs-majhgram-junction,wikidata/Q60473973,Majhgram Junction,2026-12-24
+rs-malanchi,wikidata/Q60473929,Malanchi,2026-12-24
+rs-mandabag,wikidata/Q60474032,Mandabag,2026-12-24
+rs-mangolpur,wikidata/Q25587789,Mangolpur,2026-12-24
+rs-manikkhali,wikidata/Q60433057,Manikkhali,2026-12-24
+rs-mantala,wikidata/Q60433068,Mantala,2026-12-24
+rs-manu,wikidata/Q60474019,Manu,2026-12-24
+rs-mashakhali,wikidata/Q60473987,Mashakhali,2026-12-24
+rs-mastan-nagar,wikidata/Q89856729,Mastan Nagar,2026-12-24
+rs-mauchak,wikidata/Q60433115,Mauchak,2026-12-24
+rs-mawa,wikidata/Q111909067,Mawa,2026-12-24
+rs-meher,wikidata/Q60433091,Meher,2026-12-24
+rs-meherullanagar,wikidata/Q60473892,Meherullanagar,2026-12-24
+rs-melandaha-bazar,wikidata/Q60433071,Melandaha Bazar,2026-12-24
+rs-merasani,wikidata/Q60474012,Merasani,2026-12-24
+rs-methikanda,wikidata/Q60454819,Methikanda,2026-12-24
+rs-mirbagh,wikidata/Q85351021,Mirbagh,2026-12-24
+rs-mirpur,wikidata/Q60433114,Mirpur,2026-12-24
+rs-mirpur-10,wikidata/Q87791117,Mirpur-10,2026-12-24
+rs-mirpur-11,wikidata/Q87791011,Mirpur-11,2026-12-24
+rs-mirsarai,wikidata/Q60454845,Mirsarai,2026-12-24
+rs-mirzaganj,wikidata/Q60473947,Mirzaganj,2026-12-24
+rs-mirzapur,wikidata/Q60433107,Mirzapur,2026-12-24
+rs-mobarakganj,wikidata/Q60433109,Mobarakganj,2026-12-24
+rs-modhu-road,wikidata/Q60433095,Modhu Road,2026-12-24
+rs-mogla-bazar,wikidata/Q60474024,Mogla Bazar,2026-12-24
+rs-mohanganj,wikidata/Q60454812,Mohanganj,2026-12-24
+rs-mohera,wikidata/Q60473991,Mohera,2026-12-24
+rs-moishadi,wikidata/Q60474069,Moishadi,2026-12-24
+rs-mollapara,wikidata/Q60473936,Mollapara,2026-12-24
+rs-mominpur,wikidata/Q60454761,Mominpur,2026-12-24
+rs-monmothpur,wikidata/Q25587788,Monmothpur,2026-12-24
+rs-mosharafganj,wikidata/Q63185587,Mosharafganj,2026-12-24
+rs-moshiurnagar,wikidata/Q63185537,Moshiurnagar,2026-12-24
+rs-motijheel,wikidata/Q86800867,Motijheel,2026-12-24
+rs-muhuriganj,wikidata/Q60454843,Muhuriganj,2026-12-24
+rs-muksudpur,wikidata/Q131696653,Muksudpur,2026-12-24
+rs-mukundpur,wikidata/Q60433064,Mukundpur,2026-12-24
+rs-muladuli,wikidata/Q60433130,Muladuli,2026-12-24
+rs-munshiganj,wikidata/Q60454762,Munshiganj,2026-12-24
+rs-musuli,wikidata/Q63200799,Musuli,2026-12-24
+rs-mymensingh-junction,wikidata/Q25588014,Mymensingh Junction,2026-12-24
+rs-mymensingh-road,wikidata/Q60454797,Mymensingh Road,2026-12-24
+rs-nabharan,wikidata/Q60433161,Nabharan,2026-12-24
+rs-nachole,wikidata/Q60433162,Nachole,2026-12-24
+rs-nagarkanda,wikidata/Q111928428,Nagarkanda,2026-12-24
+rs-nalchhata,wikidata/Q63198015,Nalchhata,2026-12-24
+rs-naldanga,wikidata/Q60454785,Naldanga,2026-12-24
+rs-naldanga-hat,wikidata/Q60473932,Naldanga Hat,2026-12-24
+rs-naliagram,wikidata/Q60473908,Naliagram,2026-12-24
+rs-namurirhat,wikidata/Q85352146,Namurirhat,2026-12-24
+rs-nandail-road,wikidata/Q60454816,Nandail Road,2026-12-24
+rs-nandangachi,wikidata/Q60454768,Nandangachi,2026-12-24
+rs-nandina,wikidata/Q60433067,Nandina,2026-12-24
+rs-nangolkot,wikidata/Q60433079,Nangolkot,2026-12-24
+rs-naoti,wikidata/Q60474077,Naoti,2026-12-24
+rs-narail,wikidata/Q111928434,Narail,2026-12-24
+rs-narayanganj,wikidata/Q30640895,Narayanganj,2026-12-24
+rs-narsingdi,wikidata/Q60433051,Narsingdi,2026-12-24
+rs-narundi,wikidata/Q60473986,Narundi,2026-12-24
+rs-nasratpur,wikidata/Q60454790,Nasratpur,2026-12-24
+rs-natherpetua,wikidata/Q60433087,Natherpetua,2026-12-24
+rs-natore,wikidata/Q60433123,Natore,2026-12-24
+rs-nayaniburuz,wikidata/Q60473943,Nayaniburuz,2026-12-24
+rs-nazirhat,wikidata/Q60454853,Nazirhat,2026-12-24
+rs-netrokona,wikidata/Q60454811,Netrokona,2026-12-24
+rs-netrokona-court,wikidata/Q60454810,Netrokona Court,2026-12-24
+rs-nilganj,wikidata/Q60454817,Nilganj,2026-12-24
+rs-nilphamari,wikidata/Q60433126,Nilphamari,2026-12-24
+rs-nilphamari-college,wikidata/Q60473944,Nilphamari College,2026-12-24
+rs-nimtala,wikidata/Q111909065,Nimtala,2026-12-24
+rs-nimtali-bazar,wikidata/Q63185512,Nimtali Bazar,2026-12-24
+rs-nizampur,wikidata/Q60473928,Nizampur,2026-12-24
+rs-nizampur-college,wikidata/Q89856122,Nizampur College,2026-12-24
+rs-noakhali,wikidata/Q60433088,Noakhali,2026-12-24
+rs-noapara,wikidata/Q60433070,Noapara,2026-12-24
+rs-nowapara,wikidata/Q60454823,Nowapara,2026-12-24
+rs-pabna,wikidata/Q60473972,Pabna,2026-12-24
+rs-pachpir,wikidata/Q85355249,Pachpir,2026-12-24
+rs-pachpir-mazar,wikidata/Q85356138,Pachpir mazar,2026-12-24
+rs-pachuria,wikidata/Q60433144,Pachuria,2026-12-24
+rs-padma,wikidata/Q111909068,Padma,2026-12-24
+rs-padmabila-junction,wikidata/Q111928436,Padmabila Junction,2026-12-24
+rs-paghachang,wikidata/Q60474008,Paghachang,2026-12-24
+rs-pagla,wikidata/Q60473896,Pagla,2026-12-24
+rs-pahartali,wikidata/Q60454848,Pahartali,2026-12-24
+rs-pakshi,wikidata/Q60433134,Pakshi,2026-12-24
+rs-pallabi,wikidata/Q87790875,Pallabi,2026-12-24
+rs-panchagarh,wikidata/Q60454780,Panchagarh,2026-12-24
+rs-panchbibi,wikidata/Q16948392,Panchbibi,2026-12-24
+rs-pangsha,wikidata/Q25587759,Pangsha,2026-12-24
+rs-parbatipur,wikidata/Q25587764,Parbatipur,2026-12-24
+rs-patgram,wikidata/Q60433150,Patgram,2026-12-24
+rs-patia,wikidata/Q60454855,Patia,2026-12-24
+rs-phulbari,wikidata/Q60433128,Phulbari,2026-12-24
+rs-phultola,wikidata/Q60473902,Phultola,2026-12-24
+rs-pirgacha,wikidata/Q60433117,Pirgacha,2026-12-24
+rs-pirganj,wikidata/Q25587614,Pirganj,2026-12-24
+rs-piyarpur,wikidata/Q60433063,Piyarpur,2026-12-24
+rs-poradah-junction,wikidata/Q60433113,Poradah Junction,2026-12-24
+rs-pubail,wikidata/Q60454822,Pubail,2026-12-24
+rs-pukuria,wikidata/Q60473924,Pukuria,2026-12-24
+rs-purbadhala,wikidata/Q60454807,Purbadhala,2026-12-24
+rs-qismat,wikidata/Q85350029,Qismat,2026-12-24
+rs-raghabpur,wikidata/Q87152372,Raghabpur,2026-12-24
+rs-raisbagh,wikidata/Q85352017,Raisbagh,2026-12-24
+rs-rajapur,wikidata/Q60454834,Rajapur,2026-12-24
+rs-rajarhat,wikidata/Q60473967,Rajarhat,2026-12-24
+rs-rajbari,wikidata/Q31725776,Rajbari,2026-12-24
+rs-rajendrapur,wikidata/Q60454800,Rajendrapur,2026-12-24
+rs-rajshahi,wikidata/Q25588125,Rajshahi,2026-12-24
+rs-rajshahi-court,wikidata/Q60433163,Rajshahi Court,2026-12-24
+rs-rajshahi-university,wikidata/Q60473926,Rajshahi University,2026-12-24
+rs-ramdia,wikidata/Q87723101,Ramdia,2026-12-24
+rs-ramna-bazar,wikidata/Q60454784,Ramna Bazar,2026-12-24
+rs-rangpur,wikidata/Q60433131,Rangpur,2026-12-24
+rs-raninagar,wikidata/Q60454773,Raninagar,2026-12-24
+rs-rashidpur,wikidata/Q60474018,Rashidpur,2026-12-24
+rs-rohanpur,wikidata/Q15272990,Rohanpur,2026-12-24
+rs-ruhia,wikidata/Q60454779,Ruhia,2026-12-24
+rs-rupdia,wikidata/Q60473900,Rupdia,2026-12-24
+rs-sadar-rasulpur,wikidata/Q60474035,Sadar Rasulpur,2026-12-24
+rs-safdarpur,wikidata/Q60473889,Safdarpur,2026-12-24
+rs-sahatali,wikidata/Q60474068,Sahatali,2026-12-24
+rs-said-ahmmad-college,wikidata/Q97383648,Said Ahmmad College,2026-12-24
+rs-saldanadi,wikidata/Q60474033,Saldanadi,2026-12-24
+rs-salop,wikidata/Q60473980,Salop,2026-12-24
+rs-santahar-junction,wikidata/Q7420007,Santahar Junction,2026-12-24
+rs-sararchar,wikidata/Q60433055,Sararchar,2026-12-24
+rs-sardah-road,wikidata/Q60433099,Sardah Road,2026-12-24
+rs-sarishabari,wikidata/Q60433073,Sarishabari,2026-12-24
+rs-sarkarhat,wikidata/Q60474094,Sarkarhat,2026-12-24
+rs-sashidal,wikidata/Q60474034,Sashidal,2026-12-24
+rs-satair,wikidata/Q87722952,Satair,2026-12-24
+rs-satgaon,wikidata/Q60454824,Satgaon,2026-12-24
+rs-satiajuri,wikidata/Q85646978,Satiajuri,2026-12-24
+rs-satkania,wikidata/Q122349899,Satkania,2026-12-24
+rs-satkhamair,wikidata/Q60473988,Satkhamair,2026-12-24
+rs-setabgonj,wikidata/Q25587787,Setabgonj,2026-12-24
+rs-shadanandapur,wikidata/Q60433106,Shadanandapur,2026-12-24
+rs-shahagola,wikidata/Q60473933,Shahagola,2026-12-24
+rs-shahapur,wikidata/Q60474013,Shahapur,2026-12-24
+rs-shahbagh,wikidata/Q118702611,Shahbagh,2026-12-24
+rs-shaheed-wasim,wikidata/Q60454849,Shaheed Wasim,2026-12-24
+rs-shahid-borhan-nagar,wikidata/Q60473962,Shahid Borhan Nagar,2026-12-24
+rs-shahid-nagar,wikidata/Q87150960,Shahid nagar,2026-12-24
+rs-shahjibazar,wikidata/Q60433072,Shahjibazar,2026-12-24
+rs-shahrasti-road,wikidata/Q60474039,Shahrasti Road,2026-12-24
+rs-shaistaganj-junction,wikidata/Q60433074,Shaistaganj Junction,2026-12-24
+rs-shalmara-halt,wikidata/Q85356836,Shalmara Halt,2026-12-24
+rs-shambuganj,wikidata/Q60454804,Shambuganj,2026-12-24
+rs-shamganj-junction,wikidata/Q60454806,Shamganj Junction,2026-12-24
+rs-shamshernagar,wikidata/Q60433086,Shamshernagar,2026-12-24
+rs-sharatnagar,wikidata/Q60473976,Sharatnagar,2026-12-24
+rs-sharshadi,wikidata/Q60474079,Sharshadi,2026-12-24
+rs-shathia-rajapur,wikidata/Q87151684,Shathia rajapur,2026-12-24
+rs-shewrapara,wikidata/Q113968661,Shewrapara,2026-12-24
+rs-shibchar,wikidata/Q131515305,Shibchar,2026-12-24
+rs-shibganj,wikidata/Q60473940,Shibganj,2026-12-24
+rs-shyampur,wikidata/Q60473948,Shyampur,2026-12-24
+rs-shyampur-baraitala,wikidata/Q97252615,Shyampur Baraitala,2026-12-24
+rs-singardabarihat,wikidata/Q60473966,Singardabarihat,2026-12-24
+rs-singerbill,wikidata/Q60474011,Singerbill,2026-12-24
+rs-singia-junction,wikidata/Q131605871,Singia Junction,2026-12-24
+rs-sirajganj-bazar,wikidata/Q60454791,Sirajganj Bazar,2026-12-24
+rs-sirajganj-raipur,wikidata/Q60473981,Sirajganj Raipur,2026-12-24
+rs-sitakunda,wikidata/Q60454846,Sitakunda,2026-12-24
+rs-sitlai,wikidata/Q60454771,Sitlai,2026-12-24
+rs-sohagi,wikidata/Q63200574,Sohagi,2026-12-24
+rs-sonaimuri,wikidata/Q60454839,Sonaimuri,2026-12-24
+rs-sonatola,wikidata/Q60433121,Sonatola,2026-12-24
+rs-sreemangal,wikidata/Q60433078,Sreemangal,2026-12-24
+rs-sreenagar,wikidata/Q131388563,Sreenagar,2026-12-24
+rs-srinidhi,wikidata/Q60474002,Srinidhi,2026-12-24
+rs-sripur,wikidata/Q60454799,Sripur,2026-12-24
+rs-sukhanpukur,wikidata/Q85356332,Sukhanpukur,2026-12-24
+rs-sultanpur-school,wikidata/Q60473938,Sultanpur School,2026-12-24
+rs-sundarpur,wikidata/Q60473890,Sundarpur,2026-12-24
+rs-suryanagar,wikidata/Q60473916,Suryanagar,2026-12-24
+rs-sutang,wikidata/Q60474016,Sutang,2026-12-24
+rs-sutiakhali,wikidata/Q25587793,Sutiakhali,2026-12-24
+rs-syedabad,wikidata/Q60433084,Syedabad,2026-12-24
+rs-syedpur,wikidata/Q60433127,Syedpur,2026-12-24
+rs-sylhet,wikidata/Q39407079,Sylhet,2026-12-24
+rs-talma,wikidata/Q60473922,Talma,2026-12-24
+rs-talora,wikidata/Q60433157,Talora,2026-12-24
+rs-talshahar,wikidata/Q60474007,Talshahar,2026-12-24
+rs-tangail,wikidata/Q23662442,Tangail,2026-12-24
+rs-tarakandi,wikidata/Q60433076,Tarakandi,2026-12-24
+rs-tatibondo,wikidata/Q87152071,Tatibondo,2026-12-24
+rs-tebunia,wikidata/Q60473971,Tebunia,2026-12-24
+rs-tejgaon,wikidata/Q60454803,Tejgaon,2026-12-24
+rs-teliapara,wikidata/Q60474014,Teliapara,2026-12-24
+rs-thakurakona,wikidata/Q60473998,Thakurakona,2026-12-24
+rs-thakurgaon-road,wikidata/Q131632273,Thakurgaon Road,2026-12-24
+rs-tilagaon,wikidata/Q60454825,Tilagaon,2026-12-24
+rs-tilakpur,wikidata/Q16953258,Tilakpur,2026-12-24
+rs-tista-junction,wikidata/Q60433166,Tista Junction,2026-12-24
+rs-tograihat,wikidata/Q60473968,Tograihat,2026-12-24
+rs-tongi-junction,wikidata/Q60454802,Tongi Junction,2026-12-24
+rs-toronibari,wikidata/Q60473946,Toronibari,2026-12-24
+rs-trimohoni-junction,wikidata/Q60454786,Trimohoni Junction,2026-12-24
+rs-tushbhandar,wikidata/Q60433152,Tushbhandar,2026-12-24
+rs-ulipur,wikidata/Q60454783,Ulipur,2026-12-24
+rs-ullapara,wikidata/Q60433104,Ullapara,2026-12-24
+rs-uthali,wikidata/Q60473888,Uthali,2026-12-24
+rs-uttara-center,wikidata/Q87790476,Uttara Center,2026-12-24
+rs-uttara-north,wikidata/Q86800436,Uttara North,2026-12-24
+rs-uttara-south,wikidata/Q87790699,Uttara South,2026-12-24
+rs-vatiari,wikidata/Q89854455,Vatiari,2026-12-24
+rs-velurpara,wikidata/Q60473956,Velurpara,2026-12-24
+rs-wouruk,wikidata/Q60474066,Wouruk,2026-12-24
+rs-yeasinpur,wikidata/Q60473931,Yeasinpur,2026-12-24
 un-10040913,bbs/10040913,Amtali,2026-12-22
 un-10040915,bbs/10040915,Arpangasia,2026-12-22
 un-10040923,bbs/10040923,Athrogasia,2026-12-22
@@ -6538,3 +7064,178 @@ up-60910062,bbs/60910062,Sylhet Sadar,2026-12-22
 up-60910094,bbs/60910094,Zakiganj,2026-12-22
 up-x0001,nuhil/upazilas/496,Ruhia,2026-12-22
 up-x0002,nuhil/upazilas/497,Bhulli,2026-12-22
+uv-ahsania-mission-university-of-science-and-technology,university/ahsania-mission-university-of-science-and-technology,Ahsania Mission University of Science and Technology,2026-12-24
+uv-ahsanullah-university-of-science-and-technology,university/ahsanullah-university-of-science-and-technology,Ahsanullah University of Science and Technology,2026-12-24
+uv-american-international-university-bangladesh,university/american-international-university-bangladesh,American International University-Bangladesh,2026-12-24
+uv-anwer-khan-modern-university,university/anwer-khan-modern-university,Anwer Khan Modern University,2026-12-24
+uv-asa-university-bangladesh,university/asa-university-bangladesh,ASA University Bangladesh,2026-12-24
+uv-asian-university-for-women,university/asian-university-for-women,Asian University for Women,2026-12-24
+uv-asian-university-of-bangladesh,university/asian-university-of-bangladesh,Asian University of Bangladesh,2026-12-24
+uv-atish-dipankar-university-of-science-and-technology,university/atish-dipankar-university-of-science-and-technology,Atish Dipankar University of Science & Technology,2026-12-24
+uv-aviation-and-aerospace-university-bangladesh,university/aviation-and-aerospace-university-bangladesh,"Aviation and Aerospace University, Bangladesh",2026-12-24
+uv-bandarban-university,university/bandarban-university,Bandarban University,2026-12-24
+uv-bangladesh-agricultural-university,university/bangladesh-agricultural-university,Bangladesh Agricultural University,2026-12-24
+uv-bangladesh-army-international-university-of-science-and-technology,university/bangladesh-army-international-university-of-science-and-technology,Bangladesh Army International University of Science & Technology,2026-12-24
+uv-bangladesh-army-university-of-engineering-and-technology,university/bangladesh-army-university-of-engineering-and-technology,Bangladesh Army University of Engineering and Technology,2026-12-24
+uv-bangladesh-army-university-of-science-and-technology,university/bangladesh-army-university-of-science-and-technology,Bangladesh Army University of Science and Technology,2026-12-24
+uv-bangladesh-army-university-of-science-and-technology-khulna,university/bangladesh-army-university-of-science-and-technology-khulna,"Bangladesh Army University of Science and Technology, Khulna",2026-12-24
+uv-bangladesh-islami-university,university/bangladesh-islami-university,Bangladesh Islami University,2026-12-24
+uv-bangladesh-maritime-university,university/bangladesh-maritime-university,Bangladesh Maritime University,2026-12-24
+uv-bangladesh-medical-university,university/bangladesh-medical-university,Bangladesh Medical University,2026-12-24
+uv-bangladesh-open-university,university/bangladesh-open-university,Bangladesh Open University,2026-12-24
+uv-bangladesh-university,university/bangladesh-university,Bangladesh University,2026-12-24
+uv-bangladesh-university-of-business-and-technology,university/bangladesh-university-of-business-and-technology,Bangladesh University of Business & Technology,2026-12-24
+uv-bangladesh-university-of-engineering-and-technology,university/bangladesh-university-of-engineering-and-technology,Bangladesh University of Engineering & Technology,2026-12-24
+uv-bangladesh-university-of-health-sciences,university/bangladesh-university-of-health-sciences,Bangladesh University of Health Sciences,2026-12-24
+uv-bangladesh-university-of-professionals,university/bangladesh-university-of-professionals,Bangladesh University of Professionals,2026-12-24
+uv-bangladesh-university-of-textiles,university/bangladesh-university-of-textiles,Bangladesh University of Textiles,2026-12-24
+uv-begum-rokeya-university-rangpur,university/begum-rokeya-university-rangpur,"Begum Rokeya University, Rangpur",2026-12-24
+uv-bgc-trust-university-bangladesh,university/bgc-trust-university-bangladesh,BGC Trust University Bangladesh,2026-12-24
+uv-bgmea-university-of-fashion-and-technology,university/bgmea-university-of-fashion-and-technology,BGMEA University of Fashion & Technology,2026-12-24
+uv-brac-university,university/brac-university,BRAC University,2026-12-24
+uv-brahmaputra-international-university,university/brahmaputra-international-university,Brahmaputra International University,2026-12-24
+uv-britannia-university,university/britannia-university,Britannia University,2026-12-24
+uv-canadian-university-of-bangladesh,university/canadian-university-of-bangladesh,Canadian University of Bangladesh,2026-12-24
+uv-ccn-university-of-science-and-technology,university/ccn-university-of-science-and-technology,CCN University of Science & Technology,2026-12-24
+uv-central-university-of-science-and-technology,university/central-university-of-science-and-technology,Central University of Science and Technology,2026-12-24
+uv-central-womens-university,university/central-womens-university,Central Women's University,2026-12-24
+uv-chandpur-science-and-technology-university,university/chandpur-science-and-technology-university,Chandpur Science and Technology University,2026-12-24
+uv-chattogram-bgmea-university-of-fashion-and-technology,university/chattogram-bgmea-university-of-fashion-and-technology,Chattogram BGMEA University of Fashion and Technology,2026-12-24
+uv-chittagong-independent-university,university/chittagong-independent-university,Chittagong Independent University,2026-12-24
+uv-chittagong-medical-university,university/chittagong-medical-university,Chittagong Medical University,2026-12-24
+uv-chittagong-university-of-engineering-and-technology,university/chittagong-university-of-engineering-and-technology,Chittagong University of Engineering & Technology,2026-12-24
+uv-chittagong-veterinary-and-animal-sciences-university,university/chittagong-veterinary-and-animal-sciences-university,Chittagong Veterinary and Animal Sciences University,2026-12-24
+uv-city-university,university/city-university,City University,2026-12-24
+uv-comilla-university,university/comilla-university,Comilla University,2026-12-24
+uv-coxs-bazar-international-university,university/coxs-bazar-international-university,Cox's Bazar International University,2026-12-24
+uv-daffodil-international-university,university/daffodil-international-university,Daffodil International University,2026-12-24
+uv-dhaka-central-university,university/dhaka-central-university,Dhaka Central University,2026-12-24
+uv-dhaka-international-university,university/dhaka-international-university,Dhaka International University,2026-12-24
+uv-dhaka-university-of-engineering-and-technology,university/dhaka-university-of-engineering-and-technology,Dhaka University of Engineering & Technology,2026-12-24
+uv-dr-momtaz-begum-university-of-science-and-technology,university/dr-momtaz-begum-university-of-science-and-technology,Dr. Momtaz Begum University of Science and Technology,2026-12-24
+uv-east-delta-university,university/east-delta-university,East Delta University,2026-12-24
+uv-east-west-university,university/east-west-university,East West University,2026-12-24
+uv-eastern-university,university/eastern-university,Eastern University,2026-12-24
+uv-eco-university-of-science-and-technology,university/eco-university-of-science-and-technology,Eco University of Science and Technology,2026-12-24
+uv-european-university-of-bangladesh,university/european-university-of-bangladesh,European University of Bangladesh,2026-12-24
+uv-exim-bank-agricultural-university-bangladesh,university/exim-bank-agricultural-university-bangladesh,"Exim Bank Agricultural University, Bangladesh",2026-12-24
+uv-fareast-international-university,university/fareast-international-university,Fareast International University,2026-12-24
+uv-feni-university,university/feni-university,Feni University,2026-12-24
+uv-first-capital-university-of-bangladesh,university/first-capital-university-of-bangladesh,First Capital University of Bangladesh,2026-12-24
+uv-gazipur-agricultural-university,university/gazipur-agricultural-university,Gazipur Agricultural University,2026-12-24
+uv-german-university-bangladesh,university/german-university-bangladesh,German University Bangladesh,2026-12-24
+uv-global-university-bangladesh,university/global-university-bangladesh,Global University Bangladesh,2026-12-24
+uv-gono-bishwabidyalay,university/gono-bishwabidyalay,Gono Bishwabidyalay,2026-12-24
+uv-gopalganj-science-and-technology-university,university/gopalganj-science-and-technology-university,Gopalganj Science & Technology University,2026-12-24
+uv-grameen-university,university/grameen-university,Grameen University,2026-12-24
+uv-green-university-of-bangladesh,university/green-university-of-bangladesh,Green University of Bangladesh,2026-12-24
+uv-habiganj-agricultural-university,university/habiganj-agricultural-university,Habiganj Agricultural University,2026-12-24
+uv-hajee-mohammad-danesh-science-and-technology-university,university/hajee-mohammad-danesh-science-and-technology-university,Hajee Mohammad Danesh Science & Technology University,2026-12-24
+uv-hamdard-university-bangladesh,university/hamdard-university-bangladesh,Hamdard University Bangladesh,2026-12-24
+uv-independent-university-bangladesh,university/independent-university-bangladesh,"Independent University, Bangladesh",2026-12-24
+uv-international-islami-university-of-science-and-technology-bangladesh,university/international-islami-university-of-science-and-technology-bangladesh,International Islami University of Science and Technology Bangladesh,2026-12-24
+uv-international-islamic-university-chittagong,university/international-islamic-university-chittagong,International Islamic University Chittagong,2026-12-24
+uv-international-standard-university,university/international-standard-university,International Standard University,2026-12-24
+uv-international-university-of-business-agriculture-and-technology,university/international-university-of-business-agriculture-and-technology,International University of Business Agriculture & Technology,2026-12-24
+uv-ishakha-international-university-bangladesh,university/ishakha-international-university-bangladesh,"Ishakha International University, Bangladesh",2026-12-24
+uv-islamic-arabic-university,university/islamic-arabic-university,Islamic Arabic University,2026-12-24
+uv-islamic-university-bangladesh,university/islamic-university-bangladesh,"Islamic University, Bangladesh",2026-12-24
+uv-islamic-university-of-technology,university/islamic-university-of-technology,Islamic University of Technology,2026-12-24
+uv-jagannath-university,university/jagannath-university,Jagannath University,2026-12-24
+uv-jahangirnagar-university,university/jahangirnagar-university,Jahangirnagar University,2026-12-24
+uv-jamalpur-science-and-technology-university,university/jamalpur-science-and-technology-university,Jamalpur Science & Technology University,2026-12-24
+uv-jatiya-kabi-kazi-nazrul-islam-university,university/jatiya-kabi-kazi-nazrul-islam-university,Jatiya Kabi Kazi Nazrul Islam University,2026-12-24
+uv-jessore-university-of-science-and-technology,university/jessore-university-of-science-and-technology,Jessore University of Science & Technology,2026-12-24
+uv-justice-abu-zafar-siddiquie-science-and-technology-university,university/justice-abu-zafar-siddiquie-science-and-technology-university,Justice Abu Zafar Siddiquie Science and Technology University,2026-12-24
+uv-khulna-agricultural-university,university/khulna-agricultural-university,Khulna Agricultural University,2026-12-24
+uv-khulna-khan-bahadur-ahsanullah-university,university/khulna-khan-bahadur-ahsanullah-university,Khulna Khan Bahadur Ahsanullah University,2026-12-24
+uv-khulna-medical-university,university/khulna-medical-university,Khulna Medical University,2026-12-24
+uv-khulna-university,university/khulna-university,Khulna University,2026-12-24
+uv-khulna-university-of-engineering-and-technology,university/khulna-university-of-engineering-and-technology,Khulna University of Engineering & Technology,2026-12-24
+uv-khwaja-yunus-ali-university,university/khwaja-yunus-ali-university,Khwaja Yunus Ali University,2026-12-24
+uv-kishoreganj-university,university/kishoreganj-university,Kishoreganj University,2026-12-24
+uv-kurigram-agricultural-university,university/kurigram-agricultural-university,Kurigram Agricultural University,2026-12-24
+uv-lakshmipur-science-and-technology-university,university/lakshmipur-science-and-technology-university,Lakshmipur Science & Technology University,2026-12-24
+uv-lalon-university-of-science-and-arts,university/lalon-university-of-science-and-arts,Lalon University of Science and Arts,2026-12-24
+uv-leading-university,university/leading-university,Leading University,2026-12-24
+uv-manarat-international-university,university/manarat-international-university,Manarat International University,2026-12-24
+uv-mawlana-bhashani-science-and-technology-university,university/mawlana-bhashani-science-and-technology-university,Mawlana Bhashani Science & Technology University,2026-12-24
+uv-meherpur-university,university/meherpur-university,Meherpur University,2026-12-24
+uv-metropolitan-university,university/metropolitan-university,Metropolitan University,2026-12-24
+uv-microland-university-of-science-and-technology,university/microland-university-of-science-and-technology,Microland University of Science and Technology,2026-12-24
+uv-n-p-i-university-of-bangladesh,university/n-p-i-university-of-bangladesh,N.P.I University of Bangladesh,2026-12-24
+uv-naogaon-university,university/naogaon-university,Naogaon University,2026-12-24
+uv-narayanganj-science-and-technology-university,university/narayanganj-science-and-technology-university,Narayanganj Science and Technology University,2026-12-24
+uv-national-university,university/national-university,National University,2026-12-24
+uv-netrokona-university,university/netrokona-university,Netrokona University,2026-12-24
+uv-noakhali-science-and-technology-university,university/noakhali-science-and-technology-university,Noakhali Science & Technology University,2026-12-24
+uv-north-bengal-international-university,university/north-bengal-international-university,North Bengal International University,2026-12-24
+uv-north-east-university-bangladesh,university/north-east-university-bangladesh,North East University Bangladesh,2026-12-24
+uv-north-south-university,university/north-south-university,North South University,2026-12-24
+uv-north-western-university,university/north-western-university,North Western University,2026-12-24
+uv-northern-university-bangladesh,university/northern-university-bangladesh,Northern University Bangladesh,2026-12-24
+uv-northern-university-of-business-and-technology-khulna,university/northern-university-of-business-and-technology-khulna,"Northern University of Business & Technology, Khulna",2026-12-24
+uv-notre-dame-university-bangladesh,university/notre-dame-university-bangladesh,Notre Dame University Bangladesh,2026-12-24
+uv-pabna-university-of-science-and-technology,university/pabna-university-of-science-and-technology,Pabna University of Science and Technology,2026-12-24
+uv-patuakhali-science-and-technology-university,university/patuakhali-science-and-technology-university,Patuakhali Science and Technology University,2026-12-24
+uv-pirojpur-science-and-technology-university,university/pirojpur-science-and-technology-university,Pirojpur Science & Technology University,2026-12-24
+uv-port-city-international-university,university/port-city-international-university,Port City International University,2026-12-24
+uv-premier-university,university/premier-university,Premier University,2026-12-24
+uv-presidency-university,university/presidency-university,Presidency University,2026-12-24
+uv-prime-university,university/prime-university,Prime University,2026-12-24
+uv-primeasia-university,university/primeasia-university,Primeasia University,2026-12-24
+uv-pundra-university-of-science-and-technology,university/pundra-university-of-science-and-technology,Pundra University of Science & Technology,2026-12-24
+uv-r-p-shaha-university,university/r-p-shaha-university,R. P. Shaha University,2026-12-24
+uv-r-t-m-al-kabir-technical-university,university/r-t-m-al-kabir-technical-university,R.T.M Al-Kabir Technical University,2026-12-24
+uv-rabindra-maitree-university-kushtia,university/rabindra-maitree-university-kushtia,"Rabindra Maitree University, Kushtia",2026-12-24
+uv-rabindra-university-bangladesh,university/rabindra-university-bangladesh,"Rabindra University, Bangladesh",2026-12-24
+uv-rajshahi-medical-university,university/rajshahi-medical-university,Rajshahi Medical University,2026-12-24
+uv-rajshahi-science-and-technology-university,university/rajshahi-science-and-technology-university,Rajshahi Science & Technology University,2026-12-24
+uv-rajshahi-university-of-engineering-and-technology,university/rajshahi-university-of-engineering-and-technology,Rajshahi University of Engineering & Technology,2026-12-24
+uv-rangamati-science-and-technology-university,university/rangamati-science-and-technology-university,Rangamati Science and Technology University,2026-12-24
+uv-royal-university-of-dhaka,university/royal-university-of-dhaka,Royal University of Dhaka,2026-12-24
+uv-rupayan-a-k-m-shamsuzzoha-university,university/rupayan-a-k-m-shamsuzzoha-university,Rupayan A.K.M Shamsuzzoha University,2026-12-24
+uv-shah-makhdum-management-university-rajshahi,university/shah-makhdum-management-university-rajshahi,"Shah Makhdum Management University, Rajshahi",2026-12-24
+uv-shahjalal-university-of-science-and-technology,university/shahjalal-university-of-science-and-technology,Shahjalal University of Science & Technology,2026-12-24
+uv-shanto-mariam-university-of-creative-technology,university/shanto-mariam-university-of-creative-technology,Shanto-Mariam University of Creative Technology,2026-12-24
+uv-shariatpur-agricultural-university,university/shariatpur-agricultural-university,Shariatpur Agricultural University,2026-12-24
+uv-sher-e-bangla-agricultural-university,university/sher-e-bangla-agricultural-university,Sher-e-Bangla Agricultural University,2026-12-24
+uv-sonargaon-university,university/sonargaon-university,Sonargaon University,2026-12-24
+uv-southeast-university,university/southeast-university,Southeast University,2026-12-24
+uv-southern-university-bangladesh,university/southern-university-bangladesh,Southern University Bangladesh,2026-12-24
+uv-stamford-university-bangladesh,university/stamford-university-bangladesh,Stamford University Bangladesh,2026-12-24
+uv-state-university-of-bangladesh,university/state-university-of-bangladesh,State University of Bangladesh,2026-12-24
+uv-sunamganj-science-and-technology-university,university/sunamganj-science-and-technology-university,Sunamganj Science and Technology University,2026-12-24
+uv-sylhet-agricultural-university,university/sylhet-agricultural-university,Sylhet Agricultural University,2026-12-24
+uv-sylhet-international-university,university/sylhet-international-university,Sylhet International University,2026-12-24
+uv-sylhet-medical-university,university/sylhet-medical-university,Sylhet Medical University,2026-12-24
+uv-tagore-university-of-creative-arts,university/tagore-university-of-creative-arts,Tagore University of Creative Arts,2026-12-24
+uv-teesta-university-rangpur,university/teesta-university-rangpur,"Teesta University, Rangpur",2026-12-24
+uv-thakurgaon-university,university/thakurgaon-university,Thakurgaon University,2026-12-24
+uv-the-millennium-university,university/the-millennium-university,The Millennium University,2026-12-24
+uv-the-peoples-university-of-bangladesh,university/the-peoples-university-of-bangladesh,The People's University of Bangladesh,2026-12-24
+uv-times-university-bangladesh,university/times-university-bangladesh,"Times University, Bangladesh",2026-12-24
+uv-trust-university-barishal,university/trust-university-barishal,"Trust University, Barishal",2026-12-24
+uv-united-international-university,university/united-international-university,United International University,2026-12-24
+uv-university-of-asia-pacific,university/university-of-asia-pacific,University of Asia Pacific,2026-12-24
+uv-university-of-barishal,university/university-of-barishal,University of Barishal,2026-12-24
+uv-university-of-bogura,university/university-of-bogura,University of Bogura,2026-12-24
+uv-university-of-brahmanbaria,university/university-of-brahmanbaria,University of Brahmanbaria,2026-12-24
+uv-university-of-chittagong,university/university-of-chittagong,University of Chittagong,2026-12-24
+uv-university-of-creative-technology-chittagong,university/university-of-creative-technology-chittagong,"University of Creative Technology, Chittagong",2026-12-24
+uv-university-of-development-alternative,university/university-of-development-alternative,University of Development Alternative,2026-12-24
+uv-university-of-dhaka,university/university-of-dhaka,University of Dhaka,2026-12-24
+uv-university-of-frontier-technology-bangladesh,university/university-of-frontier-technology-bangladesh,"University of Frontier Technology, Bangladesh",2026-12-24
+uv-university-of-global-village,university/university-of-global-village,University of Global Village,2026-12-24
+uv-university-of-information-technology-and-sciences,university/university-of-information-technology-and-sciences,University of Information Technology & Sciences,2026-12-24
+uv-university-of-liberal-arts-bangladesh,university/university-of-liberal-arts-bangladesh,University of Liberal Arts Bangladesh,2026-12-24
+uv-university-of-rajshahi,university/university-of-rajshahi,University of Rajshahi,2026-12-24
+uv-university-of-scholars,university/university-of-scholars,University of Scholars,2026-12-24
+uv-university-of-science-and-technology-chittagong,university/university-of-science-and-technology-chittagong,University of Science & Technology Chittagong,2026-12-24
+uv-university-of-south-asia,university/university-of-south-asia,University of South Asia,2026-12-24
+uv-uttara-university,university/uttara-university,Uttara University,2026-12-24
+uv-varendra-university,university/varendra-university,Varendra University,2026-12-24
+uv-victoria-university-of-bangladesh,university/victoria-university-of-bangladesh,Victoria University of Bangladesh,2026-12-24
+uv-world-university-of-bangladesh,university/world-university-of-bangladesh,World University of Bangladesh,2026-12-24
+uv-z-h-sikder-university-of-science-and-technology,university/z-h-sikder-university-of-science-and-technology,Z. H. Sikder University of Science & Technology,2026-12-24
+uv-znrf-university-of-management-sciences,university/znrf-university-of-management-sciences,ZNRF University of Management Sciences,2026-12-24

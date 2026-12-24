@@ -54,10 +54,16 @@ def _place(row: Row, level: str, parent: str | None, aliases: list[Record]) -> R
     }
 
 
-def _plain(rows: list[Row], lists: tuple[str, ...] = (), numbers: tuple[str, ...] = ()) -> list[Record]:
+def _plain(
+    rows: list[Row], lists: tuple[str, ...] = (), numbers: tuple[str, ...] = (), whole: tuple[str, ...] = ()
+) -> list[Record]:
     def value(key: str, raw: str) -> Any:
         if key in lists:
             return _split(raw)
+        if key in whole:
+            return int(raw) if raw else None
+        if key == "scheduled_service":
+            return raw == "true"
         return _number(raw) if key in numbers else raw or None
 
     return [{key: value(key, raw) for key, raw in row.items()} for row in rows]
@@ -79,6 +85,13 @@ def build(ds: Dataset) -> Datasets:
     out["mobile_prefixes"] = _plain(tables["telecom/mobile_prefixes"], ("sources",))
     out["area_codes"] = _plain(tables["telecom/area_codes"], ("district_ids", "sources"))
     out["banks"] = _plain(tables["finance/banks"], ("sources",))
+    counts = ("population", "male", "female", "hijra", "census_year")
+    out["population"] = _plain(tables["census/population"], ("sources",), whole=counts)
+    for row in out["population"]:
+        del row["wikidata"]  # only says where the pipeline looks
+    out["universities"] = _plain(tables["education/universities"], ("sources",), whole=("established",))
+    out["railway_stations"] = _plain(tables["transport/railway_stations"], ("sources",), ("lat", "lon"))
+    out["airports"] = _plain(tables["transport/airports"], ("sources",), ("lat", "lon"))
     return out
 
 

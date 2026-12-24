@@ -54,6 +54,57 @@
   used_for: names, types and websites of scheduled banks
   fetcher: bb_banks
   checked_at: 2026-12-22
+- id: hdx-census-2022
+  name: "Bangladesh: Population and Housing Census Dataset"
+  publisher: Bangladesh Bureau of Statistics, via the United Nations in Bangladesh on the Humanitarian Data Exchange
+  url: https://data.humdata.org/dataset/populationa-and-housing-census-dataset
+  licence: public-domain
+  redistribute: true
+  attribution: >-
+    Population of districts from the 2022 census of the Bangladesh Bureau of Statistics, via the United Nations in
+    Bangladesh (Humanitarian Data Exchange), public domain.
+  used_for: population of divisions and districts in the 2022 census
+  never_use: the merged sheet and the sheets by dwelling, which give six districts the numbers of another one
+  fetcher: hdx_census
+  checked_at: 2026-12-24
+- id: wikidata
+  name: Wikidata
+  publisher: Wikidata contributors
+  url: https://www.wikidata.org/
+  licence: CC0-1.0
+  redistribute: true
+  attribution: Contains data from Wikidata, CC0.
+  used_for: >-
+    railway stations, Bangla names of universities and airports, and the 2022 census population of upazilas and city
+    corporations
+  fetcher: wikidata
+  checked_at: 2026-12-24
+- id: ourairports
+  name: OurAirports
+  publisher: David Megginson and contributors
+  url: https://davidmegginson.github.io/ourairports-data/airports.csv
+  licence: public-domain
+  redistribute: true
+  attribution: Contains data from OurAirports, public domain.
+  used_for: airports, their codes and positions, and whether airlines fly there on a schedule
+  fetcher: ourairports
+  checked_at: 2026-12-24
+- id: ugc-universities
+  name: Lists of public, private and international universities
+  publisher: University Grants Commission of Bangladesh
+  url: http://www.ugc-universities.gov.bd/
+  licence: facts
+  redistribute: true
+  used_for: which universities are approved, their English names, type, year, website and the district of their address
+  checked_at: 2026-12-24
+- id: bd-laws
+  name: Bogura University Act, 2026
+  publisher: Legislative and Parliamentary Affairs Division
+  url: https://bdlaws.minlaw.gov.bd/act-1732.html
+  licence: facts
+  redistribute: true
+  used_for: the Bangla name of the University of Bogura
+  checked_at: 2026-12-24
 - id: gov-notices
   name: Holiday gazettes and bank circulars
   publisher: Ministry of Public Administration, Cabinet Division, Bangladesh Bank

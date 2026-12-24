@@ -9,13 +9,17 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from . import checks, diff
-from .build import boundaries, geo
+from .build import boundaries, census, geo, transport
+from .build.ids import Registry
 from .dataset import load
 from .fetch import FetchFailed, SourceFormatChanged
 from .fetch.base import Get, http_get
 from .sources import Source, load_sources
+from .tables import read_table, write_table
 
-GEOGRAPHY = {"hdx-cod-ab", "nuhil-geocode", "geonames-postal", "cldr"}
+GEOGRAPHY = {
+    "hdx-cod-ab", "nuhil-geocode", "geonames-postal", "cldr", "hdx-census-2022", "wikidata", "ourairports",
+}  # fmt: skip
 
 
 @dataclass(frozen=True)
@@ -64,7 +68,16 @@ def _rebuild(data: Path, root: Path, today: dt.date, shapes: bool) -> list[str]:
         }
         boundaries.write(boundaries.build(codes, root), data)
     geo.write(geography, data)
-    return geography.notes
+    return geography.notes + rebuild_more(data, root, today)
+
+
+def rebuild_more(data: Path, root: Path, today: dt.date) -> list[str]:
+    """The tables that need the finished geography: population, railway stations and airports."""
+    people, notes = census.build(data, root)
+    write_table(data, census.TABLE, people)
+    built = transport.build(Registry(read_table(data, "ids"), today), data, root)
+    geo.write(built, data)
+    return notes + built.notes
 
 
 def _section(title: str, lines: list[str]) -> str:

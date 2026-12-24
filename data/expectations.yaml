@@ -10,9 +10,22 @@ counts:
   telecom/mobile_prefixes: 10
   telecom/area_codes: 112
   finance/banks: 63
+  census/population: 579           # 8 divisions, 64 districts, 495 upazilas and 12 city corporations
+  education/universities: 175      # 181 on the lists of the commission; six are left out, see docs/sources-report.md
+  transport/railway_stations: 511
+  transport/airports: 15
 # Bangladesh Bank's own count of each type.
 bank_types: {state: 7, specialised: 3, private: 33, islamic: 10, digital: 1, foreign: 9}
 # Unions whose centre point is off the coast of their upazila on the COD-AB map: river and sea islands.
 far_from_upazila:
   - un-10092551  # Dalchar, Charfasson
   - un-20157813  # Azimpur, Sandwip
+# The census of 2022, as counted and not adjusted (table P02 of its national report).
+census:
+  country: 165158616
+  no_figure: [up-x0001, up-x0002]  # Ruhia and Bhulli were part of Thakurgaon Sadar
+  # Here the city corporation lies outside the upazilas. In all other districts its people are also in an upazila.
+  city_apart: [ds-2015, ds-3026, ds-4047, ds-5081]
+  # So many people are in the figure of the district but in none of its upazilas. The numbers fit the hijra
+  # population of the two cities: 39 in Cumilla and twice 64 in Narayanganj.
+  gaps: {ds-2019: 39, ds-3067: 128}

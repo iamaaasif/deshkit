@@ -30,7 +30,9 @@ def test_the_real_data_passes(name: str, real: Dataset, shapes: checks.Shapes) -
 
 def row(ds: Dataset, table: str, key: str) -> Row:
     return next(
-        r for r in ds.tables[table] if key in (r.get("id"), r.get("code"), r.get("prefix"), r.get("source_key"))
+        r
+        for r in ds.tables[table]
+        if key in (r.get("id"), r.get("code"), r.get("prefix"), r.get("source_key"), r.get("place_id"))
     )
 
 
@@ -74,7 +76,12 @@ def repeat_word(ds: Dataset) -> None:
     ds.number_words["bangla_number_words"][5][6] = ds.number_words["bangla_number_words"][5][7]
 
 
+def lose_a_figure(ds: Dataset) -> None:
+    ds.tables["census/population"] = [r for r in ds.tables["census/population"] if r["place_id"] != SAVAR]
+
+
 SAVAR = "up-30260072"
+PEOPLE, STATIONS, SCHOOLS = "census/population", "transport/railway_stations", "education/universities"
 BROKEN = [
     ("ids", reuse_id, "used by two records"),
     ("ids", remove_unit, "never delete it"),
@@ -120,6 +127,21 @@ BROKEN = [
     ("telecom", change("telecom/mobile_prefixes", "013", prefix="020"), "must be 010 to 019"),
     ("telecom", change("telecom/area_codes", "031", code="31"), "area code 31 is not valid"),
     ("telecom", change("telecom/area_codes", "09601", name="UberNet 0000-000000"), "looks like a phone number"),
+    ("references", change(SCHOOLS, "uv-university-of-dhaka", district_id="ds-1"), "ds-1 is not in geo/districts"),
+    ("references", change(STATIONS, "rs-kamalapur", district_id="ds-2019"), "in another district"),
+    ("references", change(STATIONS, "rs-kamalapur", city_corporation_id=""), "an upazila or a city corporation"),
+    ("unique", change(STATIONS, "rs-kamalapur", name_en="Tejgaon"), "Tejgaon appears twice"),
+    ("unique", change("transport/airports", "ap-vghs", iata="CGP"), "CGP appears twice"),
+    ("text", change(SCHOOLS, "uv-university-of-dhaka", website="https://www.du.ac.bd"), "not the address of a website"),
+    ("text", change(STATIONS, "rs-kamalapur", name_bn=""), "a name is missing"),
+    ("places", change(STATIONS, "rs-kamalapur", lat="22.35", lon="91.80"), "its point is not in cc-"),
+    ("census", change(PEOPLE, SAVAR, population="1"), "and its parts differ by"),
+    ("census", change(PEOPLE, SAVAR, place_id="up-1"), "up-1 is not a place above a union"),
+    ("census", lose_a_figure, "up-30260072 has no figure"),
+    ("census", change(PEOPLE, "up-30260072", place_id="up-x0001"), "up-x0001 has a figure now"),
+    ("census", change(PEOPLE, "ds-3026", male="5"), "male, female and hijra are not its population"),
+    ("census", change(PEOPLE, "ds-3026", population="5"), "the districts have"),
+    ("census", change(PEOPLE, "dv-10", population="5"), "dv-10 is not the sum of its districts"),
 ]  # fmt: skip
 
 

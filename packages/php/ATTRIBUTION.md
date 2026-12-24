@@ -1,6 +1,6 @@
 # Attribution
 
-Deshkit data 2026.12.0, licensed CC BY 4.0. Contains administrative boundary data from the Bangladesh Bureau of Statistics, via OCHA (Humanitarian Data Exchange), licensed CC BY-IGO 3.0. Contains postal code data from GeoNames (geonames.org), licensed CC BY 4.0. Contains data from nuhil/bangladesh-geocode by Nuhil Mehdy, MIT licence. Contains data from the Unicode CLDR, Unicode License v3.
+Deshkit data 2026.12.0, licensed CC BY 4.0. Contains administrative boundary data from the Bangladesh Bureau of Statistics, via OCHA (Humanitarian Data Exchange), licensed CC BY-IGO 3.0. Contains postal code data from GeoNames (geonames.org), licensed CC BY 4.0. Contains data from nuhil/bangladesh-geocode by Nuhil Mehdy, MIT licence. Contains data from the Unicode CLDR, Unicode License v3. Population of districts from the 2022 census of the Bangladesh Bureau of Statistics, via the United Nations in Bangladesh (Humanitarian Data Exchange), public domain. Contains data from Wikidata, CC0. Contains data from OurAirports, public domain.
 
 | Source | Licence | Used for |
 | --- | --- | --- |
@@ -9,6 +9,11 @@ Deshkit data 2026.12.0, licensed CC BY 4.0. Contains administrative boundary dat
 | [nuhil/bangladesh-geocode](https://github.com/nuhil/bangladesh-geocode) | MIT | Bangla names, official websites, the union list, and links from post offices to upazilas |
 | [Unicode Common Locale Data Repository](https://github.com/unicode-org/cldr) | Unicode-3.0 | ISO 3166-2 codes, weekday names, currency names and the Bangla words for 0 to 99 |
 | [List of scheduled banks](https://www.bb.org.bd/en/index.php/links/links/9) | facts | names, types and websites of scheduled banks |
+| [Bangladesh: Population and Housing Census Dataset](https://data.humdata.org/dataset/populationa-and-housing-census-dataset) | public-domain | population of divisions and districts in the 2022 census |
+| [Wikidata](https://www.wikidata.org/) | CC0-1.0 | railway stations, Bangla names of universities and airports, and the 2022 census population of upazilas and city corporations |
+| [OurAirports](https://davidmegginson.github.io/ourairports-data/airports.csv) | public-domain | airports, their codes and positions, and whether airlines fly there on a schedule |
+| [Lists of public, private and international universities](http://www.ugc-universities.gov.bd/) | facts | which universities are approved, their English names, type, year, website and the district of their address |
+| [Bogura University Act, 2026](https://bdlaws.minlaw.gov.bd/act-1732.html) | facts | the Bangla name of the University of Bogura |
 | [Holiday gazettes and bank circulars](https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_month_wise/2026) | facts | government and bank holidays; each document is listed in data/calendar/documents.yaml with its checksum |
 | [Newspaper reports](https://www.banglatribune.com/national/856178/) | facts | holidays for which no official notice was found (marked verified false), and the merger of five banks |
 | [Telephone numbers in Bangladesh (revision 1377541531)](https://en.wikipedia.org/w/index.php?oldid=1377541531) | facts | mobile prefixes, landline area codes and IP telephony codes, which the regulator's own pages list but could not be read |

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:universities:1",
+  "title": "Universities on the lists of the University Grants Commission",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name_en",
+      "name_bn",
+      "type",
+      "district_id",
+      "established",
+      "website",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^uv-[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "name_en": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/english"
+      },
+      "name_bn": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/bangla"
+      },
+      "type": {
+        "enum": [
+          "public",
+          "private",
+          "international"
+        ]
+      },
+      "district_id": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^ds-[a-z0-9]+$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "established": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 1900
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "website": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}

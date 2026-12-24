@@ -8,7 +8,7 @@ import yaml
 
 from .paths import DATA
 
-ALLOWED_LICENCES = {"CC-BY-3.0-IGO", "CC-BY-4.0", "MIT", "Unicode-3.0", "facts"}
+ALLOWED_LICENCES = {"CC-BY-3.0-IGO", "CC-BY-4.0", "CC0-1.0", "MIT", "public-domain", "Unicode-3.0", "facts"}
 
 
 @dataclass(frozen=True)

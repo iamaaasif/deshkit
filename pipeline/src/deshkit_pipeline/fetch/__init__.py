@@ -5,7 +5,7 @@ from pathlib import Path
 
 from ..paths import SOURCES
 from ..sources import load_sources
-from . import bb_banks, cldr, documents, geonames, hdx, nuhil
+from . import bb_banks, cldr, documents, geonames, hdx, hdx_census, nuhil, ourairports, wikidata
 from .base import FetchFailed, Get, Manifest, SourceFormatChanged, http_get, raw_dir, save
 
 __all__ = ["FETCHERS", "FetchFailed", "Manifest", "SourceFormatChanged", "fetch", "raw_dir"]
@@ -17,6 +17,9 @@ FETCHERS = {
     "cldr": cldr.download,
     "bb_banks": bb_banks.download,
     "documents": documents.download,
+    "hdx_census": hdx_census.download,
+    "ourairports": ourairports.download,
+    "wikidata": wikidata.download,
 }
 
 

@@ -17,7 +17,7 @@ from .paths import DATA, ROOT
 
 Snapshot = dict[str, list[Record]]
 Fields = dict[str, tuple[Any, Any]]
-KEYS = {"working_days": "date", "mobile_prefixes": "prefix", "area_codes": "code"}
+KEYS = {"working_days": "date", "mobile_prefixes": "prefix", "area_codes": "code", "population": "place_id"}
 # These follow from other fields, or say where a value came from. The summary leaves them out; diff.json has them.
 QUIET = {"id", "documents", "sources"}
 SHOWN = 10
@@ -84,7 +84,14 @@ def _by_key(name: str, rows: list[Record]) -> dict[str, Record]:
 
 
 def _label(row: Record) -> str:
-    name = str(row.get("name_en") or row.get("name") or row.get("prefix") or row.get("date") or row["id"])
+    name = str(
+        row.get("name_en")
+        or row.get("name")
+        or row.get("prefix")
+        or row.get("date")
+        or row.get("place_id")
+        or row["id"]
+    )
     return f"{name} ({row['date']})" if "key" in row else name
 
 

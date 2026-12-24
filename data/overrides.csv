@@ -99,3 +99,45 @@ geo/unions,bbs/20120445,name_en,Rupushdi West,The Bangla name says West,https://
 geo/unions,bbs/20120477,name_en,Ujanchar East,The Bangla name says East,https://github.com/nuhil/bangladesh-geocode
 geo/upazilas,nuhil/upazilas/496,name_bn,রুহিয়া,Reports of the decision and the union of the same name have ু,https://www.ittefaq.com.bd/787760
 geo/upazilas,bbs/20220024,name_en,Cox's Bazar Sadar,The district has an apostrophe; the source leaves it out here,https://github.com/nuhil/bangladesh-geocode
+transport/railway_stations,wikidata/Q105939407,name_en,Halishahar,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q105939407
+transport/railway_stations,wikidata/Q123485819,name_en,Cricket Stadium,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q123485819
+transport/railway_stations,wikidata/Q25587793,name_en,Sutiakhali,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q25587793
+transport/railway_stations,wikidata/Q25587994,name_en,Auliyanagar,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q25587994
+transport/railway_stations,wikidata/Q25588001,name_en,Dhala,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q25588001
+transport/railway_stations,wikidata/Q25588015,name_en,Agricultural University,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q25588015
+transport/railway_stations,wikidata/Q25588018,name_en,Fatemanagar,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q25588018
+transport/railway_stations,wikidata/Q63185495,name_en,Baiganbari,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63185495
+transport/railway_stations,wikidata/Q63185496,name_en,Bidyaganj,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63185496
+transport/railway_stations,wikidata/Q63185537,name_en,Moshiurnagar,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63185537
+transport/railway_stations,wikidata/Q63185587,name_en,Mosharafganj,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63185587
+transport/railway_stations,wikidata/Q63198015,name_en,Nalchhata,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63198015
+transport/railway_stations,wikidata/Q63199449,name_en,Bangla,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63199449
+transport/railway_stations,wikidata/Q63199451,name_en,Barhatta,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63199451
+transport/railway_stations,wikidata/Q63200574,name_en,Sohagi,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63200574
+transport/railway_stations,wikidata/Q63200799,name_en,Musuli,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63200799
+transport/railway_stations,wikidata/Q63228689,name_en,Kashimnagar,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63228689
+transport/railway_stations,wikidata/Q63283643,name_en,Bhangura,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63283643
+transport/railway_stations,wikidata/Q63312572,name_en,Birkutsha,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63312572
+transport/railway_stations,wikidata/Q63313197,name_en,Helaliar Hat,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q63313197
+transport/railway_stations,wikidata/Q85352017,name_en,Raisbagh,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q85352017
+transport/railway_stations,wikidata/Q85356836,name_en,Shalmara Halt,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q85356836
+transport/railway_stations,wikidata/Q86142884,name_en,Golabari,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q86142884
+transport/railway_stations,wikidata/Q87151193,name_en,Jafarshahi,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q87151193
+transport/railway_stations,wikidata/Q87152194,name_en,Dublia,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q87152194
+transport/railway_stations,wikidata/Q87152372,name_en,Raghabpur,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q87152372
+transport/railway_stations,wikidata/Q87722952,name_en,Satair,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q87722952
+transport/railway_stations,wikidata/Q87723094,name_en,Ghorakhali,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q87723094
+transport/railway_stations,wikidata/Q87723098,name_en,Arkandi,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q87723098
+transport/railway_stations,wikidata/Q87723101,name_en,Ramdia,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q87723101
+transport/railway_stations,wikidata/Q88029682,name_en,Chattogram Junction,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q88029682
+transport/railway_stations,wikidata/Q89854272,name_en,Kaibalyadham,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q89854272
+transport/railway_stations,wikidata/Q90936565,name_en,Atitpur,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q90936565
+transport/railway_stations,wikidata/Q90938645,name_en,Chhoysuti,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q90938645
+transport/railway_stations,wikidata/Q90939119,name_en,Kalikaprasad,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q90939119
+transport/railway_stations,wikidata/Q131753598,name_bn,চাঁপাইনবাবগঞ্জ,Wikidata has no Bangla name; this is the name of its district,https://www.wikidata.org/wiki/Q131753598
+transport/railway_stations,wikidata/Q60454849,name_bn,শহীদ ওয়াসিম,"The word for railway station is misspelt in the source, so it was not cut off",https://www.wikidata.org/wiki/Q60454849
+transport/railway_stations,wikidata/Q83850894,name_en,Kaliakair Hi-Tech City,The Bangla name has Hi-Tech City too,https://www.wikidata.org/wiki/Q83850894
+transport/railway_stations,wikidata/Q83850894,name_bn,কালিয়াকৈর হাই-টেক সিটি,A dash in place of the hyphen,https://www.wikidata.org/wiki/Q83850894
+transport/railway_stations,wikidata/Q85371554,name_en,Darshana Junction,Capital letter,https://www.wikidata.org/wiki/Q85371554
+transport/railway_stations,wikidata/Q131388563,name_en,Sreenagar,The district is a field of its own,https://www.wikidata.org/wiki/Q131388563
+transport/railway_stations,wikidata/Q18344863,name_en,Laksam Junction,Written like the other junctions,https://www.wikidata.org/wiki/Q18344863

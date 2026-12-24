@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:deshkit:schema:population:1",
+  "title": "Population of places in the last census",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "place_id",
+      "population",
+      "male",
+      "female",
+      "hijra",
+      "census_year",
+      "sources"
+    ],
+    "properties": {
+      "place_id": {
+        "type": "string",
+        "pattern": "^(dv|ds|up|cc)-[a-z0-9]+$"
+      },
+      "population": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "male": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "female": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "hijra": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "census_year": {
+        "type": "integer",
+        "minimum": 2022
+      },
+      "sources": {
+        "$ref": "urn:deshkit:schema:common:1#/$defs/sources"
+      }
+    }
+  }
+}

@@ -86,7 +86,7 @@ def write_csv(data: Datasets, folder: Path) -> None:
 
 REFERENCES = {"district_id": "districts", "upazila_id": "upazilas", "city_corporation_id": "city_corporations"}
 PARENTS = {"districts": "divisions", "upazilas": "districts", "city_corporations": "districts", "unions": "upazilas"}
-KEYS = {"mobile_prefixes": "prefix", "area_codes": "code", "working_days": "date"}
+KEYS = {"mobile_prefixes": "prefix", "area_codes": "code", "working_days": "date", "population": "place_id"}
 
 
 def write_sqlite(data: Datasets, path: Path, version: str) -> None:
@@ -99,7 +99,7 @@ def write_sqlite(data: Datasets, path: Path, version: str) -> None:
         columns = []
         for column in flat[0]:
             values = {type(r[column]) for r in flat} - {type(None)}
-            kind = "INTEGER" if values == {bool} else "REAL" if values == {float} else "TEXT"
+            kind = "INTEGER" if values in ({bool}, {int}) else "REAL" if values == {float} else "TEXT"
             target = PARENTS.get(name) if column == "parent_id" else REFERENCES.get(column)
             rule = " PRIMARY KEY" if column == key else f" REFERENCES {target}(id)" if target else ""
             columns.append(f"{column} {kind}{rule}")
@@ -216,6 +216,10 @@ def library_files(ds: Dataset, data: Datasets) -> dict[str, str]:
             ),
         },
         "banks": _compact(data["banks"], [c for c in data["banks"][0] if c != "sources"]),
+        **{
+            name: _compact(data[name], [c for c in data[name][0] if c != "sources"])
+            for name in ("population", "universities", "railway_stations", "airports")
+        },
         "meta": {
             "data_version": records.version(),
             "data_license": "CC-BY-4.0",

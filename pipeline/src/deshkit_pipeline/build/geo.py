@@ -341,7 +341,7 @@ def keep_vanished(geography: Geography, data: Path) -> Geography:
 def build(data: Path = DATA, root: Path = SOURCES, today: dt.date | None = None) -> Geography:
     """Rebuild the tables from the local source copies. Does not write anything."""
     registry = Registry(read_table(data, "ids") if (data / "ids.csv").exists() else [], today or dt.date.today())
-    overrides = Overrides(read_table(data, "overrides"))
+    overrides = Overrides([r for r in read_table(data, "overrides") if not r["table"].startswith("transport/")])
     known = read_table(data, "geo/aliases") if (data / "geo/aliases.csv").exists() else []
     builder = Builder(load(root), registry, overrides)
     builder.units()

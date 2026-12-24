@@ -1,0 +1,13 @@
+{
+  "source_id": "hdx-census-2022",
+  "retrieved_at": "2026-12-24",
+  "version": "2025-04-15",
+  "files": [
+    {
+      "path": "census.xlsx",
+      "url": "https://data.humdata.org/dataset/a6fedebe-72fe-4fc2-8657-1580acfa32c6/resource/72eaaa6c-6a30-4efd-bad9-02133b316ea8/download/bangladesh_bbs_population-and-housing-census-dataset_2022_admin-02.xlsx",
+      "sha256": "cb60acee92c7f90413fff1c6bdc95d3a90e49743e7ae221dc8c9fb0daf8fab0e",
+      "bytes": 1213869
+    }
+  ]
+}
