@@ -32,6 +32,11 @@ Every answer is `{"data_version", "data"}`. Every error is a problem document wi
 | `/v1/telecom/mobile-prefixes` |  | yes | Mobile prefixes and the operator each was given to |
 | `/v1/telecom/area-codes` |  | yes | Landline area codes and IP telephony codes |
 | `/v1/banks` |  | yes | Scheduled banks |
+| `/v1/population` |  | yes | People in each division, district, upazila and city corporation, as counted in the 2022 census |
+| `/v1/population/{id}` |  | yes | People in one place. Null for a place that is newer than the census. There are no figures for unions |
+| `/v1/universities` | `type`, `district_id` | yes | Universities on the lists of the University Grants Commission. The static file has no filters |
+| `/v1/railway-stations` | `district_id` | yes | Railway and metro stations in use. The static file has no filters |
+| `/v1/airports` |  | yes | Airports, also those that no airline uses |
 | `/v1/search-index/{lang}` |  | yes | Names of all current places as a small table, to search in the browser |
 | `/v1/search` | `q`, `level`, `within`, `limit` |  | Find places by name. Former names, other spellings and small mistakes are found too |
 | `/v1/nearest` | `lat`, `lon`, `level` |  | The place a point is in, and the place with the nearest centre |

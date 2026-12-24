@@ -15,8 +15,8 @@ function run(name: string, input: unknown): { data: never; text: string } {
 }
 
 describe('golden answers', () => {
-  it('has 30 questions that use every tool that looks something up', () => {
-    expect(golden).toHaveLength(30);
+  it('has 35 questions that use every tool that looks something up', () => {
+    expect(golden).toHaveLength(35);
     const used = new Set(golden.map((g) => g.tool));
     expect(tools.map((t) => t.name).filter((n) => !used.has(n))).toEqual(['list_datasets']);
   });
@@ -38,7 +38,7 @@ describe('golden answers', () => {
 
 describe('what the tools say', () => {
   it('describes every tool, its input and its answer', () => {
-    expect(tools).toHaveLength(14);
+    expect(tools).toHaveLength(16);
     for (const tool of tools) {
       expect(tool.name).toMatch(/^[a-z_]+$/);
       expect(tool.description.length, tool.name).toBeGreaterThan(40);

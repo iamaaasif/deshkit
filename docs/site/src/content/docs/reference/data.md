@@ -227,3 +227,68 @@ Landline area codes, private operators and IP telephony codes. 112 records.
 | `upazila_id` | The upazila it is in |
 | `status` | For holidays `scheduled` (can still move), `confirmed`, `changed` or `cancelled`. Elsewhere whether it is in use |
 | `sources` | Ids of the sources in `data/sources.yaml` |
+
+## population
+
+People counted in the 2022 census in each division, district, upazila and city corporation. In most districts the people of a city corporation are also in the figures of its upazilas, so do not add the two. 579 records.
+
+| Field | |
+| --- | --- |
+| `place_id` | The place that was counted |
+| `population` | People counted, before the correction that the census made later for people who were missed |
+| `male` | Known for divisions and districts only |
+| `female` | Known for divisions and districts only |
+| `hijra` | Known for divisions and districts only |
+| `census_year` | The year of the census |
+| `sources` | Ids of the sources in `data/sources.yaml` |
+
+## universities
+
+Universities on the lists of the University Grants Commission. 175 records.
+
+| Field | |
+| --- | --- |
+| `id` | Never changes and is never used again for something else |
+| `name_en` | English name |
+| `name_bn` | Bangla name |
+| `type` | Kind |
+| `district_id` | The district it is in |
+| `established` | The year it began, on the list of the commission |
+| `website` | Official website |
+| `sources` | Ids of the sources in `data/sources.yaml` |
+
+## railway_stations
+
+Railway stations and stations of the Dhaka Metro Rail that are in use. 510 records.
+
+| Field | |
+| --- | --- |
+| `id` | Never changes and is never used again for something else |
+| `name_en` | English name |
+| `name_bn` | Bangla name |
+| `type` | Kind |
+| `district_id` | The district it is in |
+| `upazila_id` | The upazila it is in |
+| `city_corporation_id` | The city corporation it is in |
+| `lat` | Latitude of the centre point |
+| `lon` | Longitude of the centre point |
+| `sources` | Ids of the sources in `data/sources.yaml` |
+
+## airports
+
+Airports with an ICAO code. 15 records.
+
+| Field | |
+| --- | --- |
+| `id` | Never changes and is never used again for something else |
+| `iata` | IATA code, when it has one |
+| `icao` | ICAO code |
+| `name_en` | English name |
+| `name_bn` | Bangla name |
+| `scheduled_service` | Whether airlines fly there on a schedule |
+| `district_id` | The district it is in |
+| `upazila_id` | The upazila it is in |
+| `city_corporation_id` | The city corporation it is in |
+| `lat` | Latitude of the centre point |
+| `lon` | Longitude of the centre point |
+| `sources` | Ids of the sources in `data/sources.yaml` |

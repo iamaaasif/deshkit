@@ -1,5 +1,6 @@
 export * from './banks.ts';
 export * from './calendar/index.ts';
+export { type Population, population } from './census.ts';
 export { DeshkitError, type ErrorKind } from './errors.ts';
 export * from './geo/full.ts';
 export * from './holidays/index.ts';
@@ -17,4 +18,6 @@ export {
 } from './postal/index.ts';
 export type { MatchKind } from './search.ts';
 export { isBangla, normalizeBangla, searchKey } from './text/index.ts';
+export * from './transport.ts';
+export * from './universities.ts';
 export * from './validate/index.ts';

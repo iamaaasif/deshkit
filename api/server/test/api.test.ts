@@ -87,6 +87,16 @@ describe('answers follow the OpenAPI document', () => {
     ['/v1/calendar/99/02.json', '/v1/calendar/{year}/{month}.json', 400],
     ['/v1/calendar/2026/13.json', '/v1/calendar/{year}/{month}.json', 400],
     ['/v1/search-index/fr.json', '/v1/search-index/{lang}.json', 400],
+    ['/v1/population/BD-08.json', '/v1/population/{id}.json', 200],
+    ['/v1/population/up-x0001.json', '/v1/population/{id}.json', 200],
+    ['/v1/population/un-30333023.json', '/v1/population/{id}.json', 404],
+    ['/v1/population/ds-9999.json', '/v1/population/{id}.json', 404],
+    ['/v1/universities.json?type=public&district_id=ds-2019', '/v1/universities.json', 200],
+    ['/v1/universities.json?type=college', '/v1/universities.json', 400],
+    ['/v1/universities.json?district_id=dv-10', '/v1/universities.json', 400],
+    ['/v1/railway-stations.json?district_id=ds-3026', '/v1/railway-stations.json', 200],
+    ['/v1/railway-stations.json?district_id=ds-9999', '/v1/railway-stations.json', 404],
+    ['/v1/airports.json?district_id=ds-3026', '/v1/airports.json', 400],
   ];
   it.each(examples)('%s', async (address, path, status) => {
     const response = await get(address);
@@ -124,6 +134,9 @@ describe('answers follow the OpenAPI document', () => {
       containing: { place: { id: 'dv-30' } },
     });
     expect(await data('/v1/calendar/2028/02')).toHaveLength(29);
+    expect(await data('/v1/population/ds-2019')).toMatchObject({ population: 6212216, census_year: 2022 });
+    expect(await data('/v1/population/up-x0001')).toBeNull();
+    expect(await data('/v1/universities?type=international')).toHaveLength(2);
     expect(await data('/v1/holidays/2026?region_id=ds-2003&category=general')).not.toHaveLength(0);
   });
 });

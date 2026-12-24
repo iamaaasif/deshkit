@@ -1,5 +1,5 @@
 /**
- * How many of 30 questions about Bangladesh an assistant gets right, with and without the MCP server.
+ * How many of 35 questions about Bangladesh an assistant gets right, with and without the MCP server.
  *
  *   node tools/mcp-eval.ts --without '<command>' --with '<command>' [--limit N]
  *

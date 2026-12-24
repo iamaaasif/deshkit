@@ -144,6 +144,53 @@ export const Bank = z.strictObject({
   note: z.string().nullable(),
 });
 
+export const Population = z.strictObject({
+  place_id: z.string(),
+  population: z.int().describe('People counted in the census'),
+  male: z.int().nullable().describe('Known for divisions and districts only'),
+  female: z.int().nullable(),
+  hijra: z.int().nullable(),
+  census_year: z.int(),
+});
+
+export const UniversityType = z.enum(['public', 'private', 'international']);
+
+export const University = z.strictObject({
+  id: z.string(),
+  name_en: z.string(),
+  name_bn: z.string(),
+  type: UniversityType,
+  district_id: z.string().nullable().describe('Null when the list of the University Grants Commission has no address'),
+  established: z.int().nullable(),
+  website: z.string().nullable(),
+});
+
+const located = {
+  district_id: z.string(),
+  upazila_id: z.string().nullable(),
+  city_corporation_id: z.string().nullable(),
+  lat: z.number(),
+  lon: z.number(),
+};
+
+export const RailwayStation = z.strictObject({
+  id: z.string(),
+  name_en: z.string(),
+  name_bn: z.string(),
+  type: z.enum(['rail', 'metro']).describe('metro: a station of the Dhaka Metro Rail'),
+  ...located,
+});
+
+export const Airport = z.strictObject({
+  id: z.string(),
+  iata: z.string().nullable(),
+  icao: z.string(),
+  name_en: z.string(),
+  name_bn: z.string(),
+  scheduled_service: z.boolean().describe('Whether airlines fly there on a schedule'),
+  ...located,
+});
+
 /** Limits on what callers send. */
 export const inputs = {
   code,
@@ -174,4 +221,8 @@ export const named = {
   MobilePrefix,
   AreaCode,
   Bank,
+  Population,
+  University,
+  RailwayStation,
+  Airport,
 } as const;

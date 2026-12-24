@@ -17,11 +17,20 @@ from .ids import Registry
 STATIONS = "transport/railway_stations"
 AIRPORTS = "transport/airports"
 STATION_EN = re.compile(r" (metro rail|metro|railway|rail) station\b", re.IGNORECASE)
+KINDS = ((" Junction", " জংশন"), (" Halt", " হল্ট"))
 STATION_BN = re.compile(f" ({clean('রেলওয়ে')}|মেট্রো) স্টেশন$")
 
 
 def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", name.lower().replace("'", "").replace("&", "and")).strip("-")
+
+
+def same_kind(name_en: str, name_bn: str) -> tuple[str, str]:
+    """A junction or a halt is one in both languages, and every word of the English name has a capital letter."""
+    for en, bn in KINDS:
+        if name_en.endswith(en) or name_bn.endswith(bn):
+            name_en, name_bn = name_en.removesuffix(en) + en, name_bn.removesuffix(bn) + bn
+    return re.sub(r"(?<= )[a-z]", lambda m: m[0].upper(), name_en), name_bn
 
 
 class Places:
@@ -50,11 +59,14 @@ def _stations(raw: Path, places: Places, ids: Registry, overrides: Overrides, no
     rows = []
     for item, fact in found.items():
         key = f"wikidata/{item}"
+        if overrides.dropped(key):
+            continue
         name_en = overrides.value(key, "name_en", STATION_EN.sub("", clean(fact.get("name_en", ""))))
         name_bn = overrides.value(key, "name_bn", STATION_BN.sub("", clean(fact.get("name_bn", ""))))
         if not name_en or not name_bn:
             notes.append(f"station {key} ({name_en or name_bn}) needs a name in both languages; see overrides.csv")
             continue
+        name_en, name_bn = same_kind(name_en, name_bn)
         lon, lat = re.fullmatch(r"Point\((\S+) (\S+)\)", fact["point"]).groups()  # type: ignore[union-attr]
         rows.append(
             {

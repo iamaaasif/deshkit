@@ -9,11 +9,14 @@ from pathlib import Path
 from typing import Any
 
 from .bank import banks
+from .census import populations
 from .geo import Level, list_places
 from .holiday import holiday_years, holidays
 from .phone import area_codes, mobile_prefixes
 from .plain import to_plain
 from .postal import post_offices
+from .transport import airports, railway_stations
+from .university import universities
 
 
 def _places(level: Level) -> Callable[[], Sequence[object]]:
@@ -31,6 +34,10 @@ TABLES: dict[str, Callable[[], Sequence[object]]] = {
     "banks": banks,
     "mobile_prefixes": mobile_prefixes,
     "area_codes": area_codes,
+    "population": populations,
+    "universities": universities,
+    "railway_stations": railway_stations,
+    "airports": airports,
 }
 
 

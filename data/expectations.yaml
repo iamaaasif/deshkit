@@ -12,7 +12,7 @@ counts:
   finance/banks: 63
   census/population: 579           # 8 divisions, 64 districts, 495 upazilas and 12 city corporations
   education/universities: 175      # 181 on the lists of the commission; six are left out, see docs/sources-report.md
-  transport/railway_stations: 511
+  transport/railway_stations: 510
   transport/airports: 15
 # Bangladesh Bank's own count of each type.
 bank_types: {state: 7, specialised: 3, private: 33, islamic: 10, digital: 1, foreign: 9}

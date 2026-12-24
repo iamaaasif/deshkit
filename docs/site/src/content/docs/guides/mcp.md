@@ -40,6 +40,8 @@ Then ask, for example: *Which working days are there between 5 and 15 March 2027
 | `list_children` | The districts of a division, the upazilas of a district, and so on |
 | `nearest_place` | Which upazila or city corporation is this point in? |
 | `lookup_postcode`, `search_post_offices` | Which area has this postcode, and which postcode has this area? |
+| `get_population` | How many people live there? Which district has the most? |
+| `search_facilities` | Universities, railway and metro stations and airports, by name, code or district |
 | `get_holidays` | The holidays of a year, and which of them depend on the moon |
 | `check_working_day` | Are offices or banks open that day? When are they open next? |
 | `convert_date` | Gregorian to Bangla date and back |

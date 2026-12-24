@@ -51,6 +51,21 @@ console.log('\n## Holidays of 2027\n');
 for (const h of d.holidays(2027)) console.log(`- ${h.date} ${h.nameEn}: ${h.nameBn}`);
 console.log('\n## Banks\n');
 for (const b of d.banks()) console.log(`- ${b.nameEn}: ${b.nameBn}`);
+console.log('\n## Universities\n');
+for (const u of d.universities()) console.log(`- ${u.nameEn}: ${u.nameBn}`);
+console.log('\n## Railway and metro stations\n\nThe English names with a star were written by hand from the Bangla.\n');
+const byHand = readFileSync(`${root}data/overrides.csv`, 'utf8')
+  .split('\n')
+  .filter((l) => l.includes('written in Latin letters by hand'))
+  .map((l) => l.split(',')[3]);
+for (const v of d.listPlaces('district')) {
+  const names = d.railwayStations({ districtId: v.id });
+  const star = (s) => (byHand.includes(s.nameEn) ? '*' : '');
+  if (names.length)
+    console.log(`- **${v.nameEn}:** ${names.map((s) => `${s.nameEn}${star(s)} ${s.nameBn}`).join(', ')}`);
+}
+console.log('\n## Airports\n');
+for (const a of d.airports()) console.log(`- ${a.nameEn}: ${a.nameBn}`);
 console.log('\n## Messages of the Laravel package\n\n```php');
 console.log(readFileSync(`${root}packages/laravel/lang/bn/validation.php`, 'utf8').trim());
 console.log('```');

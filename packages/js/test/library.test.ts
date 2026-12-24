@@ -198,3 +198,25 @@ it('says where the data is from', () => {
   expect(d.attribution()).toMatch(/OCHA|HDX/);
   expect(d.banks()).toHaveLength(63);
 });
+
+it('has a figure for every place that is as old as the census', () => {
+  const levels: d.Level[] = ['division', 'district', 'upazila', 'city_corporation'];
+  const without = levels.flatMap((l) => d.listPlaces(l)).filter((p) => d.population(p.id) === null);
+  expect(without.map((p) => p.nameEn)).toEqual(['Ruhia', 'Bhulli']);
+  const people = (level: d.Level) => d.listPlaces(level).reduce((n, p) => n + (d.population(p.id)?.population ?? 0), 0);
+  expect([people('division'), people('district')]).toEqual([165158616, 165158616]);
+});
+
+it('puts every university, station and airport in a place that exists', () => {
+  for (const place of [...d.railwayStations(), ...d.airports()]) {
+    expect(d.parents(place.upazilaId ?? place.cityCorporationId ?? '')[0]?.id).toBe(place.districtId);
+  }
+  expect([d.universities().length, d.railwayStations().length, d.airports().length]).toEqual([175, 510, 15]);
+  const none = d.universities().filter((u) => u.districtId === null);
+  expect(none.map((u) => u.id)).toEqual([
+    'uv-microland-university-of-science-and-technology',
+    'uv-rupayan-a-k-m-shamsuzzoha-university',
+  ]);
+  d.airports().length = 0;
+  expect(d.airports()).toHaveLength(15);
+});

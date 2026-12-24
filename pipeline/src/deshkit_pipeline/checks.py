@@ -34,6 +34,7 @@ PREFIXES = {table: prefix for table, (prefix, _) in UNITS.items()} | {
 LOCATED = ("postal/post_offices", "transport/railway_stations", "transport/airports")
 BOX = (88.0, 20.5, 92.7, 26.7)  # west, south, east, north
 NEAR = 0.02  # degrees, about 2 km: the centre points of unions are not exact
+SAME = 0.003  # degrees, about 300 m: the closest two stations of one kind are 740 m apart
 BANGLA = re.compile(r"[\u0980-\u09ff ().,/&-]+")
 ENGLISH = re.compile(r"[A-Za-z0-9 ().,'/&-]+")
 WEBSITE = re.compile(r"[a-z0-9-]+(\.[a-z0-9-]+)+")
@@ -269,6 +270,11 @@ def places(ds: Dataset, shapes: Shapes) -> list[str]:
             place = row["upazila_id"] or row["city_corporation_id"]
             if place in shapes and shapes[place].distance(point) > NEAR:
                 out.append(f"{row['id']} ({row['name_en']}): its point is not in {place}")
+    stations = ds.tables["transport/railway_stations"]
+    points = shapely.points([(float(r["lon"]), float(r["lat"])) for r in stations])
+    for a, b in shapely.STRtree(points).query(points, predicate="dwithin", distance=SAME).T:
+        if a < b and stations[a]["type"] == stations[b]["type"]:
+            out.append(f"{stations[a]['id']} and {stations[b]['id']} are at the same place, so they may be one station")
     return out
 
 

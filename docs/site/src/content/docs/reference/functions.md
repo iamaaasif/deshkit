@@ -86,6 +86,15 @@ The three languages have the same functions with the same results. Names follow 
 | `isBangla` | `is_bangla` | Whether most letters are Bangla. |
 | `searchKey` | `search_key` | A looser key that also joins spellings of the same sound, such as Kushtia and Kustia. |
 
+## Population, universities and transport
+
+| JavaScript, PHP | Python | |
+| --- | --- | --- |
+| `population` | `population` | The population of a division, district, upazila or city corporation, as counted in the 2022 census. Null for a place that is newer than the census. The figure of an upazila includes the part of a city corporation that lies in it. |
+| `universities` | `universities` | The universities on the lists of the University Grants Commission, without those that it says are closed. |
+| `railwayStations` | `railway_stations` | The railway and metro stations in use, or those of one district. |
+| `airports` | `airports` | The airports with an ICAO code, also those that no airline uses. |
+
 ## Banks, country and licence
 
 | JavaScript, PHP | Python | |

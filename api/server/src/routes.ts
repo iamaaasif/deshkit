@@ -58,6 +58,9 @@ const BELOW: [path: string, level: d.Level, below: string, belowLevel: d.Level][
   ['districts', 'district', 'city-corporations', 'city_corporation'],
   ['upazilas', 'upazila', 'unions', 'union'],
 ];
+/** The levels that the census has figures for. */
+const COUNTED: d.Level[] = ['division', 'district', 'upazila', 'city_corporation'];
+const ofDistrict = s.inputs.code.optional().describe('Only this district');
 const idParam = z.strictObject({ id: s.inputs.code.describe('Deshkit id, such as ds-2019') });
 const idsOf = (level: d.Level) => () => d.listPlaces(level, { includeFormer: true }).map((p) => ({ id: p.id }));
 const operation = (...words: string[]): string =>
@@ -252,6 +255,50 @@ export const routes: Route[] = [
     data: z.array(s.Bank),
     every: once,
     answer: () => plainAll(d.banks()),
+  }),
+  route({
+    path: '/v1/population',
+    id: 'listPopulation',
+    summary: 'People in each division, district, upazila and city corporation, as counted in the 2022 census',
+    data: z.array(s.Population),
+    every: once,
+    answer: () => plainAll(COUNTED.flatMap((level) => d.listPlaces(level)).flatMap((p) => d.population(p.id) ?? [])),
+  }),
+  route({
+    path: '/v1/population/{id}',
+    id: 'getPopulation',
+    summary: 'People in one place. Null for a place that is newer than the census. There are no figures for unions',
+    takes: { params: idParam },
+    data: s.Population.nullable(),
+    every: () => COUNTED.flatMap((level) => d.listPlaces(level)).map((p) => ({ id: p.id })),
+    answer: ({ params }) => d.toPlain(d.population(params.id)),
+  }),
+  route({
+    path: '/v1/universities',
+    id: 'listUniversities',
+    summary: 'Universities on the lists of the University Grants Commission. The static file has no filters',
+    takes: { query: z.strictObject({ type: s.UniversityType.optional(), district_id: ofDistrict }) },
+    data: z.array(s.University),
+    every: once,
+    answer: ({ query }) =>
+      plainAll(d.universities({ type: query.type ?? null, districtId: query.district_id ?? null })),
+  }),
+  route({
+    path: '/v1/railway-stations',
+    id: 'listRailwayStations',
+    summary: 'Railway and metro stations in use. The static file has no filters',
+    takes: { query: z.strictObject({ district_id: ofDistrict }) },
+    data: z.array(s.RailwayStation),
+    every: once,
+    answer: ({ query }) => plainAll(d.railwayStations({ districtId: query.district_id ?? null })),
+  }),
+  route({
+    path: '/v1/airports',
+    id: 'listAirports',
+    summary: 'Airports, also those that no airline uses',
+    data: z.array(s.Airport),
+    every: once,
+    answer: () => plainAll(d.airports()),
   }),
   route({
     path: '/v1/search-index/{lang}',

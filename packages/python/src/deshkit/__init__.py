@@ -2,6 +2,7 @@
 
 from .bank import Bank, BankType, banks
 from .calendar import BanglaDate, DateInput, Era, from_bangla_date, to_bangla_date
+from .census import Population, population
 from .errors import DeshkitError, ErrorKind
 from .geo import (
     Alias,
@@ -34,6 +35,8 @@ from .phone import AreaCode, MobilePrefix, PhoneResult, area_codes, format_phone
 from .plain import to_plain
 from .postal import PostcodeResult, PostOffice, PostOfficeMatch, lookup_postcode, post_offices, search_post_offices
 from .text import is_bangla, normalize_bangla, search_key, to_bangla_digits, to_latin_digits
+from .transport import Airport, RailwayStation, airports, railway_stations
+from .university import University, UniversityType, universities
 from .validate import (
     ValidationResult,
     validate_bin,
@@ -47,6 +50,7 @@ from .words import amount_to_words, number_to_words
 __all__ = [
     "DATA_LICENSE",
     "DATA_VERSION",
+    "Airport",
     "Alias",
     "AreaCode",
     "BanglaDate",
@@ -68,12 +72,17 @@ __all__ = [
     "PhoneResult",
     "Place",
     "PlaceMatch",
+    "Population",
     "PostOffice",
     "PostOfficeMatch",
     "PostcodeResult",
+    "RailwayStation",
     "Season",
+    "University",
+    "UniversityType",
     "ValidationResult",
     "add_working_days",
+    "airports",
     "amount_to_words",
     "area_codes",
     "attribution",
@@ -102,7 +111,9 @@ __all__ = [
     "parents",
     "parse_number",
     "parse_phone",
+    "population",
     "post_offices",
+    "railway_stations",
     "search_key",
     "search_places",
     "search_post_offices",
@@ -111,6 +122,7 @@ __all__ = [
     "to_bangla_digits",
     "to_latin_digits",
     "to_plain",
+    "universities",
     "validate_bin",
     "validate_birth_registration",
     "validate_etin",

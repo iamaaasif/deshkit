@@ -1,4 +1,5 @@
 import { writeFileSync } from 'node:fs';
+import { populations } from './census.ts';
 import * as d from './index.ts';
 
 type Row = Record<string, unknown>;
@@ -16,6 +17,10 @@ const TABLES: Record<string, () => object[]> = {
   banks: () => d.banks(),
   mobile_prefixes: () => d.mobilePrefixes(),
   area_codes: () => d.areaCodes(),
+  population: populations,
+  universities: () => d.universities(),
+  railway_stations: () => d.railwayStations(),
+  airports: () => d.airports(),
 };
 
 export const exportTables = (): string[] => Object.keys(TABLES);

@@ -6,7 +6,7 @@ will name them.
 ## Data
 
 1. **The official source wins:** a gazette or a notice of the government, the Bangladesh Bureau of Statistics for codes and places,
-   Bangladesh Bank for banks and bank holidays.
+   Bangladesh Bank for banks and bank holidays, and the University Grants Commission for universities.
 2. **When two official sources disagree,** we use the newer one from the office that is responsible, and write down the other in
    `docs/sources-report.md` or `data/overrides.csv`.
 3. **News is a stand-in** until the official document is found. Such a record says `verified: false`.

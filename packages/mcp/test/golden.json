@@ -322,5 +322,57 @@
     ],
     "error": true,
     "text": "there is no holiday data for 2035; it covers 2020 to 2027"
+  },
+  {
+    "question": "How many people live in Cumilla district?",
+    "tool": "get_population",
+    "input": {
+      "id": "ds-2019"
+    },
+    "answer_has": ["6,212,216", "2022"],
+    "error": false,
+    "text": "People in the 2022 census: Cumilla District (কুমিল্লা), Chattogram Division: 6,212,216 (male 2,900,371, female 3,311,580, hijra 265)."
+  },
+  {
+    "question": "Which division of Bangladesh has the fewest people?",
+    "tool": "get_population",
+    "input": {
+      "level": "division"
+    },
+    "answer_has": ["Barishal Division (বরিশাল): 9,100,104"],
+    "error": false,
+    "text": "People in the 2022 census: Dhaka Division (ঢাকা): 44,215,759; Chattogram Division (চট্টগ্রাম): 33,202,357; Rajshahi Division (রাজশাহী): 20,353,116; Rangpur Division (রংপুর): 17,610,955; Khulna Division (খুলনা): 17,415,924; Mymensingh Division (ময়মনসিংহ): 12,225,449; Sylhet Division (সিলেট): 11,034,952; Barishal Division (বরিশাল): 9,100,104."
+  },
+  {
+    "question": "How many people live in Ruhia upazila?",
+    "tool": "get_population",
+    "input": {
+      "id": "up-x0001"
+    },
+    "answer_has": ["no figure"],
+    "error": false,
+    "text": "People in the 2022 census: Ruhia Upazila (রুহিয়া), Thakurgaon District: no figure, because it is newer than the census."
+  },
+  {
+    "question": "What is the airport code of Cox's Bazar?",
+    "tool": "search_facilities",
+    "input": {
+      "kind": "airport",
+      "query": "cox"
+    },
+    "answer_has": ["CXB"],
+    "error": false,
+    "text": "1 airport: Cox's Bazar Airport (কক্সবাজার বিমানবন্দর): IATA CXB, ICAO VGCB, Cox's Bazar District."
+  },
+  {
+    "question": "Which universities are in Cumilla district?",
+    "tool": "search_facilities",
+    "input": {
+      "kind": "university",
+      "district_id": "ds-2019"
+    },
+    "answer_has": ["Comilla University", "Britannia University"],
+    "error": false,
+    "text": "4 universities in Cumilla District (কুমিল্লা), Chattogram Division: Bangladesh Army International University of Science & Technology (বাংলাদেশ সেনাবাহিনী আন্তর্জাতিক বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়): private, since 2015, Cumilla District; Britannia University (ব্রিটানিয়া বিশ্ববিদ্যালয়): private, since 2012, Cumilla District; CCN University of Science & Technology (সিসিএন বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়): private, since 2014, Cumilla District; Comilla University (কুমিল্লা বিশ্ববিদ্যালয়): public, since 2006, Cumilla District."
   }
 ]

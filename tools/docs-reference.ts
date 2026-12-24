@@ -43,11 +43,15 @@ const GROUPS: Record<string, string[]> = {
     'validatePostcode',
   ],
   Text: ['toBanglaDigits', 'toLatinDigits', 'normalizeBangla', 'isBangla', 'searchKey'],
+  'Population, universities and transport': ['population', 'universities', 'railwayStations', 'airports'],
   'Banks, country and licence': ['banks', 'country', 'currency', 'attribution'],
 };
 const HERE_ONLY = ['toPlain'];
 const sources = [
   'banks',
+  'census',
+  'transport',
+  'universities',
   'meta',
   'plain',
   'geo/full',
@@ -108,6 +112,12 @@ const DATASETS: Record<string, string> = {
   banks: "Scheduled banks on Bangladesh Bank's list.",
   mobile_prefixes: 'Mobile prefixes.',
   area_codes: 'Landline area codes, private operators and IP telephony codes.',
+  population:
+    'People counted in the 2022 census in each division, district, upazila and city corporation. In most districts the ' +
+    'people of a city corporation are also in the figures of its upazilas, so do not add the two.',
+  universities: 'Universities on the lists of the University Grants Commission.',
+  railway_stations: 'Railway stations and stations of the Dhaka Metro Rail that are in use.',
+  airports: 'Airports with an ICAO code.',
 };
 const FIELDS: Record<string, string> = {
   id: 'Never changes and is never used again for something else',
@@ -156,6 +166,16 @@ const FIELDS: Record<string, string> = {
   code: 'The code with its leading 0',
   name: 'The area or the operator',
   district_ids: 'The districts it covers, when known',
+  place_id: 'The place that was counted',
+  population: 'People counted, before the correction that the census made later for people who were missed',
+  male: 'Known for divisions and districts only',
+  female: 'Known for divisions and districts only',
+  hijra: 'Known for divisions and districts only',
+  census_year: 'The year of the census',
+  established: 'The year it began, on the list of the commission',
+  iata: 'IATA code, when it has one',
+  icao: 'ICAO code',
+  scheduled_service: 'Whether airlines fly there on a schedule',
 };
 body =
   'A data release has every dataset as JSON and CSV, all of them in one SQLite file, and the boundaries as GeoJSON and TopoJSON. ' +

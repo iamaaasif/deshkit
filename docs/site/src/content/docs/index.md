@@ -15,6 +15,7 @@ dates, taka with lakh and crore commas, and checks for phone numbers and IDs.
 | You want | Look at |
 | --- | --- |
 | District and upazila lists for a form | [Places](places/) |
+| The population of a place, universities, stations or airports | [Functions](reference/functions/) and [Datasets](reference/data/) |
 | To skip holidays and weekends | [Holidays](holidays/) |
 | ১ বৈশাখ ১৪৩৩ | [Bangla calendar](calendar/) |
 | ৳12,34,567.50, or an amount in words | [Money and numbers](money/) |

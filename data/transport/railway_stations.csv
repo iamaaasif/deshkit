@@ -1,5 +1,5 @@
 id,name_en,name_bn,type,district_id,upazila_id,city_corporation_id,lat,lon,sources
-rs-abdulpur,Abdulpur,আব্দুলপুর জংশন,rail,ds-5069,up-50690044,,24.2610,88.9720,wikidata
+rs-abdulpur-junction,Abdulpur Junction,আব্দুলপুর জংশন,rail,ds-5069,up-50690044,,24.2610,88.9720,wikidata
 rs-adamdighi,Adamdighi,আদমদিঘী,rail,ds-5010,up-50100006,,24.8089,89.0473,wikidata
 rs-aditmari,Aditmari,আদিতমারী,rail,ds-5552,up-55520002,,25.9243,89.3489,wikidata
 rs-afzalabad,Afzalabad,আফজালাবাদ,rail,ds-6090,up-60900023,,24.9256,91.6852,wikidata
@@ -10,17 +10,17 @@ rs-ahsanganj,Ahsanganj,আহসানগঞ্জ,rail,ds-5064,up-50640003,,24.
 rs-airport,Airport,ঢাকা বিমানবন্দর,rail,ds-3026,,cc-30262500,23.8517,90.4084,wikidata
 rs-ajampur,Ajampur,আজমপুর,rail,ds-2012,up-20120002,,23.8931,91.2208,wikidata
 rs-akhanagar,Akhanagar,আখানগর,rail,ds-5594,up-55940094,,26.0989,88.3914,wikidata
-rs-akhaura,Akhaura,আখাউড়া জংশন,rail,ds-2012,up-20120002,,23.8695,91.2057,wikidata
+rs-akhaura-junction,Akhaura Junction,আখাউড়া জংশন,rail,ds-2012,up-20120002,,23.8695,91.2057,wikidata
 rs-akkelpur,Akkelpur,আক্কেলপুর,rail,ds-5038,up-50380013,,24.9606,89.0119,wikidata
 rs-alamdanga,Alamdanga,আলমডাঙ্গা,rail,ds-4018,up-40180007,,23.7613,88.9365,wikidata
 rs-alauddinnagar,Alauddinnagar,আলাউদ্দিননগর,rail,ds-5552,up-55520070,,26.2952,89.0630,wikidata
 rs-alishwar,Alishwar,আলীশহর,rail,ds-2019,up-20190073,,23.3064,91.1382,wikidata
 rs-altafnagar,Altafnagar,আলতাফনগর,rail,ds-5010,up-50100033,,24.8189,89.1300,wikidata
-rs-amanura,Amanura,আমনুরা জংশন,rail,ds-5070,up-50700066,,24.6246,88.3990,wikidata
 rs-ambikapur,Ambikapur,অম্বিকাপুর,rail,ds-3029,up-30290047,,23.6101,89.8186,wikidata
 rs-amirabad,Amirabad,আমিরাবাদ,rail,ds-3029,up-30290047,,23.6397,89.7443,wikidata
 rs-amirganj,Amirganj,আমিরগঞ্জ,rail,ds-3068,up-30680064,,23.9358,90.7724,wikidata
-rs-amnura-bypass,Amnura bypass,আমনুরা বাইপাস,rail,ds-5070,up-50700066,,24.6150,88.3961,wikidata
+rs-amnura-bypass,Amnura Bypass,আমনুরা বাইপাস,rail,ds-5070,up-50700066,,24.6150,88.3961,wikidata
+rs-amnura-junction,Amnura Junction,আমনুরা জংশন,rail,ds-5070,up-50700066,,24.6246,88.3990,wikidata
 rs-annadanagar,Annadanagar,অন্নদানগর,rail,ds-5585,up-55850073,,25.7337,89.4092,wikidata
 rs-ansarbaria,Ansarbaria,আনসারবাড়িয়া,rail,ds-4018,up-40180055,,23.4921,88.8856,wikidata
 rs-arani,Arani,আড়ানী,rail,ds-5081,up-50810010,,24.2909,88.8797,wikidata
@@ -34,7 +34,7 @@ rs-auliyanagar,Auliyanagar,আউলিয়ানগর,rail,ds-4561,up-456100
 rs-awliaganj,Awliaganj,আওলিয়াগঞ্জ,rail,ds-5585,up-55850003,,25.6826,89.1082,wikidata
 rs-azimnagar,Azimnagar,আজিমনগর,rail,ds-5069,up-50690044,,24.2060,89.0062,wikidata
 rs-badarganj,Badarganj,বদরগঞ্জ,rail,ds-5585,up-55850003,,25.6720,89.0578,wikidata
-rs-badher-hat,Badher hat,বাঁধেরহাট,rail,ds-5076,up-50760016,,23.8972,89.6369,wikidata
+rs-badher-hat,Badher Hat,বাঁধেরহাট,rail,ds-5076,up-50760016,,23.8972,89.6369,wikidata
 rs-badiakhali-road,Badiakhali Road,বাদিয়াখালী,rail,ds-5532,up-55320024,,25.2351,89.5426,wikidata
 rs-bagjana,Bagjana,বাগজানা,rail,ds-5038,up-50380074,,25.2406,89.0126,wikidata
 rs-baharpur,Baharpur,বহরপুর,rail,ds-3082,up-30820007,,23.6863,89.5615,wikidata
@@ -57,7 +57,7 @@ rs-barobazar,Barobazar,বারোবাজার,rail,ds-4044,up-40440033,,23.
 rs-baroiyadhala,Baroiyadhala,বারৈয়াঢালা,rail,ds-2015,up-20150086,,22.6643,91.6408,wikidata
 rs-bartakia,Bartakia,বারতাকিয়া,rail,ds-2015,up-20150053,,22.7537,91.5979,wikidata
 rs-basantapur,Basantapur,বসন্তপুর,rail,ds-3082,up-30820076,,23.6616,89.7188,wikidata
-rs-bashpur-halt,Bashpur Halt,ব্যাসপুর,rail,ds-3035,up-30350043,,23.2774,89.7552,wikidata
+rs-bashpur-halt,Bashpur Halt,ব্যাসপুর হল্ট,rail,ds-3035,up-30350043,,23.2774,89.7552,wikidata
 rs-basudebpur,Basudebpur,বাসুদেবপুর,rail,ds-5069,up-50690055,,24.4706,88.9628,wikidata
 rs-baura,Baura,বাউরা,rail,ds-5552,up-55520070,,26.2420,89.0864,wikidata
 rs-bausi,Bausi,বাউসী,rail,ds-4539,up-45390085,,24.7886,89.8548,wikidata
@@ -88,7 +88,7 @@ rs-biral,Biral,বিরল,rail,ds-5527,up-55270017,,25.6323,88.5513,wikidata
 rs-birampur,Birampur,বিরামপুর,rail,ds-5527,up-55270010,,25.3979,88.9941,wikidata
 rs-birkutsha,Birkutsha,বীরকুটশা,rail,ds-5069,up-50690055,,24.5579,88.9642,wikidata
 rs-biska,Biska,বিষকা,rail,ds-4561,up-45610088,,24.7582,90.5155,wikidata
-rs-boalmari-bazar,Boalmari bazar,বোয়ালমারী বাজার,rail,ds-3029,up-30290018,,23.3898,89.6877,wikidata
+rs-boalmari-bazar,Boalmari Bazar,বোয়ালমারী বাজার,rail,ds-3029,up-30290018,,23.3898,89.6877,wikidata
 rs-bogra,Bogra,বগুড়া,rail,ds-5010,up-50100020,,24.8486,89.3667,wikidata
 rs-boira,Boira,বয়ড়া,rail,ds-4539,up-45390085,,24.7067,89.8267,wikidata
 rs-bokainagar,Bokainagar,বোকাইনগর,rail,ds-4561,up-45610023,,24.7298,90.5815,wikidata
@@ -102,8 +102,7 @@ rs-challisha,Challisha,চল্লিশানগর,rail,ds-4572,up-45720074,,
 rs-chandpur,Chandpur,চাঁদপুর,rail,ds-2013,up-20130022,,23.2299,90.6441,wikidata
 rs-chandpur-court,Chandpur Court,চাঁদপুর কোর্ট,rail,ds-2013,up-20130022,,23.2255,90.6552,wikidata
 rs-chandradighlia,Chandradighlia,চন্দ্রদিঘলিয়া,rail,ds-3035,up-30350032,,23.0735,89.7767,wikidata
-rs-chapai-nawabganj,Chapai Nawabganj,চাঁপাইনবাবগঞ্জ,rail,ds-5070,up-50700066,,24.5989,88.2804,wikidata
-rs-chapainawabganj,Chapainawabganj,চাঁপাইনবাবগঞ্জ,rail,ds-5070,up-50700066,,24.5990,88.2800,wikidata
+rs-chapainawabganj,Chapainawabganj,চাঁপাইনবাবগঞ্জ,rail,ds-5070,up-50700066,,24.5989,88.2804,wikidata
 rs-chapta,Chapta,চাপতা,rail,ds-3035,up-30350043,,23.1976,89.7521,wikidata
 rs-charia-madrasa,Charia Madrasa,চারিয়া মাদ্রাসা,rail,ds-2015,up-20150037,,22.5344,91.7936,wikidata
 rs-chashara,Chashara,চাষাঢ়া,rail,ds-3067,,cc-30674400,23.6244,90.4983,wikidata
@@ -164,7 +163,7 @@ rs-fateyabad-junction,Fateyabad Junction,ফতেয়াবাদ জংশ�
 rs-fatulla,Fatulla,ফতুল্লা,rail,ds-3067,up-30670058,,23.6504,90.4742,wikidata
 rs-fazilpur,Fazilpur,ফাজিলপুর,rail,ds-2030,up-20300029,,22.9548,91.4866,wikidata
 rs-fenchuganj,Fenchuganj,ফেঞ্চুগঞ্জ,rail,ds-6091,up-60910035,,24.6930,91.9468,wikidata
-rs-feni,Feni,ফেনী জংশন,rail,ds-2030,up-20300029,,23.0133,91.4035,wikidata
+rs-feni-junction,Feni Junction,ফেনী জংশন,rail,ds-2030,up-20300029,,23.0133,91.4035,wikidata
 rs-fouzdarhat,Fouzdarhat,ফৌজদারহাট,rail,ds-2015,up-20150086,,22.4101,91.7556,wikidata
 rs-gabtali,Gabtali,গাবতলী,rail,ds-5010,up-50100040,,24.8854,89.4519,wikidata
 rs-gachihata,Gachihata,গচিহাটা,rail,ds-3048,up-30480045,,24.3422,90.8246,wikidata
@@ -173,7 +172,7 @@ rs-gafurabad,Gafurabad,গফুরাবাদ,rail,ds-5076,up-50760022,,24.178
 rs-gaibandha,Gaibandha,গাইবান্ধা,rail,ds-5532,up-55320024,,25.3328,89.5421,wikidata
 rs-gandaria,Gandaria,গেন্ডারিয়া,rail,ds-3026,,cc-30262000,23.7015,90.4290,wikidata
 rs-gangasagar,Gangasagar,গঙ্গাসাগর,rail,ds-2012,up-20120002,,23.8302,91.1957,wikidata
-rs-gauripur,Gauripur,গৌরীপুর জংশন,rail,ds-4561,up-45610023,,24.7642,90.5658,wikidata
+rs-gauripur-junction,Gauripur Junction,গৌরীপুর জংশন,rail,ds-4561,up-45610023,,24.7642,90.5658,wikidata
 rs-ghorakhali,Ghorakhali,ঘোড়াখালী,rail,ds-3029,up-30290056,,23.4873,89.6377,wikidata
 rs-ghorashal,Ghorashal,ঘোড়াশাল,rail,ds-3068,up-30680063,,23.9378,90.6339,wikidata
 rs-ghorashal-flag,Ghorashal Flag,ঘোড়াশাল ফ্ল্যাগ,rail,ds-3068,up-30680063,,23.9404,90.6198,wikidata
@@ -208,18 +207,18 @@ rs-imambari,Imambari,ইমামবাড়ী,rail,ds-2012,up-20120063,,23.79
 rs-ishwardi-bypass,Ishwardi Bypass,ঈশ্বরদী বাইপাস,rail,ds-5069,up-50690044,,24.1551,89.0576,wikidata
 rs-ishwarganj,Ishwarganj,ঈশ্বরগঞ্জ,rail,ds-4561,up-45610031,,24.6917,90.6036,wikidata
 rs-islampurbazar,Islampurbazar,ইসলামপুর বাজার,rail,ds-4539,up-45390029,,25.0782,89.7910,wikidata
-rs-iswardi,Iswardi,ঈশ্বরদী জংশন,rail,ds-5076,up-50760039,,24.1295,89.0629,wikidata
+rs-iswardi-junction,Iswardi Junction,ঈশ্বরদী জংশন,rail,ds-5076,up-50760039,,24.1295,89.0629,wikidata
 rs-itakhola,Itakhola,ইটাখোলা,rail,ds-6036,up-60360071,,24.1511,91.3629,wikidata
 rs-jafarpur,Jafarpur,জাফরপুর,rail,ds-5038,up-50380013,,24.9221,89.0151,wikidata
 rs-jafarshahi,Jafarshahi,জাফরশাহী,rail,ds-4539,up-45390085,,24.8130,89.8585,wikidata
-rs-jagannathganj-bazar,Jagannathganj bazar,জগন্নাথগঞ্জ বাজার,rail,ds-4539,up-45390085,,24.6602,89.8176,wikidata
+rs-jagannathganj-bazar,Jagannathganj Bazar,জগন্নাথগঞ্জ বাজার,rail,ds-4539,up-45390085,,24.6602,89.8176,wikidata
 rs-jagati,Jagati,জগতি,rail,ds-4050,up-40500079,,23.8906,89.0988,wikidata
 rs-jalsuka,Jalsuka,জালশুকা,rail,ds-4572,up-45720083,,24.9079,90.5938,wikidata
 rs-jamalganj,Jamalganj,জামালগঞ্জ,rail,ds-5038,up-50380013,,25.0303,89.0218,wikidata
-rs-jamalpur,Jamalpur,জামালপুর টাউন জংশন,rail,ds-4539,up-45390036,,24.9148,89.9546,wikidata
 rs-jamalpur-court,Jamalpur Court,জামালপুর কোর্ট,rail,ds-4539,up-45390036,,24.9445,89.9138,wikidata
+rs-jamalpur-town-junction,Jamalpur Town Junction,জামালপুর টাউন জংশন,rail,ds-4539,up-45390036,,24.9148,89.9546,wikidata
 rs-jamdia,Jamdia,জামদিয়া,rail,ds-4041,up-40410009,,23.1611,89.3774,wikidata
-rs-jamtail,Jamtail,জামতৈল জংশন,rail,ds-5088,up-50880044,,24.3612,89.6602,wikidata
+rs-jamtail-junction,Jamtail Junction,জামতৈল জংশন,rail,ds-5088,up-50880044,,24.3612,89.6602,wikidata
 rs-janalihat,Janalihat,জান আলীর হাট,rail,ds-2015,,cc-20151600,22.3958,91.8722,wikidata
 rs-jaria-jhanjail,Jaria Jhanjail,জারিয়া ঝাঞ্জাইল,rail,ds-4572,up-45720083,,25.0096,90.6488,wikidata
 rs-jashore-cantonment,Jashore Cantonment,যশোর ক্যান্টনমেন্ট,rail,ds-4041,up-40410047,,23.1891,89.1839,wikidata
@@ -325,7 +324,7 @@ rs-modhu-road,Modhu Road,মধুরোড,rail,ds-2013,up-20130022,,23.2443,90
 rs-mogla-bazar,Mogla Bazar,মোগলাবাজার,rail,ds-6091,up-60910031,,24.7976,91.9101,wikidata
 rs-mohanganj,Mohanganj,মোহনগঞ্জ,rail,ds-4572,up-45720063,,24.8709,90.9733,wikidata
 rs-mohera,Mohera,মহেড়া,rail,ds-3093,up-30930023,,24.1683,90.0314,wikidata
-rs-moishadi,Moishadi,মৈশাদী হল্ট,rail,ds-2013,up-20130022,,23.2350,90.6980,wikidata
+rs-moishadi-halt,Moishadi Halt,মৈশাদী হল্ট,rail,ds-2013,up-20130022,,23.2350,90.6980,wikidata
 rs-mollapara,Mollapara,মোল্লাপাড়া,rail,ds-5527,up-55270021,,25.7580,88.5154,wikidata
 rs-mominpur,Mominpur,মমিনপুর,rail,ds-4018,up-40180023,,23.6841,88.8787,wikidata
 rs-monmothpur,Monmothpur,মন্মথপুর,rail,ds-5527,up-55270077,,25.6585,88.8475,wikidata
@@ -376,8 +375,8 @@ rs-noapara,Noapara,নওয়াপাড়া,rail,ds-4041,up-40410004,,23.0
 rs-nowapara,Nowapara,নোয়াপাড়া,rail,ds-6036,up-60360071,,24.1808,91.3567,wikidata
 rs-pabna,Pabna,পাবনা,rail,ds-5076,up-50760055,,24.0161,89.2561,wikidata
 rs-pachpir,Pachpir,পাঁচপীর,rail,ds-5549,up-55490094,,25.7353,89.6250,wikidata
-rs-pachpir-mazar,Pachpir mazar,পাঁচপীর মাজার,rail,ds-5010,up-50100054,,24.8274,89.2211,wikidata
-rs-pachuria,Pachuria,পাচুরিয়া জংশন,rail,ds-3082,up-30820076,,23.7475,89.7121,wikidata
+rs-pachpir-mazar,Pachpir Mazar,পাঁচপীর মাজার,rail,ds-5010,up-50100054,,24.8274,89.2211,wikidata
+rs-pachuria-junction,Pachuria Junction,পাচুরিয়া জংশন,rail,ds-3082,up-30820076,,23.7475,89.7121,wikidata
 rs-padma,Padma,পদ্মা,rail,ds-3086,up-30860094,,23.4061,90.2546,wikidata
 rs-padmabila-junction,Padmabila Junction,পদ্মবিলা জংশন,rail,ds-4041,up-40410009,,23.1468,89.3488,wikidata
 rs-paghachang,Paghachang,পাঘাচং,rail,ds-2012,up-20120013,,23.9241,91.1390,wikidata
@@ -388,7 +387,7 @@ rs-pallabi,Pallabi,পল্লবী,metro,ds-3026,,cc-30262500,23.8262,90.3642
 rs-panchagarh,Panchagarh,পঞ্চগড়,rail,ds-5577,up-55770073,,26.3266,88.5358,wikidata
 rs-panchbibi,Panchbibi,পাঁচবিবি,rail,ds-5038,up-50380074,,25.1891,89.0213,wikidata
 rs-pangsha,Pangsha,পাংশা,rail,ds-3082,up-30820073,,23.7861,89.4172,wikidata
-rs-parbatipur,Parbatipur,পার্বতীপুর জংশন,rail,ds-5527,up-55270077,,25.6530,88.9162,wikidata
+rs-parbatipur-junction,Parbatipur Junction,পার্বতীপুর জংশন,rail,ds-5527,up-55270077,,25.6530,88.9162,wikidata
 rs-patgram,Patgram,পাটগ্রাম,rail,ds-5552,up-55520070,,26.3436,89.0212,wikidata
 rs-patia,Patia,পটিয়া,rail,ds-2015,up-20150061,,22.2978,91.9819,wikidata
 rs-phulbari,Phulbari,ফুলবাড়ী,rail,ds-5527,up-55270038,,25.4954,88.9687,wikidata
@@ -442,7 +441,7 @@ rs-shahapur,Shahapur,শাহপুর,rail,ds-6036,up-60360071,,24.1007,91.357
 rs-shahbagh,Shahbagh,শাহবাগ,metro,ds-3026,,cc-30262000,23.7389,90.3959,wikidata
 rs-shaheed-wasim,Shaheed Wasim,শহীদ ওয়াসিম,rail,ds-2015,,cc-20151600,22.3686,91.8266,wikidata
 rs-shahid-borhan-nagar,Shahid Borhan Nagar,শহীদ বোরহাননগর,rail,ds-5552,up-55520033,,26.0743,89.1384,wikidata
-rs-shahid-nagar,Shahid nagar,শহীদ নগর,rail,ds-4539,up-45390085,,24.6305,89.8310,wikidata
+rs-shahid-nagar,Shahid Nagar,শহীদ নগর,rail,ds-4539,up-45390085,,24.6305,89.8310,wikidata
 rs-shahjibazar,Shahjibazar,শাহজিবাজার,rail,ds-6036,up-60360026,,24.2532,91.3820,wikidata
 rs-shahrasti-road,Shahrasti Road,শাহরাস্তি,rail,ds-2013,up-20130095,,23.2402,90.9878,wikidata
 rs-shaistaganj-junction,Shaistaganj Junction,শায়েস্তাগঞ্জ জংশন,rail,ds-6036,up-60360087,,24.2780,91.4500,wikidata
@@ -452,7 +451,7 @@ rs-shamganj-junction,Shamganj Junction,শ্যামগঞ্জ জংশন,
 rs-shamshernagar,Shamshernagar,শমশেরনগর,rail,ds-6058,up-60580056,,24.3829,91.9002,wikidata
 rs-sharatnagar,Sharatnagar,শরৎনগর,rail,ds-5076,up-50760019,,24.2215,89.4045,wikidata
 rs-sharshadi,Sharshadi,শর্শদি,rail,ds-2030,up-20300029,,23.0586,91.3390,wikidata
-rs-shathia-rajapur,Shathia rajapur,সাঁথিয়া রাজাপুর,rail,ds-5076,up-50760072,,23.9728,89.4869,wikidata
+rs-shathia-rajapur,Shathia Rajapur,সাঁথিয়া রাজাপুর,rail,ds-5076,up-50760072,,23.9728,89.4869,wikidata
 rs-shewrapara,Shewrapara,শেওড়াপাড়া,metro,ds-3026,,cc-30262500,23.7909,90.3755,wikidata
 rs-shibchar,Shibchar,শিবচর,rail,ds-3054,up-30540087,,23.3863,90.1301,wikidata
 rs-shibganj,Shibganj,শিবগঞ্জ,rail,ds-5594,up-55940094,,25.9983,88.4035,wikidata
@@ -498,7 +497,7 @@ rs-tista-junction,Tista Junction,তিস্তা জংশন,rail,ds-5552,up
 rs-tograihat,Tograihat,টগরাই হাট,rail,ds-5549,up-55490052,,25.8081,89.5898,wikidata
 rs-tongi-junction,Tongi Junction,টঙ্গী জংশন,rail,ds-3033,,cc-30333300,23.8986,90.4084,wikidata
 rs-toronibari,Toronibari,তরণীবাড়ী,rail,ds-5573,up-55730064,,26.0237,88.8241,wikidata
-rs-trimohoni-junction,Trimohoni Junction,ত্রিমোহনী,rail,ds-5532,up-55320024,,25.2834,89.5427,wikidata
+rs-trimohoni-junction,Trimohoni Junction,ত্রিমোহনী জংশন,rail,ds-5532,up-55320024,,25.2834,89.5427,wikidata
 rs-tushbhandar,Tushbhandar,তুষভাণ্ডার,rail,ds-5552,up-55520039,,25.9670,89.2025,wikidata
 rs-ulipur,Ulipur,উলিপুর,rail,ds-5549,up-55490094,,25.6523,89.6237,wikidata
 rs-ullapara,Ullapara,উল্লাপাড়া,rail,ds-5088,up-50880094,,24.2903,89.5708,wikidata

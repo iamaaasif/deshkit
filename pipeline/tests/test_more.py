@@ -112,7 +112,7 @@ def test_a_new_station_gets_its_place_from_the_map(data: Path, tmp_path: Path) -
     assert rows["rs-old-town"]["type"] == "metro"
     assert any("Q999999903" in n and "both languages" in n for n in built.notes)
     # The stations that this small source does not have are kept.
-    assert len(rows) == 511 + 2
+    assert len(rows) == 510 + 2
 
 
 def test_airports_without_a_code_and_heliports_are_left_out(data: Path, tmp_path: Path) -> None:
@@ -127,6 +127,20 @@ def test_the_update_writes_all_three_tables(data: Path, tmp_path: Path) -> None:
     assert "rs-new-town" in table(data, transport.STATIONS)
     assert table(data, "ids")["rs-new-town"]["source_key"] == "wikidata/Q999999901"
     assert read_table(data, census.TABLE) == read_table(DATA, census.TABLE)
+
+
+@pytest.mark.parametrize(
+    ("name_en", "name_bn", "expected"),
+    [
+        ("Feni", "ফেনী জংশন", ("Feni Junction", "ফেনী জংশন")),
+        ("Bashpur Halt", "ব্যাসপুর", ("Bashpur Halt", "ব্যাসপুর হল্ট")),
+        ("Tista Junction", "তিস্তা জংশন", ("Tista Junction", "তিস্তা জংশন")),
+        ("Cox's Bazar", "কক্সবাজার", ("Cox's Bazar", "কক্সবাজার")),
+        ("Badher hat", "বাধের হাট", ("Badher Hat", "বাধের হাট")),
+    ],
+)
+def test_a_junction_is_one_in_both_languages(name_en: str, name_bn: str, expected: tuple[str, str]) -> None:
+    assert transport.same_kind(name_en, name_bn) == expected
 
 
 @pytest.mark.parametrize(

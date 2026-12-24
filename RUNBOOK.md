@@ -12,6 +12,7 @@ Run commands from `pipeline/`, as `uv run deshkit-pipeline <command>`.
 | November and December | [Next year's holidays](#next-years-holidays) |
 | A notice declares or moves a day off | [A single day off](#a-single-day-off) |
 | Every 3 months | Compare `data/finance/banks.csv` with the list of Bangladesh Bank |
+| Every 3 months | Compare `data/education/universities.csv` with the [lists of the University Grants Commission](http://www.ugc-universities.gov.bd) |
 | Once a year | Compare `data/telecom/` with the numbering plan of the BTRC |
 
 ## The moon was sighted

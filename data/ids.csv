@@ -1532,7 +1532,7 @@ po-9454,post/9454,Gabura,2026-12-22
 po-9455,post/9455,Habinagar,2026-12-22
 po-9460,post/9460,Ashashuni,2026-12-22
 po-9461,post/9461,Baradal,2026-12-22
-rs-abdulpur,wikidata/Q4666171,Abdulpur,2026-12-24
+rs-abdulpur-junction,wikidata/Q4666171,Abdulpur Junction,2026-12-24
 rs-adamdighi,wikidata/Q60473958,Adamdighi,2026-12-24
 rs-aditmari,wikidata/Q60433153,Aditmari,2026-12-24
 rs-afzalabad,wikidata/Q60454829,Afzalabad,2026-12-24
@@ -1543,17 +1543,17 @@ rs-ahsanganj,wikidata/Q16250226,Ahsanganj,2026-12-24
 rs-airport,wikidata/Q4698879,Airport,2026-12-24
 rs-ajampur,wikidata/Q60433062,Ajampur,2026-12-24
 rs-akhanagar,wikidata/Q60473942,Akhanagar,2026-12-24
-rs-akhaura,wikidata/Q60433061,Akhaura,2026-12-24
+rs-akhaura-junction,wikidata/Q60433061,Akhaura Junction,2026-12-24
 rs-akkelpur,wikidata/Q16868896,Akkelpur,2026-12-24
 rs-alamdanga,wikidata/Q60433112,Alamdanga,2026-12-24
 rs-alauddinnagar,wikidata/Q85351776,Alauddinnagar,2026-12-24
 rs-alishwar,wikidata/Q60474037,Alishwar,2026-12-24
 rs-altafnagar,wikidata/Q60473957,Altafnagar,2026-12-24
-rs-amanura,wikidata/Q60433097,Amanura,2026-12-24
 rs-ambikapur,wikidata/Q60433148,Ambikapur,2026-12-24
 rs-amirabad,wikidata/Q60433147,Amirabad,2026-12-24
 rs-amirganj,wikidata/Q60474005,Amirganj,2026-12-24
-rs-amnura-bypass,wikidata/Q86143171,Amnura bypass,2026-12-24
+rs-amnura-bypass,wikidata/Q86143171,Amnura Bypass,2026-12-24
+rs-amnura-junction,wikidata/Q60433097,Amnura Junction,2026-12-24
 rs-annadanagar,wikidata/Q60473950,Annadanagar,2026-12-24
 rs-ansarbaria,wikidata/Q60454760,Ansarbaria,2026-12-24
 rs-arani,wikidata/Q60433100,Arani,2026-12-24
@@ -1567,7 +1567,7 @@ rs-auliyanagar,wikidata/Q25587994,Auliyanagar,2026-12-24
 rs-awliaganj,wikidata/Q85350903,Awliaganj,2026-12-24
 rs-azimnagar,wikidata/Q60433124,Azimnagar,2026-12-24
 rs-badarganj,wikidata/Q60433155,Badarganj,2026-12-24
-rs-badher-hat,wikidata/Q87151680,Badher hat,2026-12-24
+rs-badher-hat,wikidata/Q87151680,Badher Hat,2026-12-24
 rs-badiakhali-road,wikidata/Q60473955,Badiakhali Road,2026-12-24
 rs-bagjana,wikidata/Q16252784,Bagjana,2026-12-24
 rs-baharpur,wikidata/Q60433138,Baharpur,2026-12-24
@@ -1621,7 +1621,7 @@ rs-biral,wikidata/Q15199362,Biral,2026-12-24
 rs-birampur,wikidata/Q60433129,Birampur,2026-12-24
 rs-birkutsha,wikidata/Q63312572,Birkutsha,2026-12-24
 rs-biska,wikidata/Q63199446,Biska,2026-12-24
-rs-boalmari-bazar,wikidata/Q60433140,Boalmari bazar,2026-12-24
+rs-boalmari-bazar,wikidata/Q60433140,Boalmari Bazar,2026-12-24
 rs-bogra,wikidata/Q60433122,Bogra,2026-12-24
 rs-boira,wikidata/Q60473982,Boira,2026-12-24
 rs-bokainagar,wikidata/Q90937382,Bokainagar,2026-12-24
@@ -1635,8 +1635,7 @@ rs-challisha,wikidata/Q60473996,Challisha,2026-12-24
 rs-chandpur,wikidata/Q60433093,Chandpur,2026-12-24
 rs-chandpur-court,wikidata/Q60454836,Chandpur Court,2026-12-24
 rs-chandradighlia,wikidata/Q87722582,Chandradighlia,2026-12-24
-rs-chapai-nawabganj,wikidata/Q60433096,Chapai Nawabganj,2026-12-24
-rs-chapainawabganj,wikidata/Q131753598,Chapainawabganj,2026-12-24
+rs-chapainawabganj,wikidata/Q60433096,Chapainawabganj,2026-12-24
 rs-chapta,wikidata/Q87722595,Chapta,2026-12-24
 rs-charia-madrasa,wikidata/Q60474093,Charia Madrasa,2026-12-24
 rs-chashara,wikidata/Q60473894,Chashara,2026-12-24
@@ -1697,7 +1696,7 @@ rs-fateyabad-junction,wikidata/Q60454850,Fateyabad Junction,2026-12-24
 rs-fatulla,wikidata/Q60473895,Fatulla,2026-12-24
 rs-fazilpur,wikidata/Q60474087,Fazilpur,2026-12-24
 rs-fenchuganj,wikidata/Q60454826,Fenchuganj,2026-12-24
-rs-feni,wikidata/Q60433085,Feni,2026-12-24
+rs-feni-junction,wikidata/Q60433085,Feni Junction,2026-12-24
 rs-fouzdarhat,wikidata/Q27989498,Fouzdarhat,2026-12-24
 rs-gabtali,wikidata/Q60454788,Gabtali,2026-12-24
 rs-gachihata,wikidata/Q60433058,Gachihata,2026-12-24
@@ -1706,7 +1705,7 @@ rs-gafurabad,wikidata/Q60473974,Gafurabad,2026-12-24
 rs-gaibandha,wikidata/Q60433119,Gaibandha,2026-12-24
 rs-gandaria,wikidata/Q60473897,Gandaria,2026-12-24
 rs-gangasagar,wikidata/Q60474029,Gangasagar,2026-12-24
-rs-gauripur,wikidata/Q60454805,Gauripur,2026-12-24
+rs-gauripur-junction,wikidata/Q60454805,Gauripur Junction,2026-12-24
 rs-ghorakhali,wikidata/Q87723094,Ghorakhali,2026-12-24
 rs-ghorashal,wikidata/Q60474006,Ghorashal,2026-12-24
 rs-ghorashal-flag,wikidata/Q63213703,Ghorashal Flag,2026-12-24
@@ -1741,18 +1740,18 @@ rs-imambari,wikidata/Q60474030,Imambari,2026-12-24
 rs-ishwardi-bypass,wikidata/Q60433101,Ishwardi Bypass,2026-12-24
 rs-ishwarganj,wikidata/Q60454813,Ishwarganj,2026-12-24
 rs-islampurbazar,wikidata/Q60433075,Islampurbazar,2026-12-24
-rs-iswardi,wikidata/Q6089548,Iswardi,2026-12-24
+rs-iswardi-junction,wikidata/Q6089548,Iswardi Junction,2026-12-24
 rs-itakhola,wikidata/Q60474015,Itakhola,2026-12-24
 rs-jafarpur,wikidata/Q16953323,Jafarpur,2026-12-24
 rs-jafarshahi,wikidata/Q87151193,Jafarshahi,2026-12-24
-rs-jagannathganj-bazar,wikidata/Q60454793,Jagannathganj bazar,2026-12-24
+rs-jagannathganj-bazar,wikidata/Q60454793,Jagannathganj Bazar,2026-12-24
 rs-jagati,wikidata/Q60473906,Jagati,2026-12-24
 rs-jalsuka,wikidata/Q60473993,Jalsuka,2026-12-24
 rs-jamalganj,wikidata/Q16956696,Jamalganj,2026-12-24
-rs-jamalpur,wikidata/Q60433069,Jamalpur,2026-12-24
 rs-jamalpur-court,wikidata/Q60454796,Jamalpur Court,2026-12-24
+rs-jamalpur-town-junction,wikidata/Q60433069,Jamalpur Town Junction,2026-12-24
 rs-jamdia,wikidata/Q111928435,Jamdia,2026-12-24
-rs-jamtail,wikidata/Q60433105,Jamtail,2026-12-24
+rs-jamtail-junction,wikidata/Q60433105,Jamtail Junction,2026-12-24
 rs-janalihat,wikidata/Q60454854,Janalihat,2026-12-24
 rs-jaria-jhanjail,wikidata/Q60454808,Jaria Jhanjail,2026-12-24
 rs-jashore-cantonment,wikidata/Q60473893,Jashore Cantonment,2026-12-24
@@ -1858,7 +1857,7 @@ rs-modhu-road,wikidata/Q60433095,Modhu Road,2026-12-24
 rs-mogla-bazar,wikidata/Q60474024,Mogla Bazar,2026-12-24
 rs-mohanganj,wikidata/Q60454812,Mohanganj,2026-12-24
 rs-mohera,wikidata/Q60473991,Mohera,2026-12-24
-rs-moishadi,wikidata/Q60474069,Moishadi,2026-12-24
+rs-moishadi-halt,wikidata/Q60474069,Moishadi Halt,2026-12-24
 rs-mollapara,wikidata/Q60473936,Mollapara,2026-12-24
 rs-mominpur,wikidata/Q60454761,Mominpur,2026-12-24
 rs-monmothpur,wikidata/Q25587788,Monmothpur,2026-12-24
@@ -1909,8 +1908,8 @@ rs-noapara,wikidata/Q60433070,Noapara,2026-12-24
 rs-nowapara,wikidata/Q60454823,Nowapara,2026-12-24
 rs-pabna,wikidata/Q60473972,Pabna,2026-12-24
 rs-pachpir,wikidata/Q85355249,Pachpir,2026-12-24
-rs-pachpir-mazar,wikidata/Q85356138,Pachpir mazar,2026-12-24
-rs-pachuria,wikidata/Q60433144,Pachuria,2026-12-24
+rs-pachpir-mazar,wikidata/Q85356138,Pachpir Mazar,2026-12-24
+rs-pachuria-junction,wikidata/Q60433144,Pachuria Junction,2026-12-24
 rs-padma,wikidata/Q111909068,Padma,2026-12-24
 rs-padmabila-junction,wikidata/Q111928436,Padmabila Junction,2026-12-24
 rs-paghachang,wikidata/Q60474008,Paghachang,2026-12-24
@@ -1921,7 +1920,7 @@ rs-pallabi,wikidata/Q87790875,Pallabi,2026-12-24
 rs-panchagarh,wikidata/Q60454780,Panchagarh,2026-12-24
 rs-panchbibi,wikidata/Q16948392,Panchbibi,2026-12-24
 rs-pangsha,wikidata/Q25587759,Pangsha,2026-12-24
-rs-parbatipur,wikidata/Q25587764,Parbatipur,2026-12-24
+rs-parbatipur-junction,wikidata/Q25587764,Parbatipur Junction,2026-12-24
 rs-patgram,wikidata/Q60433150,Patgram,2026-12-24
 rs-patia,wikidata/Q60454855,Patia,2026-12-24
 rs-phulbari,wikidata/Q60433128,Phulbari,2026-12-24
@@ -1975,7 +1974,7 @@ rs-shahapur,wikidata/Q60474013,Shahapur,2026-12-24
 rs-shahbagh,wikidata/Q118702611,Shahbagh,2026-12-24
 rs-shaheed-wasim,wikidata/Q60454849,Shaheed Wasim,2026-12-24
 rs-shahid-borhan-nagar,wikidata/Q60473962,Shahid Borhan Nagar,2026-12-24
-rs-shahid-nagar,wikidata/Q87150960,Shahid nagar,2026-12-24
+rs-shahid-nagar,wikidata/Q87150960,Shahid Nagar,2026-12-24
 rs-shahjibazar,wikidata/Q60433072,Shahjibazar,2026-12-24
 rs-shahrasti-road,wikidata/Q60474039,Shahrasti Road,2026-12-24
 rs-shaistaganj-junction,wikidata/Q60433074,Shaistaganj Junction,2026-12-24
@@ -1985,7 +1984,7 @@ rs-shamganj-junction,wikidata/Q60454806,Shamganj Junction,2026-12-24
 rs-shamshernagar,wikidata/Q60433086,Shamshernagar,2026-12-24
 rs-sharatnagar,wikidata/Q60473976,Sharatnagar,2026-12-24
 rs-sharshadi,wikidata/Q60474079,Sharshadi,2026-12-24
-rs-shathia-rajapur,wikidata/Q87151684,Shathia rajapur,2026-12-24
+rs-shathia-rajapur,wikidata/Q87151684,Shathia Rajapur,2026-12-24
 rs-shewrapara,wikidata/Q113968661,Shewrapara,2026-12-24
 rs-shibchar,wikidata/Q131515305,Shibchar,2026-12-24
 rs-shibganj,wikidata/Q60473940,Shibganj,2026-12-24

@@ -37,6 +37,24 @@ final class Geo
         throw new DeshkitException('not_found', 'no place has the id or code given');
     }
 
+    /**
+     * The id of the district that a filter names, or null when there is no filter.
+     *
+     * @internal
+     */
+    public static function readDistrict(?string $id): ?string
+    {
+        if ($id === null) {
+            return null;
+        }
+        $place = self::getPlace($id);
+        if ($place->level !== 'district') {
+            throw new DeshkitException('invalid_argument', 'district_id must be a district');
+        }
+
+        return $place->id;
+    }
+
     /** @return list<Place> every current place of one level; with `$includeFormer` also those that no longer exist */
     public static function listPlaces(string $level, bool $includeFormer = false): array
     {

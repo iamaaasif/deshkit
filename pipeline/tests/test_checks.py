@@ -135,6 +135,7 @@ BROKEN = [
     ("text", change(SCHOOLS, "uv-university-of-dhaka", website="https://www.du.ac.bd"), "not the address of a website"),
     ("text", change(STATIONS, "rs-kamalapur", name_bn=""), "a name is missing"),
     ("places", change(STATIONS, "rs-kamalapur", lat="22.35", lon="91.80"), "its point is not in cc-"),
+    ("places", change(STATIONS, "rs-kamalapur", lat="23.7596", lon="90.3943"), "and rs-tejgaon are at the same"),
     ("census", change(PEOPLE, SAVAR, population="1"), "and its parts differ by"),
     ("census", change(PEOPLE, SAVAR, place_id="up-1"), "up-1 is not a place above a union"),
     ("census", lose_a_figure, "up-30260072 has no figure"),

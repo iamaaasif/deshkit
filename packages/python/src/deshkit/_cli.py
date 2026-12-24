@@ -33,7 +33,8 @@ Usage: deshkit COMMAND [ARGUMENTS] [OPTIONS]
   validate KIND VALUE  check the form of a nid, birth_registration, etin, bin or postcode
   export TABLE         a whole table        --format csv|json|sqlite --out FILE
                        divisions, districts, upazilas, city_corporations, unions (current ones),
-                       post_offices, holidays, banks, mobile_prefixes, area_codes, or all with sqlite
+                       post_offices, holidays, banks, mobile_prefixes, area_codes, population,
+                       universities, railway_stations, airports, or all with sqlite
 
 Every command takes --json. Put -- before a value that starts with two dashes.
 Exit status: 0 done, 1 not found or not valid, 2 wrong usage.

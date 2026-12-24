@@ -6,6 +6,7 @@ from functools import cache
 from typing import Literal
 
 from ._data import load, rows
+from ._district import read_district
 from ._options import whole
 from ._search import Entry, MatchKind, make_entry, match_names, query_keys
 from .errors import DeshkitError
@@ -59,18 +60,9 @@ def _entries() -> list[Entry[PostOffice]]:
     return out
 
 
-def _read_district(id: str | None) -> str | None:
-    if id is None:
-        return None
-    place = get_place(id)
-    if place.level != "district":
-        raise DeshkitError("invalid_argument", "district_id must be a district")
-    return place.id
-
-
 def post_offices(*, district_id: str | None = None) -> list[PostOffice]:
     """Every post office, or those of one district."""
-    district = _read_district(district_id)
+    district = read_district(district_id)
     return [o for o in _offices() if district is None or o.district_id == district]
 
 
@@ -94,7 +86,7 @@ def search_post_offices(query: str, *, district_id: str | None = None, limit: in
     whole("limit", limit, 1, 100)
     keys = query_keys(query)
     entries = _entries()
-    district = _read_district(district_id)
+    district = read_district(district_id)
     if district is not None:
         entries = [e for e in entries if e.item.district_id == district]
     digits = keys[0]

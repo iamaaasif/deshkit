@@ -13,6 +13,7 @@ export const camel = (s: string): string => s.replace(/_([a-z0-9])/g, (_, c: str
 /** Which arguments are positional, in order. Everything else goes in the options object. */
 const POSITIONAL: Record<string, string[]> = {
   add_working_days: ['date', 'days'],
+  airports: [],
   amount_to_words: ['amount'],
   area_codes: [],
   banks: [],
@@ -40,7 +41,9 @@ const POSITIONAL: Record<string, string[]> = {
   parents: ['id'],
   parse_number: ['value'],
   parse_phone: ['value'],
+  population: ['id'],
   post_offices: [],
+  railway_stations: [],
   search_key: ['value'],
   search_places: ['query'],
   search_post_offices: ['query'],
@@ -48,6 +51,7 @@ const POSITIONAL: Record<string, string[]> = {
   to_bangla_date: ['date'],
   to_bangla_digits: ['value'],
   to_latin_digits: ['value'],
+  universities: [],
   validate_bin: ['value'],
   validate_birth_registration: ['value'],
   validate_etin: ['value'],

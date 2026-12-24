@@ -7,10 +7,12 @@ a minor version, and corrected data in a patch. What changed in the data itself 
 
 The first version.
 
-- **Data `2026.12.0`:** divisions, districts, upazilas, city corporations and unions with names in Bangla and English, post offices
-  with their postcodes, holidays from 2020 to 2027, banks, phone prefixes and area codes, and simplified boundaries.
-- **Libraries** for JavaScript, Python and PHP with the same functions and the same results: places, postcodes, the Bangla calendar,
-  holidays and working days, taka and number words, and the form of phone numbers, NID, birth registration, e-TIN, BIN and postcodes.
+- **Data `2026.12.0`:** divisions, districts, upazilas, city corporations and unions with names in Bangla and English, post
+  offices with their postcodes, holidays from 2020 to 2027, banks, phone prefixes and area codes, the population in the 2022
+  census, universities, railway stations and airports, and simplified boundaries.
+- **Libraries** for JavaScript, Python and PHP with the same functions and the same results: places, postcodes, the Bangla
+  calendar, holidays and working days, population, universities and stations, taka and number words, and the form of phone
+  numbers, NID, birth registration, e-TIN, BIN and postcodes.
 - **`deshkit/laravel`:** validation rules in English and Bangla, Blade directives, and tables of places and post offices.
 - **`@deshkit/boundaries`:** maps as GeoJSON and TopoJSON, and the upazila at a point.
 - **A command line program**, in the npm and the Python package.

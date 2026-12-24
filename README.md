@@ -18,6 +18,8 @@ makes sure that all three languages agree.
 | Bangla calendar | Both directions, with the rules of 1987 and 2019 |
 | Money and numbers | ৳12,34,567.50, words for cheques, Bangla digits |
 | Checks | The form of phone numbers, NID, birth registration, e-TIN, BIN and postcodes |
+| Population | The 2022 census for every division, district and city corporation, and for all upazilas but the two newest |
+| Education and transport | 175 universities, 510 railway and metro stations, 15 airports |
 | Also | 63 banks, mobile prefixes, area codes |
 
 It works offline. The libraries have no dependencies, need no key and send nothing anywhere.
@@ -103,8 +105,9 @@ More in [the MCP page](packages/mcp/README.md).
 
 Codes, English names and boundaries: Bangladesh Bureau of Statistics, via OCHA. Bangla names and unions:
 [nuhil/bangladesh-geocode](https://github.com/nuhil/bangladesh-geocode). Post offices: GeoNames. Holidays: the gazettes of the
-Ministry of Public Administration and the circulars of Bangladesh Bank. The full list, with licences and the day we last looked,
-is in [`data/sources.yaml`](data/sources.yaml).
+Ministry of Public Administration and the circulars of Bangladesh Bank. Population: the 2022 census, via the United Nations and
+Wikidata. Universities: the University Grants Commission. Stations: Wikidata. Airports: OurAirports. The full list, with licences
+and the day we last looked, is in [`data/sources.yaml`](data/sources.yaml).
 
 A workflow looks at the sources every month and a person reviews each difference. [The runbook](RUNBOOK.md) says how, and how a
 holiday moves when the moon is sighted.

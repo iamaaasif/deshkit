@@ -1,4 +1,5 @@
 import offices from '../data/post_offices.json' with { type: 'json' };
+import { readDistrict } from '../district.ts';
 import { DeshkitError } from '../errors.ts';
 import { getPlace, parents } from '../geo/index.ts';
 import { whole } from '../options.ts';
@@ -47,13 +48,6 @@ const keyed = /* @__PURE__ */ lazy((): NameKeys<PostOffice & { id: string }>[] =
 export function postOffices(options: { districtId?: string | null } = {}): PostOffice[] {
   const district = readDistrict(options.districtId);
   return all().filter((o) => district === null || o.districtId === district);
-}
-
-function readDistrict(id: string | null | undefined): string | null {
-  if (id === null || id === undefined) return null;
-  const place = getPlace(id);
-  if (place.level === 'district') return place.id;
-  throw new DeshkitError('invalid_argument', 'district_id must be a district');
 }
 
 export function cleanPostcode(code: string): string {

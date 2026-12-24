@@ -101,6 +101,96 @@ function named(o: d.PostOffice): z.output<typeof PostOfficeNamed> {
   };
 }
 
+/** The same fields for a university, a station and an airport. Fields that a kind does not have are null. */
+const Facility = z.strictObject({
+  id: z.string(),
+  kind: z.enum(['university', 'railway_station', 'metro_station', 'airport']),
+  name_en: z.string(),
+  name_bn: z.string(),
+  district: s.PlaceRef.nullable().describe('Null for a university whose address is not known'),
+  upazila_or_city: s.PlaceRef.nullable().describe('The upazila or city corporation. Not known for universities'),
+  lat: z.number().nullable(),
+  lon: z.number().nullable(),
+  university_type: s.UniversityType.nullable(),
+  established: z.int().nullable(),
+  website: z.string().nullable(),
+  iata: z.string().nullable(),
+  icao: z.string().nullable(),
+  scheduled_service: z.boolean().nullable().describe('For airports: whether airlines fly there on a schedule'),
+});
+type Facility = z.output<typeof Facility>;
+
+const NOT_THERE = {
+  lat: null,
+  lon: null,
+  university_type: null,
+  established: null,
+  website: null,
+  iata: null,
+  icao: null,
+  scheduled_service: null,
+};
+const KINDS: Record<Facility['kind'], [one: string, many: string]> = {
+  university: ['university', 'universities'],
+  railway_station: ['railway station', 'railway stations'],
+  metro_station: ['metro station', 'metro stations'],
+  airport: ['airport', 'airports'],
+};
+
+function facilities(kind: Facility['kind']): Facility[] {
+  const ref = (id: string | null): z.output<typeof s.PlaceRef> | null => (id ? s.placeRef(d.getPlace(id)) : null);
+  const start = (x: d.University | d.RailwayStation | d.Airport) => ({
+    ...NOT_THERE,
+    id: x.id,
+    kind,
+    name_en: x.nameEn,
+    name_bn: x.nameBn,
+    district: ref(x.districtId),
+  });
+  const located = (x: d.RailwayStation | d.Airport) => ({
+    ...start(x),
+    upazila_or_city: ref(x.upazilaId ?? x.cityCorporationId),
+    lat: x.lat,
+    lon: x.lon,
+  });
+  if (kind === 'university') {
+    return d.universities().map((u) => ({
+      ...start(u),
+      upazila_or_city: null,
+      university_type: u.type,
+      established: u.established,
+      website: u.website,
+    }));
+  }
+  if (kind === 'airport') {
+    return d
+      .airports()
+      .map((a) => ({ ...located(a), iata: a.iata, icao: a.icao, scheduled_service: a.scheduledService }));
+  }
+  const type = kind === 'metro_station' ? 'metro' : 'rail';
+  return d.railwayStations().flatMap((x) => (x.type === type ? [located(x)] : []));
+}
+
+/** Whether every word that was asked for is in one of the names or codes. */
+function hasWords(x: Facility, query: string): boolean {
+  const words = d.searchKey(query).split(' ').filter(Boolean);
+  const names = [x.name_en, x.name_bn, x.iata ?? '', x.icao ?? ''].map((n) => ` ${d.searchKey(n)}`);
+  return names.some((n) => words.every((w) => n.includes(w)));
+}
+
+function facilityText(x: Facility): string {
+  const facts = [
+    x.university_type,
+    x.established && `since ${x.established}`,
+    x.icao && `IATA ${x.iata ?? 'none'}, ICAO ${x.icao}`,
+    x.scheduled_service === false && 'no scheduled flights',
+    x.district ? `${x.district.name_en} District` : 'district not known',
+  ].filter(Boolean);
+  return `${x.name_en} (${x.name_bn}): ${facts.join(', ')}`;
+}
+
+const people = (n: number): string => n.toLocaleString('en-US');
+
 const officeText = (o: d.PostOffice): string =>
   `${o.postcode} is ${o.nameEn}, ${o.thana}, in ${describe(d.getPlace(o.upazilaId ?? o.cityCorporationId ?? o.districtId))}`;
 
@@ -568,6 +658,94 @@ export const tools: Tool[] = [
         text: type
           ? `${international} has the form of ${details[type]}. This does not say that it is in use.`
           : `This is not a valid Bangladeshi phone number: ${because(reason)}.${shortNumber(number)}`,
+      };
+    },
+  }),
+  tool({
+    name: 'get_population',
+    title: 'Get the population',
+    description:
+      'How many people live in a division, district, upazila or city corporation, as counted in the 2022 census. Give id ' +
+      'for one place, or level for all places of that level with the largest first, or both for those inside a place.',
+    input: z.strictObject({
+      id: placeId.optional(),
+      level: z.enum(['division', 'district', 'upazila', 'city_corporation']).optional(),
+      cursor,
+    }),
+    output: z.strictObject({
+      total: z.int(),
+      places: z.array(
+        PlaceShort.extend({ population: s.Population.omit({ place_id: true }).nullable().describe('Null: no figure') }),
+      ),
+      next_cursor: nextCursor,
+    }),
+    run: ({ id, level, cursor }) => {
+      if (id === undefined && level === undefined) {
+        throw new d.DeshkitError('invalid_argument', 'give id, level, or both');
+      }
+      const one = id === undefined ? null : d.getPlace(id);
+      const places = level ? (one ? d.children(one.id, { level }) : d.listPlaces(level)) : one ? [one] : [];
+      const all = places
+        .map((place) => ({ place, count: d.population(place.id) }))
+        .sort((a, b) => (b.count?.population ?? 0) - (a.count?.population ?? 0));
+      const { rows, next } = page(all, cursor);
+      const figure = ({ place, count }: (typeof all)[number]): string =>
+        `${describe(place)}: ${count ? people(count.population) : 'no figure, because it is newer than the census'}`;
+      const count = level ? null : all[0]?.count;
+      const parts =
+        count && count.male !== null && count.female !== null && count.hijra !== null
+          ? ` (male ${people(count.male)}, female ${people(count.female)}, hijra ${people(count.hijra)})`
+          : '';
+      return {
+        data: {
+          total: all.length,
+          places: rows.map(({ place, count }) => ({
+            ...short(place),
+            population: count && {
+              population: count.population,
+              male: count.male,
+              female: count.female,
+              hijra: count.hijra,
+              census_year: count.censusYear,
+            },
+          })),
+          next_cursor: next,
+        },
+        text: all.length
+          ? `People in the 2022 census: ${few(rows.map(figure), 10)}${parts}.`
+          : `There are no such places in ${one ? describe(one) : 'Bangladesh'}.`,
+      };
+    },
+  }),
+  tool({
+    name: 'search_facilities',
+    title: 'Find universities, stations and airports',
+    description:
+      'Universities, railway stations, metro stations or airports of Bangladesh, all of them or by name, code or ' +
+      'district. It knows the full name of a university, not its short name.',
+    input: z.strictObject({
+      kind: Facility.shape.kind,
+      query: s.inputs.query.optional().describe('Words of the name in English or Bangla, or an airport code'),
+      district_id: s.inputs.code.optional().describe('Only this district'),
+      cursor,
+    }),
+    output: z.strictObject({ total: z.int(), matches: z.array(Facility), next_cursor: nextCursor }),
+    run: ({ kind, query, district_id, cursor }) => {
+      const district = district_id === undefined ? null : d.getPlace(district_id);
+      if (district && district.level !== 'district') {
+        throw new d.DeshkitError('invalid_argument', 'district_id must be a district');
+      }
+      const all = facilities(kind).filter(
+        (x) => (!district || x.district?.id === district.id) && (query === undefined || hasWords(x, query)),
+      );
+      const { rows, next } = page(all, cursor);
+      const [one, many] = KINDS[kind];
+      const where = district ? ` in ${describe(district)}` : '';
+      return {
+        data: { total: all.length, matches: rows, next_cursor: next },
+        text: all.length
+          ? `${all.length} ${all.length === 1 ? one : many}${where}: ${few(rows.map(facilityText), 10)}.`
+          : `The data has no ${one}${where}${query === undefined ? '' : ` with the name "${query}"`}.`,
       };
     },
   }),

@@ -99,4 +99,25 @@ final class LibraryTest extends TestCase
         self::assertStringContainsString('CC BY', Deshkit::attribution());
         self::assertCount(63, Deshkit::banks());
     }
+
+    public function testEveryPlaceAsOldAsTheCensusHasAFigure(): void
+    {
+        $without = [];
+        $people = 0;
+        foreach (['division', 'district', 'upazila', 'city_corporation'] as $level) {
+            foreach (Deshkit::listPlaces($level) as $place) {
+                $found = Deshkit::population($place->id);
+                if ($found === null) {
+                    $without[] = $place->nameEn;
+                } elseif ($level === 'district') {
+                    $people += $found->population;
+                }
+            }
+        }
+        self::assertSame(['Ruhia', 'Bhulli'], $without);
+        self::assertSame(165158616, $people);
+        self::assertCount(175, Deshkit::universities());
+        self::assertCount(510, Deshkit::railwayStations());
+        self::assertCount(15, Deshkit::airports());
+    }
 }

@@ -396,6 +396,79 @@ final class Deshkit
         return Holidays::addWorkingDays($date, $days, $kind, $regionId);
     }
 
+    // Population, universities, railway stations and airports
+
+    /**
+     * The population of a division, district, upazila or city corporation, as counted in the 2022 census. Null for a
+     * place that is newer than the census. The figure of an upazila includes the part of a city corporation that lies
+     * in it.
+     */
+    public static function population(string $id): ?Population
+    {
+        $place = Geo::getPlace($id);
+        if ($place->level === 'union') {
+            throw new DeshkitException('not_found', 'there are no figures for unions');
+        }
+        foreach (Data::rows(Data::load('population')) as $row) {
+            if ($row['placeId'] === $place->id) {
+                // @phpstan-ignore argument.type (the pipeline checks this file against its schema)
+                return new Population(...$row);
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * @param 'public'|'private'|'international'|null $type
+     *
+     * @return list<University> the universities on the lists of the University Grants Commission, without those that it
+     *                          says are closed
+     */
+    public static function universities(?string $type = null, ?string $districtId = null): array
+    {
+        if ($type !== null) {
+            Check::oneOf('type', $type, ['public', 'private', 'international']);
+        }
+        $district = Geo::readDistrict($districtId);
+        $out = [];
+        foreach (Data::rows(Data::load('universities')) as $row) {
+            if (($type === null || $row['type'] === $type) && ($district === null || $row['districtId'] === $district)) {
+                // @phpstan-ignore argument.type (the pipeline checks this file against its schema)
+                $out[] = new University(...$row);
+            }
+        }
+
+        return $out;
+    }
+
+    /** @return list<RailwayStation> the railway and metro stations in use, or those of one district */
+    public static function railwayStations(?string $districtId = null): array
+    {
+        $district = Geo::readDistrict($districtId);
+        $out = [];
+        foreach (Data::rows(Data::load('railway_stations')) as $row) {
+            if ($district === null || $row['districtId'] === $district) {
+                // @phpstan-ignore argument.type (the pipeline checks this file against its schema)
+                $out[] = new RailwayStation(...$row);
+            }
+        }
+
+        return $out;
+    }
+
+    /** @return list<Airport> the airports with an ICAO code, also those that no airline uses */
+    public static function airports(): array
+    {
+        $out = [];
+        foreach (Data::rows(Data::load('airports')) as $row) {
+            // @phpstan-ignore argument.type (the pipeline checks this file against its schema)
+            $out[] = new Airport(...$row);
+        }
+
+        return $out;
+    }
+
     // Banks
 
     /**

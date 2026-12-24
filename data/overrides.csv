@@ -134,10 +134,13 @@ transport/railway_stations,wikidata/Q89854272,name_en,Kaibalyadham,Wikidata has 
 transport/railway_stations,wikidata/Q90936565,name_en,Atitpur,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q90936565
 transport/railway_stations,wikidata/Q90938645,name_en,Chhoysuti,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q90938645
 transport/railway_stations,wikidata/Q90939119,name_en,Kalikaprasad,Wikidata has only the Bangla name; written in Latin letters by hand,https://www.wikidata.org/wiki/Q90939119
-transport/railway_stations,wikidata/Q131753598,name_bn,চাঁপাইনবাবগঞ্জ,Wikidata has no Bangla name; this is the name of its district,https://www.wikidata.org/wiki/Q131753598
 transport/railway_stations,wikidata/Q60454849,name_bn,শহীদ ওয়াসিম,"The word for railway station is misspelt in the source, so it was not cut off",https://www.wikidata.org/wiki/Q60454849
 transport/railway_stations,wikidata/Q83850894,name_en,Kaliakair Hi-Tech City,The Bangla name has Hi-Tech City too,https://www.wikidata.org/wiki/Q83850894
 transport/railway_stations,wikidata/Q83850894,name_bn,কালিয়াকৈর হাই-টেক সিটি,A dash in place of the hyphen,https://www.wikidata.org/wiki/Q83850894
 transport/railway_stations,wikidata/Q85371554,name_en,Darshana Junction,Capital letter,https://www.wikidata.org/wiki/Q85371554
 transport/railway_stations,wikidata/Q131388563,name_en,Sreenagar,The district is a field of its own,https://www.wikidata.org/wiki/Q131388563
 transport/railway_stations,wikidata/Q18344863,name_en,Laksam Junction,Written like the other junctions,https://www.wikidata.org/wiki/Q18344863
+transport/railway_stations,wikidata/Q131753598,drop,,The same station as Q60433096: 48 metres away and with the same name,https://www.wikidata.org/wiki/Q131753598
+transport/railway_stations,wikidata/Q60433096,name_en,Chapainawabganj,Written like the district,https://www.wikidata.org/wiki/Q60433096
+transport/railway_stations,wikidata/Q60433069,name_en,Jamalpur Town Junction,The Bangla name has Town too. Jamalpur Court is another station,https://www.wikidata.org/wiki/Q60433069
+transport/railway_stations,wikidata/Q60433097,name_en,Amnura Junction,"Written like the upazila's other station, Amnura Bypass",https://www.wikidata.org/wiki/Q60433097

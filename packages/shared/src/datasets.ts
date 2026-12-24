@@ -27,4 +27,12 @@ export const datasets: Record<string, Dataset> = {
   banks: { summary: 'Scheduled banks', rows: () => d.banks() },
   mobile_prefixes: { summary: 'Mobile prefixes', rows: () => d.mobilePrefixes() },
   area_codes: { summary: 'Landline area codes and IP telephony codes', rows: () => d.areaCodes() },
+  population: {
+    summary: 'People in each division, district, upazila and city corporation, in the 2022 census',
+    rows: () =>
+      LEVELS.filter((l) => l !== 'union').flatMap((l) => d.listPlaces(l).flatMap((p) => d.population(p.id) ?? [])),
+  },
+  universities: { summary: 'Universities', rows: () => d.universities() },
+  railway_stations: { summary: 'Railway and metro stations in use', rows: () => d.railwayStations() },
+  airports: { summary: 'Airports', rows: () => d.airports() },
 };

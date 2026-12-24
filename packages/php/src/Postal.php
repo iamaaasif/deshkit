@@ -34,26 +34,13 @@ final class Postal
     /** @return list<PostOffice> every post office, or those of one district */
     public static function postOffices(?string $districtId = null): array
     {
-        $district = self::district($districtId);
+        $district = Geo::readDistrict($districtId);
         $offices = array_merge(...array_values(self::offices()));
 
         return array_values(array_filter(
             $offices,
             static fn(PostOffice $o): bool => $district === null || $o->districtId === $district,
         ));
-    }
-
-    private static function district(?string $id): ?string
-    {
-        if ($id === null) {
-            return null;
-        }
-        $place = Geo::getPlace($id);
-        if ($place->level !== 'district') {
-            throw new DeshkitException('invalid_argument', 'district_id must be a district');
-        }
-
-        return $place->id;
     }
 
     /** @internal */
@@ -72,7 +59,7 @@ final class Postal
         Check::whole('limit', $limit, 1, 100);
         $keys = Search::query($query);
         $entries = self::entries();
-        $district = self::district($districtId);
+        $district = Geo::readDistrict($districtId);
         if ($district !== null) {
             $entries = array_filter(
                 $entries,

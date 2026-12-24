@@ -127,6 +127,10 @@ def test_results_cannot_change_the_data() -> None:
     d.list_places("division").clear()
     d.banks().clear()
     d.area_codes().clear()
+    d.universities().clear()
+    d.railway_stations().clear()
+    d.airports().clear()
+    assert (len(d.universities()), len(d.railway_stations()), len(d.airports())) == (175, 510, 15)
     assert (len(d.children("dv-60")), len(d.list_places("division")), len(d.banks())) == (4, 8, 63)
     assert d.area_codes()
 
@@ -135,3 +139,12 @@ def test_where_the_data_is_from() -> None:
     assert (Path(__file__).parents[3] / "data/VERSION").read_text().strip() == d.DATA_VERSION
     assert d.DATA_LICENSE == "CC-BY-4.0"
     assert "HDX" in d.attribution() or "OCHA" in d.attribution()
+
+
+def test_every_place_as_old_as_the_census_has_a_figure() -> None:
+    levels: tuple[d.Level, ...] = ("division", "district", "upazila", "city_corporation")
+    assert [p.name_en for level in levels for p in d.list_places(level) if d.population(p.id) is None] == [
+        "Ruhia",
+        "Bhulli",
+    ]
+    assert sum(found.population for p in d.list_places("district") if (found := d.population(p.id))) == 165_158_616

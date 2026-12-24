@@ -50,9 +50,9 @@ describe.each([
     expect(client.getInstructions()).toContain('do not guess');
   });
 
-  it('lists 14 tools that only read', async () => {
+  it('lists 16 tools that only read', async () => {
     const { tools } = await client.listTools();
-    expect(tools).toHaveLength(14);
+    expect(tools).toHaveLength(16);
     for (const tool of tools) {
       expect(tool.annotations).toMatchObject({ readOnlyHint: true, idempotentHint: true, openWorldHint: false });
       expect(tool.outputSchema, tool.name).toBeDefined();
@@ -96,7 +96,7 @@ describe.each([
   it('reads whole datasets in pages', async () => {
     const { resources } = await client.listResources();
     const names = resources.map((r) => r.uri).filter((u) => u.startsWith('deshkit://datasets/'));
-    expect(names).toHaveLength(11);
+    expect(names).toHaveLength(15);
     let rows = 0;
     let uri: string | null = 'deshkit://datasets/upazilas';
     while (uri) {
