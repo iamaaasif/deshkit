@@ -1,6 +1,6 @@
 # What the owner decides or checks before 1.0
 
-Nothing here is ticked, because only the owner can do it. Everything else that can be tested is tested: see `tools/check.sh --full`.
+Only the owner can tick something here. Everything else that can be tested is tested: see `tools/check.sh --full`.
 
 ## Read
 
@@ -35,7 +35,7 @@ the data, with the 13 expected values that they change. The repository will be `
 
 `RUNBOOK.md` has the steps under "Release". Each line is a yes of its own.
 
-- [ ] Create the GitHub repository and push
+- [x] Create the GitHub repository and push (approved and done on 2026-12-24)
 - [ ] npm: `deshkit`, `@deshkit/boundaries`, `@deshkit/mcp`
 - [ ] PyPI: `deshkit`
 - [ ] Packagist: `deshkit/deshkit` and `deshkit/laravel`, with their two repositories

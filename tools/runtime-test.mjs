@@ -46,7 +46,8 @@ async function browser() {
     writeFileSync(join(dir, 'index.html'), `<!doctype html><meta charset="utf-8"><body><script>${script}</script>`);
     const args = ['--headless', '--no-sandbox', '--disable-gpu', `--user-data-dir=${dir}/profile`];
     const page = await run(process.env.CHROME ?? 'google-chrome', [...args, '--dump-dom', `file://${dir}/index.html`]);
-    return /RESULT (.*) END/.exec(page.replace(/<script>[\s\S]*<\/script>/, ''))?.[1] ?? 'no result';
+    // The program itself has these words too, so look only behind it.
+    return /RESULT (.*) END/.exec(page.split('</script>').at(-1))?.[1] ?? 'no result';
   } finally {
     rmSync(dir, { recursive: true, force: true, maxRetries: 5 });
   }

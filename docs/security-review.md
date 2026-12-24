@@ -31,6 +31,6 @@ background in security has looked at it yet.** The servers ran on this computer 
 
 - The build tools of the documentation site have known holes in two packages for reading CSS and HTML. They only read our own files, and
   nothing of them is published.
-- No workflow has run on GitHub yet. The arm64 image is built with an emulator, and that has not been tried.
+- The workflow `release` has not run on GitHub yet. It builds the arm64 image with an emulator, and that has not been tried.
 - Anyone can send many requests from many addresses. A public server needs a proxy or a service in front that deals with that.
 - The server's limit counts an IPv6 /64 or an IPv4 address as one client, so people behind one shared address share a limit.

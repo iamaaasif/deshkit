@@ -106,7 +106,8 @@ changed and approves each destination by itself. Nobody else publishes.
 2. On GitHub, make the environments `npm`, `pypi`, `docker`, `github-release`, `github-pages`, `php` and `mcp-registry`. **Give each one a
    required reviewer.** On a free plan that only works in a public repository. The workflow stops when an environment has none.
 3. In the settings of the repository, under Actions, allow GitHub Actions to create pull requests: the monthly data update opens one.
-   Under Security, turn on private vulnerability reporting, because `SECURITY.md` sends people there.
+   Under Security, turn on private vulnerability reporting, because `SECURITY.md` sends people there, and the dependency graph, which
+   the check `licences` needs on pull requests.
 4. npm: make the organisation `deshkit`. npm only knows a trusted publisher for a package that exists, so the owner publishes a
    pre-release from their own computer. Set the version to `1.0.0-rc.1`, run `tools/release-build.sh`, and give the three files in
    `build/release/npm` to `npm publish <file> --access public --tag next`, `deshkit` first and `mcp` last. Then add this repository,

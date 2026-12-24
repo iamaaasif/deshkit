@@ -94,7 +94,9 @@ jobs:
       - run: vendor/bin/phpunit --filter DatabaseTest
         env: { TEST_MYSQL_HOST: 127.0.0.1 }
       - run: vendor/bin/phpstan analyse --no-progress
+      # The formatter does not run on PHP 8.6 yet. The format is the same for every version, so the others check it.
       - run: vendor/bin/php-cs-fixer check
+        if: matrix.php != '8.6'
   docker:
     strategy:
       fail-fast: false
@@ -186,7 +188,9 @@ jobs:
       - run: composer install --no-interaction --no-progress
       - run: vendor/bin/phpunit
       - run: vendor/bin/phpstan analyse --no-progress
+      # The formatter does not run on PHP 8.6 yet. The format is the same for every version, so the others check it.
       - run: vendor/bin/php-cs-fixer check
+        if: matrix.php != '8.6'
   mutation: # changes the PHP code in small ways and checks that a test notices
     if: github.event_name == 'schedule' || inputs.mutation
     timeout-minutes: 90
