@@ -13,10 +13,11 @@ async function use(transport, version) {
   const client = new Client({ name: 'smoke', version: '1' }, { versionNegotiation: { mode } });
   await client.connect(transport);
   assert.equal(client.getNegotiatedProtocolVersion(), version);
-  assert.equal((await client.listTools()).tools.length, 14);
+  assert.equal((await client.listTools()).tools.length, 16);
   const call = async (name, input) => (await client.callTool({ name, arguments: input })).content[0].text;
   assert.match(await call('nearest_place', { lat: 23.7508, lon: 90.3934 }), /Dhaka North City Corporation/);
   assert.match(await call('convert_date', { gregorian: '2026-04-14' }), /1 Boishakh 1433/);
+  assert.match(await call('get_population', { id: 'ds-2019' }), /6,212,216/);
   const { contents } = await client.readResource({ uri: 'deshkit://datasets/banks' });
   assert.equal(JSON.parse(contents[0].text).rows.length, 63);
   await client.close();
